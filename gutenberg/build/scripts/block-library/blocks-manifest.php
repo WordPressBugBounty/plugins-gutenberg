@@ -191,7 +191,8 @@ return array(
 				'role' => 'content'
 			),
 			'level' => array(
-				'type' => 'number'
+				'type' => 'number',
+				'default' => 3
 			),
 			'iconPosition' => array(
 				'type' => 'string',
@@ -2562,7 +2563,7 @@ return array(
 		),
 		'selectors' => array(
 			'filter' => array(
-				'duotone' => '.wp-block-cover > .wp-block-cover__image-background, .wp-block-cover > .wp-block-cover__video-background'
+				'duotone' => '.wp-block-cover > .wp-block-cover__image-background, .wp-block-cover > picture > .wp-block-cover__image-background, .wp-block-cover > .wp-block-cover__video-background'
 			)
 		),
 		'editorStyle' => 'wp-block-cover-editor',
@@ -2677,7 +2678,7 @@ return array(
 		'name' => 'core/embed',
 		'title' => 'Embed',
 		'category' => 'embed',
-		'description' => 'Add a block that displays content pulled from other sites, like Twitter or YouTube.',
+		'description' => 'Add a block that displays content pulled from other sites.',
 		'textdomain' => 'default',
 		'attributes' => array(
 			'url' => array(
@@ -3075,6 +3076,13 @@ return array(
 				'source' => 'rich-text',
 				'selector' => '.blocks-gallery-caption',
 				'role' => 'content'
+			),
+			'captionPosition' => array(
+				'type' => 'string',
+				'enum' => array(
+					'overlay',
+					'outside'
+				)
 			),
 			'imageCrop' => array(
 				'type' => 'boolean',
@@ -3707,6 +3715,13 @@ return array(
 				'selector' => 'figcaption',
 				'role' => 'content'
 			),
+			'captionPosition' => array(
+				'type' => 'string',
+				'enum' => array(
+					'overlay',
+					'outside'
+				)
+			),
 			'lightbox' => array(
 				'type' => 'object',
 				'enabled' => array(
@@ -3809,6 +3824,12 @@ return array(
 			),
 			'shadow' => array(
 				'__experimentalSkipSerialization' => true
+			),
+			'transform' => array(
+				'rotate' => true,
+				'translate' => true,
+				'scale' => true,
+				'fitContent' => true
 			)
 		),
 		'selectors' => array(
@@ -8896,6 +8917,7 @@ return array(
 				'lineHeight' => true,
 				'__experimentalFontFamily' => true,
 				'__experimentalFontWeight' => true,
+				'__experimentalFontStyle' => true,
 				'__experimentalTextTransform' => true,
 				'__experimentalLetterSpacing' => true
 			),
@@ -9315,8 +9337,12 @@ return array(
 			)
 		),
 		'selectors' => array(
-			'root' => '.wp-block-table > table',
-			'spacing' => '.wp-block-table'
+			'root' => '.wp-block-table',
+			'css' => '.wp-block-table > table',
+			'background' => '.wp-block-table > table',
+			'color' => '.wp-block-table > table',
+			'typography' => '.wp-block-table > table',
+			'border' => '.wp-block-table > table'
 		),
 		'styles' => array(
 			array(
@@ -9627,7 +9653,7 @@ return array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',
 		'apiVersion' => 3,
 		'name' => 'core/term-count',
-		'title' => 'Term Count',
+		'title' => 'Term Post Count',
 		'category' => 'theme',
 		'description' => 'Displays the post count of a taxonomy term.',
 		'textdomain' => 'default',

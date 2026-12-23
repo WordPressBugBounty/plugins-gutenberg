@@ -1,4 +1,4 @@
-(function(exports, _wordpress_data, _wordpress_blocks, _wordpress_core_data, _wordpress_block_editor, _wordpress_private_apis, _wordpress_components, _wordpress_element, _wordpress_i18n, react_jsx_runtime, react, _wordpress_notices, _wordpress_compose, _wordpress_html_entities, _wordpress_primitives, _wordpress_url, _wordpress_a11y) {
+(function(exports) {
 
 "use strict";
 // \0rolldown/runtime.js
@@ -8,6 +8,7 @@
 	var __getOwnPropNames = Object.getOwnPropertyNames;
 	var __getProtoOf = Object.getPrototypeOf;
 	var __hasOwnProp = Object.prototype.hasOwnProperty;
+	var __commonJSMin = (cb, mod) => () => (mod || (cb((mod = { exports: {} }).exports, mod, mod.exports), cb = null), mod.exports);
 	var __exportAll = (all, flags) => {
 		let target = Object.setPrototypeOf({}, null);
 		for (var name in all) {
@@ -40,9 +41,13 @@
 		enumerable: true
 	}) : target, mod));
 
-react = __toESM(react, 1);
+// \0wp-global:wp.data
+	var require__wp_global_wp$13 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.data;
+	}));
 
 // packages/patterns/build-module/store/reducer.mjs
+	var import__wp_global_wp$13 = require__wp_global_wp$13();
 	function isEditingPattern$1(state = {}, action) {
 		if (action?.type === "SET_EDITING_PATTERN") return {
 			...state,
@@ -50,9 +55,27 @@ react = __toESM(react, 1);
 		};
 		return state;
 	}
-	var reducer_default = (0, _wordpress_data.combineReducers)({ isEditingPattern: isEditingPattern$1 });
+	var reducer_default = (0, import__wp_global_wp$13.combineReducers)({ isEditingPattern: isEditingPattern$1 });
+
+// \0wp-global:wp.blocks
+	var require__wp_global_wp$12 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.blocks;
+	}));
+
+// \0wp-global:wp.coreData
+	var require__wp_global_wp$11 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.coreData;
+	}));
+
+// \0wp-global:wp.blockEditor
+	var require__wp_global_wp$10 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.blockEditor;
+	}));
 
 // packages/patterns/build-module/constants.mjs
+	var import__wp_global_wp$10 = require__wp_global_wp$12();
+	var import__wp_global_wp$11 = require__wp_global_wp$11();
+	var import__wp_global_wp$12 = require__wp_global_wp$10();
 	const PATTERN_TYPES = {
 		theme: "pattern",
 		user: "wp_block"
@@ -93,7 +116,7 @@ react = __toESM(react, 1);
 			meta: syncType === PATTERN_SYNC_TYPES.unsynced ? { wp_pattern_sync_status: syncType } : void 0,
 			wp_pattern_category: categories
 		};
-		return await registry.dispatch(_wordpress_core_data.store).saveEntityRecord("postType", "wp_block", reusableBlock, { throwOnError: true });
+		return await registry.dispatch(import__wp_global_wp$11.store).saveEntityRecord("postType", "wp_block", reusableBlock, { throwOnError: true });
 	};
 	/**
 	* Create a pattern from a JSON file.
@@ -132,7 +155,7 @@ react = __toESM(react, 1);
 	* @param clientId The client ID of the block to attach.
 	*/
 	const convertSyncedPatternToStatic = (clientId) => ({ registry }) => {
-		const patternBlock = registry.select(_wordpress_block_editor.store).getBlock(clientId);
+		const patternBlock = registry.select(import__wp_global_wp$12.store).getBlock(clientId);
 		const existingOverrides = patternBlock.attributes?.content;
 		function cloneBlocksAndRemoveOverrideBindings(blocks) {
 			return blocks.map((block) => {
@@ -144,15 +167,15 @@ react = __toESM(react, 1);
 					if (bindings) metadata.bindings = bindings;
 					else delete metadata.bindings;
 					if (existingOverrides?.[metadata.name]) for (const [attributeName, value] of Object.entries(existingOverrides[metadata.name])) {
-						if (!(0, _wordpress_blocks.getBlockType)(block.name)?.attributes[attributeName]) continue;
+						if (!(0, import__wp_global_wp$10.getBlockType)(block.name)?.attributes[attributeName]) continue;
 						block.attributes[attributeName] = value;
 					}
 				}
-				return (0, _wordpress_blocks.cloneBlock)(block, { metadata: metadata && Object.keys(metadata).length > 0 ? metadata : void 0 }, cloneBlocksAndRemoveOverrideBindings(block.innerBlocks));
+				return (0, import__wp_global_wp$10.cloneBlock)(block, { metadata: metadata && Object.keys(metadata).length > 0 ? metadata : void 0 }, cloneBlocksAndRemoveOverrideBindings(block.innerBlocks));
 			});
 		}
-		const patternInnerBlocks = registry.select(_wordpress_block_editor.store).getBlocks(patternBlock.clientId);
-		registry.dispatch(_wordpress_block_editor.store).replaceBlocks(patternBlock.clientId, cloneBlocksAndRemoveOverrideBindings(patternInnerBlocks));
+		const patternInnerBlocks = registry.select(import__wp_global_wp$12.store).getBlocks(patternBlock.clientId);
+		registry.dispatch(import__wp_global_wp$12.store).replaceBlocks(patternBlock.clientId, cloneBlocksAndRemoveOverrideBindings(patternInnerBlocks));
 	};
 	/**
 	* Returns an action descriptor for SET_EDITING_PATTERN action.
@@ -188,8 +211,14 @@ react = __toESM(react, 1);
 		return state.isEditingPattern[clientId];
 	}
 
+// \0wp-global:wp.privateApis
+	var require__wp_global_wp$9 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.privateApis;
+	}));
+
 // packages/patterns/build-module/lock-unlock.mjs
-	const { lock, unlock } = (0, _wordpress_private_apis.__dangerousOptInToUnstableAPIsOnlyForCoreModules)("I acknowledge private features are not for use in themes or plugins and doing so will break in the next version of WordPress.", "@wordpress/patterns");
+	var import__wp_global_wp$9 = require__wp_global_wp$9();
+	const { lock, unlock } = (0, import__wp_global_wp$9.__dangerousOptInToUnstableAPIsOnlyForCoreModules)("I acknowledge private features are not for use in themes or plugins and doing so will break in the next version of WordPress.", "@wordpress/patterns");
 
 // packages/patterns/build-module/store/index.mjs
 /**
@@ -203,13 +232,31 @@ react = __toESM(react, 1);
 	*
 	* @see https://github.com/WordPress/gutenberg/blob/HEAD/packages/data/README.md#createReduxStore
 	*/
-	const store = (0, _wordpress_data.createReduxStore)(STORE_NAME, { ...storeConfig });
-	(0, _wordpress_data.register)(store);
+	const store = (0, import__wp_global_wp$13.createReduxStore)(STORE_NAME, { ...storeConfig });
+	(0, import__wp_global_wp$13.register)(store);
 	unlock(store).registerPrivateActions(actions_exports);
 	unlock(store).registerPrivateSelectors(selectors_exports);
 
+// \0wp-global:wp.components
+	var require__wp_global_wp$8 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.components;
+	}));
+
+// \0wp-global:wp.element
+	var require__wp_global_wp$7 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.element;
+	}));
+
+// \0wp-global:wp.i18n
+	var require__wp_global_wp$6 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.i18n;
+	}));
+
 // packages/patterns/build-module/api/index.mjs
-/**
+	var import__wp_global_wp$6 = require__wp_global_wp$8();
+	var import__wp_global_wp$7 = require__wp_global_wp$7();
+	var import__wp_global_wp$8 = require__wp_global_wp$6();
+	/**
 	* Determines whether a block is overridable.
 	*
 	* @param block The block to test.
@@ -220,15 +267,21 @@ react = __toESM(react, 1);
 		return !!block.attributes.metadata?.name && !!block.attributes.metadata?.bindings && Object.values(block.attributes.metadata.bindings).some((binding) => binding.source === "core/pattern-overrides");
 	}
 
+// \0wp-global:ReactJSXRuntime
+	var require__wp_global_ReactJSXRuntime = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.ReactJSXRuntime;
+	}));
+
 // packages/patterns/build-module/components/overrides-panel.mjs
-	const { BlockQuickNavigation } = unlock(_wordpress_block_editor.privateApis);
+	var import__wp_global_ReactJSXRuntime = require__wp_global_ReactJSXRuntime();
+	const { BlockQuickNavigation } = unlock(import__wp_global_wp$12.privateApis);
 	function OverridesPanel() {
-		const { allClientIds, supportedBlockTypesRaw } = (0, _wordpress_data.useSelect)((select) => ({
-			allClientIds: select(_wordpress_block_editor.store).getClientIdsWithDescendants(),
-			supportedBlockTypesRaw: select(_wordpress_block_editor.store).getSettings()?.__experimentalBlockBindingsSupportedAttributes
+		const { allClientIds, supportedBlockTypesRaw } = (0, import__wp_global_wp$13.useSelect)((select) => ({
+			allClientIds: select(import__wp_global_wp$12.store).getClientIdsWithDescendants(),
+			supportedBlockTypesRaw: select(import__wp_global_wp$12.store).getSettings()?.__experimentalBlockBindingsSupportedAttributes
 		}), []);
-		const { getBlock } = (0, _wordpress_data.useSelect)(_wordpress_block_editor.store);
-		const clientIdsWithOverrides = (0, _wordpress_element.useMemo)(() => {
+		const { getBlock } = (0, import__wp_global_wp$13.useSelect)(import__wp_global_wp$12.store);
+		const clientIdsWithOverrides = (0, import__wp_global_wp$7.useMemo)(() => {
 			const supportedBlockTypes = Object.keys(supportedBlockTypesRaw ?? {});
 			return allClientIds.filter((clientId) => {
 				const block = getBlock(clientId);
@@ -240,13 +293,19 @@ react = __toESM(react, 1);
 			supportedBlockTypesRaw
 		]);
 		if (!clientIdsWithOverrides?.length) return null;
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.PanelBody, {
-			title: (0, _wordpress_i18n.__)("Overrides"),
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(BlockQuickNavigation, { clientIds: clientIdsWithOverrides })
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.PanelBody, {
+			title: (0, import__wp_global_wp$8.__)("Overrides"),
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(BlockQuickNavigation, { clientIds: clientIdsWithOverrides })
 		});
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useRefWithInit.mjs
+// \0wp-global:React
+	var require__wp_global_React = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.React;
+	}));
+
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useRefWithInit.mjs
+	var import__wp_global_React = /* @__PURE__ */ __toESM(require__wp_global_React(), 1);
 	const UNINITIALIZED = {};
 	/**
 	* A React.useRef() that is initialized with a function. Note that it accepts an optional
@@ -256,12 +315,12 @@ react = __toESM(react, 1);
 	*   const ref = useRefWithInit(sortColumns, columns)
 	*/
 	function useRefWithInit(init, initArg) {
-		const ref = react.useRef(UNINITIALIZED);
+		const ref = import__wp_global_React.useRef(UNINITIALIZED);
 		if (ref.current === UNINITIALIZED) ref.current = init(initArg);
 		return ref;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useMergedRefs.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useMergedRefs.mjs
 /**
 	* Merges refs into a single memoized callback ref or `null`.
 	* This makes sure multiple refs are updated together and have the same value.
@@ -346,24 +405,24 @@ react = __toESM(react, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/reactVersion.mjs
-	const majorVersion = parseInt(react.version, 10);
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/reactVersion.mjs
+	const majorVersion = parseInt(import__wp_global_React.version, 10);
 	function isReactVersionAtLeast(reactVersionToCheck) {
 		return majorVersion >= reactVersionToCheck;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/getReactElementRef.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/getReactElementRef.mjs
 /**
 	* Extracts the `ref` from a React element, handling different React versions.
 	*/
 	function getReactElementRef(element) {
-		if (!/*#__PURE__*/ react.isValidElement(element)) return null;
+		if (!/*#__PURE__*/ import__wp_global_React.isValidElement(element)) return null;
 		const reactElement = element;
 		const propsWithRef = reactElement.props;
 		return (isReactVersionAtLeast(19) ? propsWithRef?.ref : reactElement.ref) ?? null;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/mergeObjects.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/mergeObjects.mjs
 	function mergeObjects(a, b) {
 		if (a && !b) return a;
 		if (!a && b) return b;
@@ -373,7 +432,7 @@ react = __toESM(react, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/createLogOnce.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/createLogOnce.mjs
 	let loggedMessages;
 	loggedMessages = /* @__PURE__ */ new Set();
 	/** Creates a dev-only logger that writes each unique message to `console[severity]` once. */
@@ -392,14 +451,14 @@ react = __toESM(react, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/warn.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/warn.mjs
 	const warn = createLogOnce("warn", "Base UI");
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/empty.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/empty.mjs
 	const EMPTY_ARRAY$1 = Object.freeze([]);
 	const EMPTY_OBJECT = Object.freeze({});
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/getStateAttributesProps.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/getStateAttributesProps.mjs
 	function getStateAttributesProps(state, customMapping) {
 		const props = {};
 		for (const key in state) {
@@ -415,7 +474,7 @@ react = __toESM(react, 1);
 		return props;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/resolveClassName.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/resolveClassName.mjs
 /**
 	* If the provided className is a string, it will be returned as is.
 	* Otherwise, the function will call the className function with the state as the first argument.
@@ -427,7 +486,7 @@ react = __toESM(react, 1);
 		return typeof className === "function" ? className(state) : className;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/resolveStyle.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/resolveStyle.mjs
 /**
 	* If the provided style is an object, it will be returned as is.
 	* Otherwise, the function will call the style function with the state as the first argument.
@@ -439,7 +498,7 @@ react = __toESM(react, 1);
 		return typeof style === "function" ? style(state) : style;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/merge-props/mergeProps.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/merge-props/mergeProps.mjs
 	const EMPTY_PROPS = {};
 	/**
 	* Merges multiple sets of React props. It follows the Object.assign pattern where the rightmost object's fields overwrite
@@ -586,7 +645,7 @@ react = __toESM(react, 1);
 		return event != null && typeof event === "object" && "nativeEvent" in event;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/useRenderElement.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/useRenderElement.mjs
 /**
 	* Renders a Base UI element.
 	*
@@ -636,8 +695,8 @@ react = __toESM(react, 1);
 	const LOWERCASE_CHARACTER_PATTERN = /[a-z]/;
 	function unwrapLazyRenderProp(render) {
 		if (render?.$$typeof !== REACT_LAZY_TYPE) return render;
-		const unwrapped = react.Children.toArray(render)[0];
-		return /*#__PURE__*/ react.isValidElement(unwrapped) ? unwrapped : render;
+		const unwrapped = import__wp_global_React.Children.toArray(render)[0];
+		return /*#__PURE__*/ import__wp_global_React.isValidElement(unwrapped) ? unwrapped : render;
 	}
 	function evaluateRenderProp(element, render, props, state) {
 		if (render) {
@@ -647,12 +706,12 @@ react = __toESM(react, 1);
 			}
 			const mergedProps = mergeProps(props, render.props);
 			mergedProps.ref = props.ref;
-			if (!/*#__PURE__*/ react.isValidElement(render)) throw new Error([
+			if (!/*#__PURE__*/ import__wp_global_React.isValidElement(render)) throw new Error([
 				"Base UI: The `render` prop was provided an invalid React element as `React.isValidElement(render)` is `false`.",
 				"A valid React element must be provided to the `render` prop because it is cloned with props to replace the default element.",
 				"https://base-ui.com/r/invalid-render-prop"
 			].join("\n"));
-			return /*#__PURE__*/ react.cloneElement(render, mergedProps);
+			return /*#__PURE__*/ import__wp_global_React.cloneElement(render, mergedProps);
 		}
 		return renderTag(element, props);
 	}
@@ -664,17 +723,17 @@ react = __toESM(react, 1);
 		warn(`The \`render\` prop received a function named \`${functionName}\` that starts with an uppercase letter.`, "This usually means a React component was passed directly as `render={Component}`.", "Base UI calls `render` as a plain function, which can break the Rules of Hooks during reconciliation.", "If this is an intentional render callback, rename it to start with a lowercase letter.", "Use `render={<Component />}` or `render={(props) => <Component {...props} />}` instead.", "https://base-ui.com/r/invalid-render-prop");
 	}
 	function renderTag(Tag, props) {
-		if (Tag === "button") return /*#__PURE__*/ (0, react.createElement)("button", {
+		if (Tag === "button") return /*#__PURE__*/ (0, import__wp_global_React.createElement)("button", {
 			type: "button",
 			...props,
 			key: props.key
 		});
-		if (Tag === "img") return /*#__PURE__*/ (0, react.createElement)("img", {
+		if (Tag === "img") return /*#__PURE__*/ (0, import__wp_global_React.createElement)("img", {
 			alt: "",
 			...props,
 			key: props.key
 		});
-		return /*#__PURE__*/ react.createElement(Tag, props);
+		return /*#__PURE__*/ import__wp_global_React.createElement(Tag, props);
 	}
 
 // node_modules/.store/clsx@2.1.1-XOLP1vUL9vEGfpiXm37fAw/node_modules/clsx/dist/clsx.mjs
@@ -692,7 +751,124 @@ react = __toESM(react, 1);
 		return n;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/use-render/useRender.mjs
+// packages/ui/build-module/utils/css/global-css-defense.module.css.mjs
+	const STYLE_HASH_ATTRIBUTE$2 = "data-wp-hash";
+	/**
+	* Returns the shared style runtime registry.
+	*
+	* The registry is stored on `globalThis` so separately bundled copies of this
+	* package can coordinate through the same document and style maps.
+	*
+	* @return The shared runtime registry.
+	*/
+	function getRuntime$2() {
+		const globalScope = globalThis;
+		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
+		globalScope.__wpStyleRuntime = {
+			documents: /* @__PURE__ */ new Map(),
+			styles: /* @__PURE__ */ new Map(),
+			injectedStyles: /* @__PURE__ */ new WeakMap()
+		};
+		if (typeof document !== "undefined") registerDocument$2(document);
+		return globalScope.__wpStyleRuntime;
+	}
+	/**
+	* Checks whether a document already contains a style tag for a hash.
+	*
+	* @param targetDocument Document to inspect.
+	* @param hash           Stable hash for the transformed CSS.
+	*
+	* @return Whether the style hash already exists in the document.
+	*/
+	function documentContainsStyleHash$2(targetDocument, hash) {
+		if (!targetDocument.head) return false;
+		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$2}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$2) === hash) return true;
+		return false;
+	}
+	/**
+	* Injects a registered style into a document, unless that document already
+	* contains a style tag for the same hash.
+	*
+	* @param targetDocument Document to inject the style into.
+	* @param hash           Stable hash for the transformed CSS.
+	* @param css            CSS text to inject.
+	*/
+	function injectStyle$2(targetDocument, hash, css) {
+		if (!targetDocument.head) return;
+		const runtime = getRuntime$2();
+		let injectedStyles = runtime.injectedStyles.get(targetDocument);
+		if (!injectedStyles) {
+			injectedStyles = /* @__PURE__ */ new Set();
+			runtime.injectedStyles.set(targetDocument, injectedStyles);
+		}
+		if (injectedStyles.has(hash)) return;
+		if (documentContainsStyleHash$2(targetDocument, hash)) {
+			injectedStyles.add(hash);
+			return;
+		}
+		const style = targetDocument.createElement("style");
+		style.setAttribute(STYLE_HASH_ATTRIBUTE$2, hash);
+		style.appendChild(targetDocument.createTextNode(css));
+		targetDocument.head.appendChild(style);
+		injectedStyles.add(hash);
+	}
+	/**
+	* Registers a document as a style injection target.
+	*
+	* Existing registered styles are replayed into the document immediately.
+	* Documents are reference-counted so multiple providers can safely register the
+	* same document without one cleanup removing it while another registration is
+	* still active.
+	*
+	* @param targetDocument Document to receive registered styles.
+	* @return Cleanup function that unregisters this document registration.
+	*/
+	function registerDocument$2(targetDocument) {
+		const runtime = getRuntime$2();
+		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
+		for (const [hash, css] of runtime.styles) injectStyle$2(targetDocument, hash, css);
+		return () => {
+			const count = runtime.documents.get(targetDocument);
+			if (count === void 0) return;
+			if (count <= 1) {
+				runtime.documents.delete(targetDocument);
+				return;
+			}
+			runtime.documents.set(targetDocument, count - 1);
+		};
+	}
+	/**
+	* Registers a style and injects it into all registered documents.
+	*
+	* The hash is used as the deduplication key, so calling this repeatedly with
+	* the same hash will not add duplicate style tags to a document.
+	* Registered styles are retained for the lifetime of the page so they can be
+	* replayed into documents that are registered later.
+	*
+	* @param hash Stable hash for the transformed CSS.
+	* @param css  CSS text to inject.
+	*/
+	function registerStyle$2(hash, css) {
+		const runtime = getRuntime$2();
+		runtime.styles.set(hash, css);
+		for (const targetDocument of runtime.documents.keys()) injectStyle$2(targetDocument, hash, css);
+	}
+	registerStyle$2("71071f7e56", "._3a25942ed1264d55__button{box-sizing:var(--_gcd-button-box-sizing,border-box);font-family:var(--_gcd-button-font-family,inherit);font-size:var(--_gcd-button-font-size,inherit);font-weight:var(--_gcd-button-font-weight,inherit)}._19f7efe583261016__input{box-sizing:var(--_gcd-input-box-sizing,border-box);font-family:var(--_gcd-input-font-family,inherit);font-size:var(--_gcd-input-font-size,inherit);font-weight:var(--_gcd-input-font-weight,inherit);margin:var(--_gcd-input-margin,0);&::placeholder{color:var(--_gcd-input-placeholder-color,var(--wpds-color-foreground-interactive-neutral-weak,#6e6e6e))}&:is(textarea,[type=text],[type=password],[type=color],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){background-color:var(--_gcd-input-background-color,transparent);border:var(--_gcd-input-border,none);border-radius:var(--_gcd-input-border-radius,0);box-shadow:var(--_gcd-input-box-shadow,0 0 0 transparent);color:var(--_gcd-input-color,var(--wpds-color-foreground-interactive-neutral,#1e1e1e));&:focus{border-color:var(--_gcd-input-border-color-focus,var(--wp-admin-theme-color));box-shadow:var(--_gcd-input-box-shadow-focus,none);outline:var(--_gcd-input-outline-focus,none)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);border-color:var(--_gcd-input-border-color-disabled,transparent);box-shadow:var(--_gcd-input-box-shadow-disabled,none);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}&:is(textarea,[type=text],[type=password],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){line-height:var(--_gcd-input-line-height,inherit);min-height:var(--_gcd-input-min-height,auto);padding:var(--_gcd-input-padding,0)}&:is(input):not([type]){&[readonly]{background-color:var(--_gcd-input-background-color,transparent)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}}._9977682e6c13bbd7__textarea{box-sizing:var(--_gcd-textarea-box-sizing,border-box);overflow:var(--_gcd-textarea-overflow,auto);resize:var(--_gcd-textarea-resize,block)}@property --_gcd-div-outline{syntax:\"*\";inherits:false}@property --_gcd-a-outline{syntax:\"*\";inherits:false}._965abb1cb04930af__div{outline:var(--_gcd-div-outline,0 solid transparent)}p._9569dfdc7a90ce3c__p{font-size:var(--_gcd-p-font-size,13px);line-height:var(--_gcd-p-line-height,1.5);margin:var(--_gcd-p-margin,0)}:is(h1,h2,h3,h4,h5,h6)._8bb2f81d3bc8f2df__heading{color:var(--_gcd-heading-color,var(--wpds-color-foreground-content-neutral,#1e1e1e));font-size:var(--_gcd-heading-font-size,inherit);font-weight:var(--_gcd-heading-font-weight,var(--wpds-typography-font-weight-emphasis,600));margin:var(--_gcd-heading-margin,0)}._3693832dad9b2695__a,._3693832dad9b2695__a:is(:hover,:focus,:active){border-radius:var(--_gcd-a-border-radius,0);box-shadow:var(--_gcd-a-box-shadow,none);color:var(--_gcd-a-color,inherit);outline:var(--_gcd-a-outline,0 solid transparent);transition:var(--_gcd-a-transition,none)}._1d1a39170c47f00f__ol{list-style:var(--_gcd-ol-list-style,none);margin:var(--_gcd-ol-margin,0);padding-block:var(--_gcd-ol-padding-block,0);padding-inline:var(--_gcd-ol-padding-inline,0)}._8123f9c0ccf4f342__ul{list-style:var(--_gcd-ul-list-style,none);margin:var(--_gcd-ul-margin,0);padding-block:var(--_gcd-ul-padding-block,0);padding-inline:var(--_gcd-ul-padding-inline,0)}.abefa23a2bbcd406__li{margin:var(--_gcd-li-margin,0)}[role=treeitem] span._25d7fa87ee25b851__span[aria-hidden]{display:var(--_gcd-span-display,inline);font-family:var(--_gcd-span-font-family,inherit);font-size:var(--_gcd-span-font-size,inherit);line-height:var(--_gcd-span-line-height,1);pointer-events:var(--_gcd-span-pointer-events,auto);position:var(--_gcd-span-position,static)}");
+	var global_css_defense_module_default = {
+		"button": "_3a25942ed1264d55__button",
+		"input": "_19f7efe583261016__input",
+		"textarea": "_9977682e6c13bbd7__textarea",
+		"div": "_965abb1cb04930af__div",
+		"p": "_9569dfdc7a90ce3c__p",
+		"heading": "_8bb2f81d3bc8f2df__heading",
+		"a": "_3693832dad9b2695__a",
+		"ol": "_1d1a39170c47f00f__ol",
+		"ul": "_8123f9c0ccf4f342__ul",
+		"li": "abefa23a2bbcd406__li",
+		"span": "_25d7fa87ee25b851__span"
+	};
+
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/use-render/useRender.mjs
 /**
 	* Renders a Base UI element.
 	*
@@ -702,92 +878,108 @@ react = __toESM(react, 1);
 		return useRenderElement(params.defaultTagName ?? "div", params, params);
 	}
 
+// \0wp-global:wp.compose
+	var require__wp_global_wp$5 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.compose;
+	}));
+
+// \0wp-global:wp.a11y
+	var require__wp_global_wp$4 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.a11y;
+	}));
+
+// \0wp-global:wp.primitives
+	var require__wp_global_wp$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.primitives;
+	}));
+
 // packages/icons/build-module/library/check.mjs
-	var check_default = /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.SVG, {
+	var import__wp_global_wp$5 = require__wp_global_wp$3();
+	var check_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M7 12L10 15L17 8" })
+		children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, { d: "M7 12L10 15L17 8" })
 	});
 
 // packages/icons/build-module/library/footer.mjs
-	var footer_default = /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(_wordpress_primitives.SVG, {
+	var footer_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_wp$5.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M9.75 4.75H18C18.6904 4.75 19.25 5.30964 19.25 6V14.25M9.75 4.75H6C5.30964 4.75 4.75 5.30964 4.75 6V14.25M9.75 4.75V14.25M19.25 14.25V18C19.25 18.6904 18.6904 19.25 18 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V14.25M19.25 14.25H9.75M9.75 14.25H4.75" }), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, {
+		children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, { d: "M9.75 4.75H18C18.6904 4.75 19.25 5.30964 19.25 6V14.25M9.75 4.75H6C5.30964 4.75 4.75 5.30964 4.75 6V14.25M9.75 4.75V14.25M19.25 14.25V18C19.25 18.6904 18.6904 19.25 18 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V14.25M19.25 14.25H9.75M9.75 14.25H4.75" }), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, {
 			d: "M19.25 15.5V18C19.25 18.6904 18.6904 19.25 18 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V15.5C4.75 14.8096 5.30964 14.25 6 14.25H18C18.6904 14.25 19.25 14.8096 19.25 15.5Z",
 			fill: "currentColor"
 		})]
 	});
 
 // packages/icons/build-module/library/header.mjs
-	var header_default = /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(_wordpress_primitives.SVG, {
+	var header_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_wp$5.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M9.75 19.25H18C18.6904 19.25 19.25 18.6904 19.25 18V9.75M9.75 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V9.75M9.75 19.25V9.75M19.25 9.75V6C19.25 5.30964 18.6904 4.75 18 4.75H6C5.30964 4.75 4.75 5.30964 4.75 6V9.75M19.25 9.75H9.75M9.75 9.75H4.75" }), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, {
+		children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, { d: "M9.75 19.25H18C18.6904 19.25 19.25 18.6904 19.25 18V9.75M9.75 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V9.75M9.75 19.25V9.75M19.25 9.75V6C19.25 5.30964 18.6904 4.75 18 4.75H6C5.30964 4.75 4.75 5.30964 4.75 6V9.75M19.25 9.75H9.75M9.75 9.75H4.75" }), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, {
 			d: "M19.25 8.5V6C19.25 5.30964 18.6904 4.75 18 4.75H6C5.30964 4.75 4.75 5.30964 4.75 6V8.5C4.75 9.19036 5.30964 9.75 6 9.75H18C18.6904 9.75 19.25 9.19036 19.25 8.5Z",
 			fill: "currentColor"
 		})]
 	});
 
 // packages/icons/build-module/library/navigation-overlay.mjs
-	var navigation_overlay_default = /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(_wordpress_primitives.SVG, {
+	var navigation_overlay_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_wp$5.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M4.75 9.25V16C4.75 16.6904 5.30964 17.25 6 17.25H8M4.75 9.25V6C4.75 5.30964 5.30964 4.75 6 4.75H16C16.6904 4.75 17.25 5.30964 17.25 6V8M4.75 9.25H8" }), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, {
+		children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, { d: "M4.75 9.25V16C4.75 16.6904 5.30964 17.25 6 17.25H8M4.75 9.25V6C4.75 5.30964 5.30964 4.75 6 4.75H16C16.6904 4.75 17.25 5.30964 17.25 6V8M4.75 9.25H8" }), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, {
 			d: "M10.75 11.25C10.75 10.9739 10.9739 10.75 11.25 10.75H18.75C19.0261 10.75 19.25 10.9739 19.25 11.25V18.75C19.25 19.0261 19.0261 19.25 18.75 19.25H11.25C10.9739 19.25 10.75 19.0261 10.75 18.75V11.25Z",
 			fill: "currentColor"
 		})]
 	});
 
 // packages/icons/build-module/library/sidebar.mjs
-	var sidebar_default = /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(_wordpress_primitives.SVG, {
+	var sidebar_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_wp$5.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M9.75 19.25H18C18.6904 19.25 19.25 18.6904 19.25 18V9.75M9.75 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V9.75M9.75 19.25V9.75M19.25 9.75V6C19.25 5.30964 18.6904 4.75 18 4.75H6C5.30964 4.75 4.75 5.30964 4.75 6V9.75M19.25 9.75H9.75M9.75 9.75H4.75" }), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, {
+		children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, { d: "M9.75 19.25H18C18.6904 19.25 19.25 18.6904 19.25 18V9.75M9.75 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V9.75M9.75 19.25V9.75M19.25 9.75V6C19.25 5.30964 18.6904 4.75 18 4.75H6C5.30964 4.75 4.75 5.30964 4.75 6V9.75M19.25 9.75H9.75M9.75 9.75H4.75" }), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, {
 			d: "M6 19.25H9.75V9.75H4.75V18C4.75 18.6904 5.30964 19.25 6 19.25Z",
 			fill: "currentColor"
 		})]
 	});
 
 // packages/icons/build-module/library/symbol-filled.mjs
-	var symbol_filled_default = /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(_wordpress_primitives.SVG, {
+	var symbol_filled_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_wp$5.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, {
+		children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, {
 			d: "M15.2071 6.20711L20.2929 11.2929C20.6834 11.6834 20.6834 12.3166 20.2929 12.7071L15.2071 17.7929C14.8166 18.1834 14.1834 18.1834 13.7929 17.7929L8.70711 12.7071C8.31658 12.3166 8.31658 11.6834 8.70711 11.2929L13.7929 6.20711C14.1834 5.81658 14.8166 5.81658 15.2071 6.20711Z",
 			fill: "currentColor"
-		}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M9.5 5.5L3.70711 11.2929C3.31658 11.6834 3.31658 12.3166 3.70711 12.7071L9.5 18.5" })]
+		}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, { d: "M9.5 5.5L3.70711 11.2929C3.31658 11.6834 3.31658 12.3166 3.70711 12.7071L9.5 18.5" })]
 	});
 
 // packages/icons/build-module/library/symbol.mjs
-	var symbol_default = /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(_wordpress_primitives.SVG, {
+	var symbol_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_wp$5.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M15.2071 6.20711L20.2929 11.2929C20.6834 11.6834 20.6834 12.3166 20.2929 12.7071L15.2071 17.7929C14.8166 18.1834 14.1834 18.1834 13.7929 17.7929L8.70711 12.7071C8.31658 12.3166 8.31658 11.6834 8.70711 11.2929L13.7929 6.20711C14.1834 5.81658 14.8166 5.81658 15.2071 6.20711Z" }), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M9.5 5.5L3.70711 11.2929C3.31658 11.6834 3.31658 12.3166 3.70711 12.7071L9.5 18.5" })]
+		children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, { d: "M15.2071 6.20711L20.2929 11.2929C20.6834 11.6834 20.6834 12.3166 20.2929 12.7071L15.2071 17.7929C14.8166 18.1834 14.1834 18.1834 13.7929 17.7929L8.70711 12.7071C8.31658 12.3166 8.31658 11.6834 8.70711 11.2929L13.7929 6.20711C14.1834 5.81658 14.8166 5.81658 15.2071 6.20711Z" }), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$5.Path, { d: "M9.5 5.5L3.70711 11.2929C3.31658 11.6834 3.31658 12.3166 3.70711 12.7071L9.5 18.5" })]
 	});
 
-// packages/ui/build-module/text/text.mjs
+// packages/ui/build-module/text/style.module.scss.mjs
 	const STYLE_HASH_ATTRIBUTE$1 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -902,24 +1094,13 @@ react = __toESM(react, 1);
 		"body-md": "_330441fcf3fa3e88__body-md",
 		"body-sm": "cf8040c939c453ff__body-sm"
 	};
-	registerStyle$1("b92a7a208a", ".b09f93ca9db3975d__button{box-sizing:var(--_gcd-button-box-sizing,border-box);font-family:var(--_gcd-button-font-family,inherit);font-size:var(--_gcd-button-font-size,inherit);font-weight:var(--_gcd-button-font-weight,inherit)}._3b1f4d7ae484fd26__input{box-sizing:var(--_gcd-input-box-sizing,border-box);font-family:var(--_gcd-input-font-family,inherit);font-size:var(--_gcd-input-font-size,inherit);font-weight:var(--_gcd-input-font-weight,inherit);margin:var(--_gcd-input-margin,0);&::placeholder{color:var(--_gcd-input-placeholder-color,var(--wpds-color-foreground-interactive-neutral-weak,#6e6e6e))}&:is(textarea,[type=text],[type=password],[type=color],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){background-color:var(--_gcd-input-background-color,transparent);border:var(--_gcd-input-border,none);border-radius:var(--_gcd-input-border-radius,0);box-shadow:var(--_gcd-input-box-shadow,0 0 0 transparent);color:var(--_gcd-input-color,var(--wpds-color-foreground-interactive-neutral,#1e1e1e));&:focus{border-color:var(--_gcd-input-border-color-focus,var(--wp-admin-theme-color));box-shadow:var(--_gcd-input-box-shadow-focus,none);outline:var(--_gcd-input-outline-focus,none)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);border-color:var(--_gcd-input-border-color-disabled,transparent);box-shadow:var(--_gcd-input-box-shadow-disabled,none);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}&:is(textarea,[type=text],[type=password],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){line-height:var(--_gcd-input-line-height,inherit);min-height:var(--_gcd-input-min-height,auto);padding:var(--_gcd-input-padding,0)}&:is(input):not([type]){&[readonly]{background-color:var(--_gcd-input-background-color,transparent)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}}.fb17c95f73a15f65__textarea{box-sizing:var(--_gcd-textarea-box-sizing,border-box);overflow:var(--_gcd-textarea-overflow,auto);resize:var(--_gcd-textarea-resize,block)}@property --_gcd-div-outline{syntax:\"*\";inherits:false}@property --_gcd-a-outline{syntax:\"*\";inherits:false}._9accb800c6690ecb__div{outline:var(--_gcd-div-outline,0 solid transparent)}p._34eaa4d831dd080e__p{font-size:var(--_gcd-p-font-size,13px);line-height:var(--_gcd-p-line-height,1.5);margin:var(--_gcd-p-margin,0)}:is(h1,h2,h3,h4,h5,h6)._582c55aabf0291c9__heading{color:var(--_gcd-heading-color,var(--wpds-color-foreground-content-neutral,#1e1e1e));font-size:var(--_gcd-heading-font-size,inherit);font-weight:var(--_gcd-heading-font-weight,var(--wpds-typography-font-weight-emphasis,600));margin:var(--_gcd-heading-margin,0)}.ff54babdded157be__a,.ff54babdded157be__a:is(:hover,:focus,:active){border-radius:var(--_gcd-a-border-radius,0);box-shadow:var(--_gcd-a-box-shadow,none);color:var(--_gcd-a-color,inherit);outline:var(--_gcd-a-outline,0 solid transparent);transition:var(--_gcd-a-transition,none)}.a975f2dfdaa36915__ol{list-style:var(--_gcd-ol-list-style,none);margin:var(--_gcd-ol-margin,0);padding-block:var(--_gcd-ol-padding-block,0);padding-inline:var(--_gcd-ol-padding-inline,0)}.b653a0298d3bb01d__li{margin:var(--_gcd-li-margin,0)}[role=treeitem] span.af98d421cd1131bd__span[aria-hidden]{display:var(--_gcd-span-display,inline);font-family:var(--_gcd-span-font-family,inherit);font-size:var(--_gcd-span-font-size,inherit);line-height:var(--_gcd-span-line-height,1);pointer-events:var(--_gcd-span-pointer-events,auto);position:var(--_gcd-span-position,static)}");
-	var global_css_defense_module_default = {
-		"button": "b09f93ca9db3975d__button",
-		"input": "_3b1f4d7ae484fd26__input",
-		"textarea": "fb17c95f73a15f65__textarea",
-		"div": "_9accb800c6690ecb__div",
-		"p": "_34eaa4d831dd080e__p",
-		"heading": "_582c55aabf0291c9__heading",
-		"a": "ff54babdded157be__a",
-		"ol": "a975f2dfdaa36915__ol",
-		"li": "b653a0298d3bb01d__li",
-		"span": "af98d421cd1131bd__span"
-	};
-	/**
+
+// packages/ui/build-module/text/text.mjs
+/**
 	* A text component for rendering content with predefined typographic variants.
 	* Built on design tokens for consistent typography across the UI.
 	*/
-	const Text = (0, _wordpress_element.forwardRef)(function UnforwardedText({ variant = "body-md", render, className, ...props }, ref) {
+	const Text = (0, import__wp_global_wp$7.forwardRef)(function UnforwardedText({ variant = "body-md", render, className, ...props }, ref) {
 		return useRender({
 			render,
 			defaultTagName: "span",
@@ -928,7 +1109,7 @@ react = __toESM(react, 1);
 		});
 	});
 
-// packages/ui/build-module/stack/stack.mjs
+// packages/ui/build-module/stack/style.module.css.mjs
 	const STYLE_HASH_ATTRIBUTE = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -1032,6 +1213,8 @@ react = __toESM(react, 1);
 	}
 	registerStyle("67591fa198", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._8e8e79c1a2eec43b__stack{display:flex}}}");
 	var style_module_default = { "stack": "_8e8e79c1a2eec43b__stack" };
+
+// packages/ui/build-module/stack/stack.mjs
 	const gapTokens = {
 		xs: "var(--wpds-dimension-gap-xs, 4px)",
 		sm: "var(--wpds-dimension-gap-sm, 8px)",
@@ -1045,7 +1228,7 @@ react = __toESM(react, 1);
 	* A flexible layout component using CSS Flexbox for consistent spacing and alignment.
 	* Built on design tokens for predictable spacing values.
 	*/
-	const Stack = (0, _wordpress_element.forwardRef)(function UnforwardedStack({ direction, gap, align, justify, wrap, render, ...props }, ref) {
+	const Stack = (0, import__wp_global_wp$7.forwardRef)(function UnforwardedStack({ direction, gap, align, justify, wrap, render, ...props }, ref) {
 		const style = {
 			gap: gap && gapTokens[gap],
 			alignItems: align,
@@ -1063,15 +1246,28 @@ react = __toESM(react, 1);
 		});
 	});
 
+// \0wp-global:wp.notices
+	var require__wp_global_wp$2 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.notices;
+	}));
+
+// \0wp-global:wp.htmlEntities
+	var require__wp_global_wp$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.htmlEntities;
+	}));
+
 // packages/patterns/build-module/components/category-selector.mjs
+	var import__wp_global_wp$2 = require__wp_global_wp$2();
+	var import__wp_global_wp$3 = require__wp_global_wp$5();
+	var import__wp_global_wp$4 = require__wp_global_wp$1();
 	const unescapeString = (arg) => {
-		return (0, _wordpress_html_entities.decodeEntities)(arg);
+		return (0, import__wp_global_wp$4.decodeEntities)(arg);
 	};
 	const CATEGORY_SLUG = "wp_pattern_category";
 	function CategorySelector({ categoryTerms, onChange, categoryMap }) {
-		const [search, setSearch] = (0, _wordpress_element.useState)("");
-		const debouncedSearch = (0, _wordpress_compose.useDebounce)(setSearch, 500);
-		const suggestions = (0, _wordpress_element.useMemo)(() => {
+		const [search, setSearch] = (0, import__wp_global_wp$7.useState)("");
+		const debouncedSearch = (0, import__wp_global_wp$3.useDebounce)(setSearch, 500);
+		const suggestions = (0, import__wp_global_wp$7.useMemo)(() => {
 			return Array.from(categoryMap.values()).map((category) => unescapeString(category.label)).filter((category) => {
 				if (search !== "") return category.toLowerCase().includes(search.toLowerCase());
 				return true;
@@ -1083,13 +1279,13 @@ react = __toESM(react, 1);
 				return terms;
 			}, []));
 		}
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.FormTokenField, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.FormTokenField, {
 			className: "patterns-menu-items__convert-modal-categories",
 			value: categoryTerms,
 			suggestions,
 			onChange: handleChange,
 			onInputChange: debouncedSearch,
-			label: (0, _wordpress_i18n.__)("Categories"),
+			label: (0, import__wp_global_wp$8.__)("Categories"),
 			tokenizeOnBlur: true,
 			__experimentalExpandOnFocus: true
 		});
@@ -1105,15 +1301,15 @@ react = __toESM(react, 1);
 	* @return The merged categories map and the callback function to find or create a category.
 	*/
 	function useAddPatternCategory() {
-		const { saveEntityRecord, invalidateResolution } = (0, _wordpress_data.useDispatch)(_wordpress_core_data.store);
-		const { corePatternCategories, userPatternCategories } = (0, _wordpress_data.useSelect)((select) => {
-			const { getUserPatternCategories, getBlockPatternCategories } = select(_wordpress_core_data.store);
+		const { saveEntityRecord, invalidateResolution } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$11.store);
+		const { corePatternCategories, userPatternCategories } = (0, import__wp_global_wp$13.useSelect)((select) => {
+			const { getUserPatternCategories, getBlockPatternCategories } = select(import__wp_global_wp$11.store);
 			return {
 				corePatternCategories: getBlockPatternCategories(),
 				userPatternCategories: getUserPatternCategories()
 			};
 		}, []);
-		const categoryMap = (0, _wordpress_element.useMemo)(() => {
+		const categoryMap = (0, import__wp_global_wp$7.useMemo)(() => {
 			const uniqueCategories = /* @__PURE__ */ new Map();
 			userPatternCategories.forEach((category) => {
 				uniqueCategories.set(category.label.toLowerCase(), {
@@ -1154,23 +1350,23 @@ react = __toESM(react, 1);
 
 // packages/patterns/build-module/components/create-pattern-modal.mjs
 	function CreatePatternModal({ className = "patterns-menu-items__convert-modal", modalTitle, ...restProps }) {
-		const defaultModalTitle = (0, _wordpress_data.useSelect)((select) => select(_wordpress_core_data.store).getPostType(PATTERN_TYPES.user)?.labels?.add_new_item, []);
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Modal, {
+		const defaultModalTitle = (0, import__wp_global_wp$13.useSelect)((select) => select(import__wp_global_wp$11.store).getPostType(PATTERN_TYPES.user)?.labels?.add_new_item, []);
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Modal, {
 			title: modalTitle || defaultModalTitle,
 			onRequestClose: restProps.onClose,
 			overlayClassName: className,
 			focusOnMount: "firstContentElement",
 			size: "small",
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(CreatePatternModalContents, { ...restProps })
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(CreatePatternModalContents, { ...restProps })
 		});
 	}
-	function CreatePatternModalContents({ confirmLabel = (0, _wordpress_i18n.__)("Add"), defaultCategories = [], content, onClose, onError, onSuccess, defaultSyncType = PATTERN_SYNC_TYPES.full, defaultTitle = "" }) {
-		const [syncType, setSyncType] = (0, _wordpress_element.useState)(defaultSyncType);
-		const [categoryTerms, setCategoryTerms] = (0, _wordpress_element.useState)(defaultCategories);
-		const [title, setTitle] = (0, _wordpress_element.useState)(defaultTitle);
-		const [isSaving, setIsSaving] = (0, _wordpress_element.useState)(false);
-		const { createPattern } = unlock((0, _wordpress_data.useDispatch)(store));
-		const { createErrorNotice } = (0, _wordpress_data.useDispatch)(_wordpress_notices.store);
+	function CreatePatternModalContents({ confirmLabel = (0, import__wp_global_wp$8.__)("Add"), defaultCategories = [], content, onClose, onError, onSuccess, defaultSyncType = PATTERN_SYNC_TYPES.full, defaultTitle = "" }) {
+		const [syncType, setSyncType] = (0, import__wp_global_wp$7.useState)(defaultSyncType);
+		const [categoryTerms, setCategoryTerms] = (0, import__wp_global_wp$7.useState)(defaultCategories);
+		const [title, setTitle] = (0, import__wp_global_wp$7.useState)(defaultTitle);
+		const [isSaving, setIsSaving] = (0, import__wp_global_wp$7.useState)(false);
+		const { createPattern } = unlock((0, import__wp_global_wp$13.useDispatch)(store));
+		const { createErrorNotice } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$2.store);
 		const { categoryMap, findOrCreateTerm } = useAddPatternCategory();
 		async function onCreate(patternTitle, sync) {
 			if (!title || isSaving) return;
@@ -1193,47 +1389,47 @@ react = __toESM(react, 1);
 				setTitle("");
 			}
 		}
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)("form", {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("form", {
 			onSubmit: (event) => {
 				event.preventDefault();
 				onCreate(title, syncType);
 			},
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 				direction: "column",
 				gap: "lg",
 				children: [
-					/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.TextControl, {
-						label: (0, _wordpress_i18n.__)("Name"),
+					/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.TextControl, {
+						label: (0, import__wp_global_wp$8.__)("Name"),
 						value: title,
 						onChange: setTitle,
-						placeholder: (0, _wordpress_i18n.__)("My pattern"),
+						placeholder: (0, import__wp_global_wp$8.__)("My pattern"),
 						className: "patterns-create-modal__name-input"
 					}),
-					/* @__PURE__ */ (0, react_jsx_runtime.jsx)(CategorySelector, {
+					/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(CategorySelector, {
 						categoryTerms,
 						onChange: setCategoryTerms,
 						categoryMap
 					}),
-					/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.ToggleControl, {
-						label: (0, _wordpress_i18n._x)("Synced", "pattern (singular)"),
-						help: (0, _wordpress_i18n.__)("Sync this pattern across multiple locations."),
+					/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.ToggleControl, {
+						label: (0, import__wp_global_wp$8._x)("Synced", "pattern (singular)"),
+						help: (0, import__wp_global_wp$8.__)("Sync this pattern across multiple locations."),
 						checked: syncType === PATTERN_SYNC_TYPES.full,
 						onChange: () => {
 							setSyncType(syncType === PATTERN_SYNC_TYPES.full ? PATTERN_SYNC_TYPES.unsynced : PATTERN_SYNC_TYPES.full);
 						}
 					}),
-					/* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+					/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 						gap: "sm",
 						justify: "end",
-						children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+						children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 							__next40pxDefaultSize: true,
 							variant: "tertiary",
 							onClick: () => {
 								onClose();
 								setTitle("");
 							},
-							children: (0, _wordpress_i18n.__)("Cancel")
-						}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+							children: (0, import__wp_global_wp$8.__)("Cancel")
+						}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 							__next40pxDefaultSize: true,
 							variant: "primary",
 							type: "submit",
@@ -1253,9 +1449,9 @@ react = __toESM(react, 1);
 		return categories.user?.filter((category) => pattern.wp_pattern_category?.includes(category.id)).map((category) => category.label);
 	}
 	function useDuplicatePatternProps({ pattern, onSuccess }) {
-		const { createSuccessNotice } = (0, _wordpress_data.useDispatch)(_wordpress_notices.store);
-		const categories = (0, _wordpress_data.useSelect)((select) => {
-			const { getUserPatternCategories, getBlockPatternCategories } = select(_wordpress_core_data.store);
+		const { createSuccessNotice } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$2.store);
+		const categories = (0, import__wp_global_wp$13.useSelect)((select) => {
+			const { getUserPatternCategories, getBlockPatternCategories } = select(import__wp_global_wp$11.store);
 			return {
 				core: getBlockPatternCategories(),
 				user: getUserPatternCategories()
@@ -1266,15 +1462,15 @@ react = __toESM(react, 1);
 			content: pattern.content,
 			defaultCategories: getTermLabels(pattern, categories),
 			defaultSyncType: pattern.type !== PATTERN_TYPES.user ? PATTERN_SYNC_TYPES.unsynced : pattern.wp_pattern_sync_status || PATTERN_SYNC_TYPES.full,
-			defaultTitle: (0, _wordpress_i18n.sprintf)(
+			defaultTitle: (0, import__wp_global_wp$8.sprintf)(
 				/** translators: %s: Existing pattern title */
-				(0, _wordpress_i18n._x)("%s (Copy)", "pattern"),
+				(0, import__wp_global_wp$8._x)("%s (Copy)", "pattern"),
 				typeof pattern.title === "string" ? pattern.title : pattern.title.raw
 			),
 			onSuccess: ({ pattern: newPattern }) => {
-				createSuccessNotice((0, _wordpress_i18n.sprintf)(
+				createSuccessNotice((0, import__wp_global_wp$8.sprintf)(
 					/** translators: %s: The new pattern's title e.g. 'Call to action (copy)'. */
-					(0, _wordpress_i18n._x)("\"%s\" duplicated.", "pattern"),
+					(0, import__wp_global_wp$8._x)("\"%s\" duplicated.", "pattern"),
 					newPattern.title.raw
 				), {
 					type: "snackbar",
@@ -1290,19 +1486,25 @@ react = __toESM(react, 1);
 			onSuccess
 		});
 		if (!pattern) return null;
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(CreatePatternModal, {
-			modalTitle: (0, _wordpress_i18n.__)("Duplicate pattern"),
-			confirmLabel: (0, _wordpress_i18n.__)("Duplicate"),
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(CreatePatternModal, {
+			modalTitle: (0, import__wp_global_wp$8.__)("Duplicate pattern"),
+			confirmLabel: (0, import__wp_global_wp$8.__)("Duplicate"),
 			onClose,
 			onError: onClose,
 			...duplicatedProps
 		});
 	}
 
+// \0wp-global:wp.url
+	var require__wp_global_wp = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.url;
+	}));
+
 // packages/patterns/build-module/components/create-template-part-modal/utils.mjs
+	var import__wp_global_wp$1 = require__wp_global_wp();
 	const EMPTY_ARRAY = [];
 	function useExistingTemplateParts() {
-		return (0, _wordpress_data.useSelect)((select) => select(_wordpress_core_data.store).getEntityRecords("postType", "wp_template_part", { per_page: -1 }) ?? EMPTY_ARRAY, []);
+		return (0, import__wp_global_wp$13.useSelect)((select) => select(import__wp_global_wp$11.store).getEntityRecords("postType", "wp_template_part", { per_page: -1 }) ?? EMPTY_ARRAY, []);
 	}
 	/**
 	* Return a unique template part title based on
@@ -1329,7 +1531,7 @@ react = __toESM(react, 1);
 	* @return A valid template part slug.
 	*/
 	function getCleanTemplatePartSlug(title) {
-		return (0, _wordpress_url.cleanForSlug)(title).replace(/[^\w-]+/g, "") || "wp-custom-part";
+		return (0, import__wp_global_wp$1.cleanForSlug)(title).replace(/[^\w-]+/g, "") || "wp-custom-part";
 	}
 
 // packages/patterns/build-module/components/create-template-part-modal/index.mjs
@@ -1345,14 +1547,14 @@ react = __toESM(react, 1);
 	* @param props.modalTitle
 	*/
 	function CreateTemplatePartModal({ modalTitle, ...restProps }) {
-		const defaultModalTitle = (0, _wordpress_data.useSelect)((select) => select(_wordpress_core_data.store).getPostType("wp_template_part")?.labels?.add_new_item, []);
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Modal, {
+		const defaultModalTitle = (0, import__wp_global_wp$13.useSelect)((select) => select(import__wp_global_wp$11.store).getPostType("wp_template_part")?.labels?.add_new_item, []);
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Modal, {
 			title: modalTitle || defaultModalTitle,
 			onRequestClose: restProps.closeModal,
 			overlayClassName: "patterns-create-template-part-modal",
 			focusOnMount: "firstContentElement",
 			size: "medium",
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(CreateTemplatePartModalContents, { ...restProps })
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(CreateTemplatePartModalContents, { ...restProps })
 		});
 	}
 	/**
@@ -1381,15 +1583,15 @@ react = __toESM(react, 1);
 	* @param {Function} [props.onError]                   - Function to call when there is an error creating the template part.
 	* @param {string}   [props.defaultTitle='']           - The default title for the template part.
 	*/
-	function CreateTemplatePartModalContents({ defaultArea = "uncategorized", blocks = [], confirmLabel = (0, _wordpress_i18n.__)("Add"), closeModal, onCreate, onError, defaultTitle = "" }) {
-		const { createErrorNotice } = (0, _wordpress_data.useDispatch)(_wordpress_notices.store);
-		const { saveEntityRecord } = (0, _wordpress_data.useDispatch)(_wordpress_core_data.store);
+	function CreateTemplatePartModalContents({ defaultArea = "uncategorized", blocks = [], confirmLabel = (0, import__wp_global_wp$8.__)("Add"), closeModal, onCreate, onError, defaultTitle = "" }) {
+		const { createErrorNotice } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$2.store);
+		const { saveEntityRecord } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$11.store);
 		const existingTemplateParts = useExistingTemplateParts();
-		const [title, setTitle] = (0, _wordpress_element.useState)(defaultTitle);
-		const [area, setArea] = (0, _wordpress_element.useState)(defaultArea);
-		const [isSubmitting, setIsSubmitting] = (0, _wordpress_element.useState)(false);
-		const instanceId = (0, _wordpress_compose.useInstanceId)(CreateTemplatePartModal);
-		const defaultTemplatePartAreas = (0, _wordpress_data.useSelect)((select) => select(_wordpress_core_data.store).getCurrentTheme()?.default_template_part_areas, []);
+		const [title, setTitle] = (0, import__wp_global_wp$7.useState)(defaultTitle);
+		const [area, setArea] = (0, import__wp_global_wp$7.useState)(defaultArea);
+		const [isSubmitting, setIsSubmitting] = (0, import__wp_global_wp$7.useState)(false);
+		const instanceId = (0, import__wp_global_wp$3.useInstanceId)(CreateTemplatePartModal);
+		const defaultTemplatePartAreas = (0, import__wp_global_wp$13.useSelect)((select) => select(import__wp_global_wp$11.store).getCurrentTheme()?.default_template_part_areas, []);
 		async function createTemplatePart() {
 			if (!title || isSubmitting) return;
 			try {
@@ -1399,44 +1601,44 @@ react = __toESM(react, 1);
 				await onCreate(await saveEntityRecord("postType", "wp_template_part", {
 					slug: cleanSlug,
 					title: uniqueTitle,
-					content: (0, _wordpress_blocks.serialize)(blocks),
+					content: (0, import__wp_global_wp$10.serialize)(blocks),
 					area
 				}, { throwOnError: true }));
 			} catch (error) {
-				const errorMessage = error instanceof Error && "code" in error && error.message && error.code !== "unknown_error" ? error.message : (0, _wordpress_i18n.__)("An error occurred while creating the template part.");
+				const errorMessage = error instanceof Error && "code" in error && error.message && error.code !== "unknown_error" ? error.message : (0, import__wp_global_wp$8.__)("An error occurred while creating the template part.");
 				createErrorNotice(errorMessage, { type: "snackbar" });
 				onError?.();
 			} finally {
 				setIsSubmitting(false);
 			}
 		}
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)("form", {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("form", {
 			onSubmit: async (event) => {
 				event.preventDefault();
 				await createTemplatePart();
 			},
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(_wordpress_components.__experimentalVStack, {
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_wp$6.__experimentalVStack, {
 				spacing: "4",
 				children: [
-					/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.TextControl, {
-						label: (0, _wordpress_i18n.__)("Name"),
+					/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.TextControl, {
+						label: (0, import__wp_global_wp$8.__)("Name"),
 						value: title,
 						onChange: setTitle,
 						required: true
 					}),
-					/* @__PURE__ */ (0, react_jsx_runtime.jsxs)("fieldset", {
+					/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)("fieldset", {
 						className: "patterns-create-template-part-modal__area-fieldset",
-						children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.BaseControl.VisualLabel, {
+						children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.BaseControl.VisualLabel, {
 							as: "legend",
-							children: (0, _wordpress_i18n.__)("Area")
-						}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
+							children: (0, import__wp_global_wp$8.__)("Area")
+						}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
 							className: "patterns-create-template-part-modal__area-radio-group",
 							children: (defaultTemplatePartAreas ?? []).map((item) => {
 								const icon = getTemplatePartIcon(item.icon);
-								return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)("div", {
+								return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)("div", {
 									className: "patterns-create-template-part-modal__area-radio-wrapper",
 									children: [
-										/* @__PURE__ */ (0, react_jsx_runtime.jsx)("input", {
+										/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("input", {
 											type: "radio",
 											id: getAreaRadioId(item.area, instanceId),
 											name: `patterns-create-template-part-modal__area-${instanceId}`,
@@ -1447,20 +1649,20 @@ react = __toESM(react, 1);
 											},
 											"aria-describedby": getAreaRadioDescriptionId(item.area, instanceId)
 										}),
-										/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Icon, {
+										/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Icon, {
 											icon,
 											className: "patterns-create-template-part-modal__area-radio-icon"
 										}),
-										/* @__PURE__ */ (0, react_jsx_runtime.jsx)("label", {
+										/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("label", {
 											htmlFor: getAreaRadioId(item.area, instanceId),
 											className: "patterns-create-template-part-modal__area-radio-label",
 											children: item.label
 										}),
-										/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Icon, {
+										/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Icon, {
 											icon: check_default,
 											className: "patterns-create-template-part-modal__area-radio-checkmark"
 										}),
-										/* @__PURE__ */ (0, react_jsx_runtime.jsx)("p", {
+										/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("p", {
 											className: "patterns-create-template-part-modal__area-radio-description",
 											id: getAreaRadioDescriptionId(item.area, instanceId),
 											children: item.description
@@ -1470,16 +1672,16 @@ react = __toESM(react, 1);
 							})
 						})]
 					}),
-					/* @__PURE__ */ (0, react_jsx_runtime.jsxs)(_wordpress_components.__experimentalHStack, {
+					/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_wp$6.__experimentalHStack, {
 						justify: "right",
-						children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+						children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 							__next40pxDefaultSize: true,
 							variant: "tertiary",
 							onClick: () => {
 								closeModal();
 							},
-							children: (0, _wordpress_i18n.__)("Cancel")
-						}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+							children: (0, import__wp_global_wp$8.__)("Cancel")
+						}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 							__next40pxDefaultSize: true,
 							variant: "primary",
 							type: "submit",
@@ -1495,11 +1697,11 @@ react = __toESM(react, 1);
 
 // packages/patterns/build-module/components/rename-pattern-modal.mjs
 	function RenamePatternModal({ onClose, onError, onSuccess, pattern, ...props }) {
-		const originalName = (0, _wordpress_html_entities.decodeEntities)(pattern.title);
-		const [name, setName] = (0, _wordpress_element.useState)(originalName);
-		const [isSaving, setIsSaving] = (0, _wordpress_element.useState)(false);
-		const { editEntityRecord, __experimentalSaveSpecifiedEntityEdits: saveSpecifiedEntityEdits } = (0, _wordpress_data.useDispatch)(_wordpress_core_data.store);
-		const { createSuccessNotice, createErrorNotice } = (0, _wordpress_data.useDispatch)(_wordpress_notices.store);
+		const originalName = (0, import__wp_global_wp$4.decodeEntities)(pattern.title);
+		const [name, setName] = (0, import__wp_global_wp$7.useState)(originalName);
+		const [isSaving, setIsSaving] = (0, import__wp_global_wp$7.useState)(false);
+		const { editEntityRecord, __experimentalSaveSpecifiedEntityEdits: saveSpecifiedEntityEdits } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$11.store);
+		const { createSuccessNotice, createErrorNotice } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$2.store);
 		const onRename = async (event) => {
 			event.preventDefault();
 			if (!name || name === pattern.title || isSaving) return;
@@ -1510,14 +1712,14 @@ react = __toESM(react, 1);
 				onClose?.();
 				const savedRecord = await saveSpecifiedEntityEdits("postType", pattern.type, pattern.id, ["title"], { throwOnError: true });
 				onSuccess?.(savedRecord);
-				createSuccessNotice((0, _wordpress_i18n.__)("Pattern renamed"), {
+				createSuccessNotice((0, import__wp_global_wp$8.__)("Pattern renamed"), {
 					type: "snackbar",
 					id: "pattern-update"
 				});
 			} catch (error) {
 				onError?.();
 				const restError = error;
-				const errorMessage = restError.message && restError.code !== "unknown_error" ? restError.message : (0, _wordpress_i18n.__)("An error occurred while renaming the pattern.");
+				const errorMessage = restError.message && restError.code !== "unknown_error" ? restError.message : (0, import__wp_global_wp$8.__)("An error occurred while renaming the pattern.");
 				createErrorNotice(errorMessage, {
 					type: "snackbar",
 					id: "pattern-update"
@@ -1531,35 +1733,35 @@ react = __toESM(react, 1);
 			onClose?.();
 			setName("");
 		};
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Modal, {
-			title: (0, _wordpress_i18n.__)("Rename"),
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Modal, {
+			title: (0, import__wp_global_wp$8.__)("Rename"),
 			...props,
 			onRequestClose: onClose,
 			focusOnMount: "firstContentElement",
 			size: "small",
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)("form", {
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("form", {
 				onSubmit: onRename,
-				children: /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+				children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 					direction: "column",
 					gap: "lg",
-					children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.TextControl, {
-						label: (0, _wordpress_i18n.__)("Name"),
+					children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.TextControl, {
+						label: (0, import__wp_global_wp$8.__)("Name"),
 						value: name,
 						onChange: setName,
 						required: true
-					}), /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+					}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 						gap: "sm",
 						justify: "end",
-						children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+						children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 							__next40pxDefaultSize: true,
 							variant: "tertiary",
 							onClick: onRequestClose,
-							children: (0, _wordpress_i18n.__)("Cancel")
-						}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+							children: (0, import__wp_global_wp$8.__)("Cancel")
+						}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 							__next40pxDefaultSize: true,
 							variant: "primary",
 							type: "submit",
-							children: (0, _wordpress_i18n.__)("Save")
+							children: (0, import__wp_global_wp$8.__)("Save")
 						})]
 					})]
 				})
@@ -1574,29 +1776,29 @@ react = __toESM(react, 1);
 	* @return The menu control or null.
 	*/
 	function PatternConvertButton({ clientIds, rootClientId, closeBlockSettingsMenu }) {
-		const { createSuccessNotice } = (0, _wordpress_data.useDispatch)(_wordpress_notices.store);
-		const { replaceBlocks, updateBlockAttributes } = (0, _wordpress_data.useDispatch)(_wordpress_block_editor.store);
-		const { setEditingPattern } = unlock((0, _wordpress_data.useDispatch)(store));
-		const [isModalOpen, setIsModalOpen] = (0, _wordpress_element.useState)(false);
-		const { getBlockAttributes } = (0, _wordpress_data.useSelect)(_wordpress_block_editor.store);
-		const canConvert = (0, _wordpress_data.useSelect)((select) => {
-			const { canUser } = select(_wordpress_core_data.store);
-			const { getBlocksByClientId, canInsertBlockType, getBlockRootClientId } = select(_wordpress_block_editor.store);
+		const { createSuccessNotice } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$2.store);
+		const { replaceBlocks, updateBlockAttributes } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$12.store);
+		const { setEditingPattern } = unlock((0, import__wp_global_wp$13.useDispatch)(store));
+		const [isModalOpen, setIsModalOpen] = (0, import__wp_global_wp$7.useState)(false);
+		const { getBlockAttributes } = (0, import__wp_global_wp$13.useSelect)(import__wp_global_wp$12.store);
+		const canConvert = (0, import__wp_global_wp$13.useSelect)((select) => {
+			const { canUser } = select(import__wp_global_wp$11.store);
+			const { getBlocksByClientId, canInsertBlockType, getBlockRootClientId } = select(import__wp_global_wp$12.store);
 			const rootId = rootClientId || (clientIds.length > 0 ? getBlockRootClientId(clientIds[0]) : void 0);
 			const blocks = getBlocksByClientId(clientIds) ?? [];
 			const hasReusableBlockSupport = (blockName) => {
-				const blockType = (0, _wordpress_blocks.getBlockType)(blockName);
+				const blockType = (0, import__wp_global_wp$10.getBlockType)(blockName);
 				const hasParent = blockType && "parent" in blockType;
-				return (0, _wordpress_blocks.hasBlockSupport)(blockName, "reusable", !hasParent);
+				return (0, import__wp_global_wp$10.hasBlockSupport)(blockName, "reusable", !hasParent);
 			};
-			const isSyncedPattern = blocks.length === 1 && blocks[0] && (0, _wordpress_blocks.isReusableBlock)(blocks[0]) && !!select(_wordpress_core_data.store).getEntityRecord("postType", "wp_block", blocks[0].attributes.ref);
+			const isSyncedPattern = blocks.length === 1 && blocks[0] && (0, import__wp_global_wp$10.isReusableBlock)(blocks[0]) && !!select(import__wp_global_wp$11.store).getEntityRecord("postType", "wp_block", blocks[0].attributes.ref);
 			return !(blocks.length === 1 && blocks?.[0]?.attributes?.metadata?.patternName) && !isSyncedPattern && canInsertBlockType("core/block", rootId) && blocks.every((block) => !!block && block.isValid && hasReusableBlockSupport(block.name)) && !!canUser("create", {
 				kind: "postType",
 				name: "wp_block"
 			});
 		}, [clientIds, rootClientId]);
-		const { getBlocksByClientId } = (0, _wordpress_data.useSelect)(_wordpress_block_editor.store);
-		const getContent = (0, _wordpress_element.useCallback)(() => (0, _wordpress_blocks.serialize)(getBlocksByClientId(clientIds)), [getBlocksByClientId, clientIds]);
+		const { getBlocksByClientId } = (0, import__wp_global_wp$13.useSelect)(import__wp_global_wp$12.store);
+		const getContent = (0, import__wp_global_wp$7.useCallback)(() => (0, import__wp_global_wp$10.serialize)(getBlocksByClientId(clientIds)), [getBlocksByClientId, clientIds]);
 		if (!canConvert) return null;
 		const handleSuccess = ({ pattern }) => {
 			if (pattern.wp_pattern_sync_status === PATTERN_SYNC_TYPES.unsynced) {
@@ -1609,17 +1811,17 @@ react = __toESM(react, 1);
 					} });
 				}
 			} else {
-				const newBlock = (0, _wordpress_blocks.createBlock)("core/block", { ref: pattern.id });
+				const newBlock = (0, import__wp_global_wp$10.createBlock)("core/block", { ref: pattern.id });
 				replaceBlocks(clientIds, newBlock);
 				setEditingPattern(newBlock.clientId, true);
 			}
-			createSuccessNotice(pattern.wp_pattern_sync_status === PATTERN_SYNC_TYPES.unsynced ? (0, _wordpress_i18n.sprintf)(
+			createSuccessNotice(pattern.wp_pattern_sync_status === PATTERN_SYNC_TYPES.unsynced ? (0, import__wp_global_wp$8.sprintf)(
 				/** translators: %s: the name the user has given to the pattern. */
-				(0, _wordpress_i18n.__)("Unsynced pattern created: %s"),
+				(0, import__wp_global_wp$8.__)("Unsynced pattern created: %s"),
 				pattern.title.raw
-			) : (0, _wordpress_i18n.sprintf)(
+			) : (0, import__wp_global_wp$8.sprintf)(
 				/** translators: %s: the name the user has given to the pattern. */
-				(0, _wordpress_i18n.__)("Synced pattern created: %s"),
+				(0, import__wp_global_wp$8.__)("Synced pattern created: %s"),
 				pattern.title.raw
 			), {
 				type: "snackbar",
@@ -1628,13 +1830,13 @@ react = __toESM(react, 1);
 			setIsModalOpen(false);
 			closeBlockSettingsMenu();
 		};
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.MenuItem, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.MenuItem, {
 			icon: symbol_default,
 			onClick: () => setIsModalOpen(true),
 			"aria-expanded": isModalOpen,
 			"aria-haspopup": "dialog",
-			children: (0, _wordpress_i18n.__)("Create pattern")
-		}), isModalOpen && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(CreatePatternModal, {
+			children: (0, import__wp_global_wp$8.__)("Create pattern")
+		}), isModalOpen && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(CreatePatternModal, {
 			content: getContent,
 			onSuccess: (pattern) => {
 				handleSuccess(pattern);
@@ -1650,13 +1852,13 @@ react = __toESM(react, 1);
 
 // packages/patterns/build-module/components/patterns-manage-button.mjs
 	function PatternsManageButton({ clientId, onClose }) {
-		const [showConfirmDialog, setShowConfirmDialog] = (0, _wordpress_element.useState)(false);
-		const { attributes, canDetach, isVisible, managePatternsUrl, isSyncedPattern, isUnsyncedPattern, canEdit } = (0, _wordpress_data.useSelect)((select) => {
-			const { canRemoveBlock, getBlock, canEditBlock } = select(_wordpress_block_editor.store);
-			const { canUser } = select(_wordpress_core_data.store);
+		const [showConfirmDialog, setShowConfirmDialog] = (0, import__wp_global_wp$7.useState)(false);
+		const { attributes, canDetach, isVisible, managePatternsUrl, isSyncedPattern, isUnsyncedPattern, canEdit } = (0, import__wp_global_wp$13.useSelect)((select) => {
+			const { canRemoveBlock, getBlock, canEditBlock } = select(import__wp_global_wp$12.store);
+			const { canUser } = select(import__wp_global_wp$11.store);
 			const block = getBlock(clientId);
 			const _isUnsyncedPattern = !!block?.attributes?.metadata?.patternName;
-			const _isSyncedPattern = !!block && (0, _wordpress_blocks.isReusableBlock)(block) && !!canUser("read", {
+			const _isSyncedPattern = !!block && (0, import__wp_global_wp$10.isReusableBlock)(block) && !!canUser("read", {
 				kind: "postType",
 				name: "wp_block",
 				id: block.attributes.ref
@@ -1671,11 +1873,11 @@ react = __toESM(react, 1);
 				managePatternsUrl: canUser("create", {
 					kind: "postType",
 					name: "wp_template"
-				}) ? (0, _wordpress_url.addQueryArgs)("site-editor.php", { p: "/pattern" }) : (0, _wordpress_url.addQueryArgs)("edit.php", { post_type: "wp_block" })
+				}) ? (0, import__wp_global_wp$1.addQueryArgs)("site-editor.php", { p: "/pattern" }) : (0, import__wp_global_wp$1.addQueryArgs)("edit.php", { post_type: "wp_block" })
 			};
 		}, [clientId]);
-		const { updateBlockAttributes } = (0, _wordpress_data.useDispatch)(_wordpress_block_editor.store);
-		const { convertSyncedPatternToStatic } = unlock((0, _wordpress_data.useDispatch)(store));
+		const { updateBlockAttributes } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$12.store);
+		const { convertSyncedPatternToStatic } = unlock((0, import__wp_global_wp$13.useDispatch)(store));
 		if (!isVisible || !canEdit) return null;
 		const handleDetach = () => {
 			if (isSyncedPattern) convertSyncedPatternToStatic(clientId);
@@ -1686,46 +1888,47 @@ react = __toESM(react, 1);
 			onClose?.();
 			setShowConfirmDialog(false);
 		};
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [canDetach && /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.MenuItem, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [canDetach && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.MenuItem, {
 			onClick: () => setShowConfirmDialog(true),
-			children: (0, _wordpress_i18n.__)("Detach")
-		}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.__experimentalConfirmDialog, {
+			children: (0, import__wp_global_wp$8.__)("Detach")
+		}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.__experimentalConfirmDialog, {
 			isOpen: showConfirmDialog,
 			onConfirm: handleDetach,
 			onCancel: () => setShowConfirmDialog(false),
-			confirmButtonText: (0, _wordpress_i18n.__)("Detach"),
+			confirmButtonText: (0, import__wp_global_wp$8.__)("Detach"),
 			size: "medium",
-			title: (0, _wordpress_i18n.__)("Detach pattern?"),
+			title: (0, import__wp_global_wp$8.__)("Detach pattern?"),
 			__experimentalHideHeader: false,
-			children: isSyncedPattern ? (0, _wordpress_i18n.__)("The blocks will be separated from the original pattern and will be fully editable. Future changes to the pattern will not apply here.") : (0, _wordpress_i18n.__)("Blocks will no longer be associated with this pattern and will be fully editable.")
-		})] }), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.MenuItem, {
+			children: isSyncedPattern ? (0, import__wp_global_wp$8.__)("The blocks will be separated from the original pattern and will be fully editable. Future changes to the pattern will not apply here.") : (0, import__wp_global_wp$8.__)("Blocks will no longer be associated with this pattern and will be fully editable.")
+		})] }), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.MenuItem, {
 			href: managePatternsUrl,
-			children: (0, _wordpress_i18n.__)("Manage patterns")
+			children: (0, import__wp_global_wp$8.__)("Manage patterns")
 		})] });
 	}
 
 // packages/patterns/build-module/components/index.mjs
 	function PatternsMenuItems({ rootClientId }) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.BlockSettingsMenuControls, { children: ({ selectedClientIds, onClose }) => /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(PatternConvertButton, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$12.BlockSettingsMenuControls, { children: ({ selectedClientIds, onClose }) => /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(PatternConvertButton, {
 			clientIds: selectedClientIds,
 			rootClientId,
 			closeBlockSettingsMenu: onClose
-		}), selectedClientIds.length === 1 && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(PatternsManageButton, {
+		}), selectedClientIds.length === 1 && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(PatternsManageButton, {
 			clientId: selectedClientIds[0],
 			onClose
 		})] }) });
 	}
 
 // packages/patterns/build-module/components/rename-pattern-category-modal.mjs
+	var import__wp_global_wp = require__wp_global_wp$4();
 	function RenamePatternCategoryModal({ category, existingCategories, onClose, onError, onSuccess, ...props }) {
-		const id = (0, _wordpress_element.useId)();
-		const textControlRef = (0, _wordpress_element.useRef)(void 0);
-		const [name, setName] = (0, _wordpress_element.useState)((0, _wordpress_html_entities.decodeEntities)(category.name));
-		const [isSaving, setIsSaving] = (0, _wordpress_element.useState)(false);
-		const [validationMessage, setValidationMessage] = (0, _wordpress_element.useState)(false);
+		const id = (0, import__wp_global_wp$7.useId)();
+		const textControlRef = (0, import__wp_global_wp$7.useRef)(void 0);
+		const [name, setName] = (0, import__wp_global_wp$7.useState)((0, import__wp_global_wp$4.decodeEntities)(category.name));
+		const [isSaving, setIsSaving] = (0, import__wp_global_wp$7.useState)(false);
+		const [validationMessage, setValidationMessage] = (0, import__wp_global_wp$7.useState)(false);
 		const validationMessageId = validationMessage ? `patterns-rename-pattern-category-modal__validation-message-${id}` : void 0;
-		const { saveEntityRecord, invalidateResolution } = (0, _wordpress_data.useDispatch)(_wordpress_core_data.store);
-		const { createErrorNotice, createSuccessNotice } = (0, _wordpress_data.useDispatch)(_wordpress_notices.store);
+		const { saveEntityRecord, invalidateResolution } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$11.store);
+		const { createErrorNotice, createSuccessNotice } = (0, import__wp_global_wp$13.useDispatch)(import__wp_global_wp$2.store);
 		const onChange = (newName) => {
 			if (validationMessage) setValidationMessage(void 0);
 			setName(newName);
@@ -1734,8 +1937,8 @@ react = __toESM(react, 1);
 			event.preventDefault();
 			if (isSaving) return;
 			if (!name || name === category.name) {
-				const message = (0, _wordpress_i18n.__)("Please enter a new name for this category.");
-				(0, _wordpress_a11y.speak)(message, "assertive");
+				const message = (0, import__wp_global_wp$8.__)("Please enter a new name for this category.");
+				(0, import__wp_global_wp.speak)(message, "assertive");
 				setValidationMessage(message);
 				textControlRef.current?.focus();
 				return;
@@ -1743,8 +1946,8 @@ react = __toESM(react, 1);
 			if (existingCategories.patternCategories.find((existingCategory) => {
 				return existingCategory.id !== category.id && existingCategory.label.toLowerCase() === name.toLowerCase();
 			})) {
-				const message = (0, _wordpress_i18n.__)("This category already exists. Please use a different name.");
-				(0, _wordpress_a11y.speak)(message, "assertive");
+				const message = (0, import__wp_global_wp$8.__)("This category already exists. Please use a different name.");
+				(0, import__wp_global_wp.speak)(message, "assertive");
 				setValidationMessage(message);
 				textControlRef.current?.focus();
 				return;
@@ -1758,14 +1961,14 @@ react = __toESM(react, 1);
 				}, { throwOnError: true });
 				invalidateResolution("getUserPatternCategories");
 				onSuccess?.(savedRecord);
-				createSuccessNotice((0, _wordpress_i18n.__)("Pattern category renamed."), {
+				createSuccessNotice((0, import__wp_global_wp$8.__)("Pattern category renamed."), {
 					type: "snackbar",
 					id: "pattern-category-update"
 				});
 			} catch (error) {
 				onError?.();
 				const restError = error;
-				const errorMessage = restError.message && restError.code !== "unknown_error" ? restError.message : (0, _wordpress_i18n.__)("An error occurred while renaming the pattern category.");
+				const errorMessage = restError.message && restError.code !== "unknown_error" ? restError.message : (0, import__wp_global_wp$8.__)("An error occurred while renaming the pattern category.");
 				createErrorNotice(errorMessage, {
 					type: "snackbar",
 					id: "pattern-category-update"
@@ -1780,45 +1983,45 @@ react = __toESM(react, 1);
 			onClose();
 			setName("");
 		};
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Modal, {
-			title: (0, _wordpress_i18n.__)("Rename"),
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Modal, {
+			title: (0, import__wp_global_wp$8.__)("Rename"),
 			onRequestClose,
 			...props,
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)("form", {
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("form", {
 				onSubmit: onSave,
-				children: /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+				children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 					direction: "column",
 					gap: "lg",
-					children: [/* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+					children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 						direction: "column",
 						gap: "sm",
-						children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.TextControl, {
+						children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.TextControl, {
 							ref: textControlRef,
-							label: (0, _wordpress_i18n.__)("Name"),
+							label: (0, import__wp_global_wp$8.__)("Name"),
 							value: name,
 							onChange,
 							"aria-describedby": validationMessageId,
 							required: true
-						}), validationMessage && /* @__PURE__ */ (0, react_jsx_runtime.jsx)("span", {
+						}), validationMessage && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("span", {
 							className: "patterns-rename-pattern-category-modal__validation-message",
 							id: validationMessageId,
 							children: validationMessage
 						})]
-					}), /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+					}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 						gap: "sm",
 						justify: "end",
-						children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+						children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 							__next40pxDefaultSize: true,
 							variant: "tertiary",
 							onClick: onRequestClose,
-							children: (0, _wordpress_i18n.__)("Cancel")
-						}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+							children: (0, import__wp_global_wp$8.__)("Cancel")
+						}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 							__next40pxDefaultSize: true,
 							variant: "primary",
 							type: "submit",
 							"aria-disabled": !name || name === category.name || isSaving,
 							isBusy: isSaving,
-							children: (0, _wordpress_i18n.__)("Save")
+							children: (0, import__wp_global_wp$8.__)("Save")
 						})]
 					})]
 				})
@@ -1828,62 +2031,62 @@ react = __toESM(react, 1);
 
 // packages/patterns/build-module/components/allow-overrides-modal.mjs
 	function AllowOverridesModal({ placeholder, initialName = "", onClose, onSave }) {
-		const [editedBlockName, setEditedBlockName] = (0, _wordpress_element.useState)(initialName);
-		const descriptionId = (0, _wordpress_element.useId)();
+		const [editedBlockName, setEditedBlockName] = (0, import__wp_global_wp$7.useState)(initialName);
+		const descriptionId = (0, import__wp_global_wp$7.useId)();
 		const isNameValid = !!editedBlockName.trim();
 		const handleSubmit = () => {
 			if (editedBlockName !== initialName) {
-				const message = (0, _wordpress_i18n.sprintf)(
+				const message = (0, import__wp_global_wp$8.sprintf)(
 					/** translators: %s: new name/label for the block */
-					(0, _wordpress_i18n.__)("Block name changed to: \"%s\"."),
+					(0, import__wp_global_wp$8.__)("Block name changed to: \"%s\"."),
 					editedBlockName
 				);
-				(0, _wordpress_a11y.speak)(message, "assertive");
+				(0, import__wp_global_wp.speak)(message, "assertive");
 			}
 			onSave(editedBlockName);
 			onClose();
 		};
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Modal, {
-			title: (0, _wordpress_i18n.__)("Enable overrides"),
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Modal, {
+			title: (0, import__wp_global_wp$8.__)("Enable overrides"),
 			onRequestClose: onClose,
 			focusOnMount: "firstContentElement",
 			aria: { describedby: descriptionId },
 			size: "small",
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)("form", {
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("form", {
 				onSubmit: (event) => {
 					event.preventDefault();
 					if (!isNameValid) return;
 					handleSubmit();
 				},
-				children: /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+				children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 					direction: "column",
 					gap: "xl",
 					children: [
-						/* @__PURE__ */ (0, react_jsx_runtime.jsx)(Text, {
+						/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Text, {
 							id: descriptionId,
-							children: (0, _wordpress_i18n.__)("Adding an override will allow this block to be edited within any instance of this synced pattern. To set an override, name this block.")
+							children: (0, import__wp_global_wp$8.__)("Adding an override will allow this block to be edited within any instance of this synced pattern. To set an override, name this block.")
 						}),
-						/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.TextControl, {
+						/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.TextControl, {
 							value: editedBlockName,
-							label: (0, _wordpress_i18n.__)("Name"),
-							help: (0, _wordpress_i18n.__)("For example, if you are creating a recipe pattern, you use \"Recipe Title\", \"Recipe Description\", etc."),
+							label: (0, import__wp_global_wp$8.__)("Name"),
+							help: (0, import__wp_global_wp$8.__)("For example, if you are creating a recipe pattern, you use \"Recipe Title\", \"Recipe Description\", etc."),
 							placeholder,
 							onChange: setEditedBlockName
 						}),
-						/* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+						/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 							gap: "sm",
 							justify: "end",
-							children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+							children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 								__next40pxDefaultSize: true,
 								variant: "tertiary",
 								onClick: onClose,
-								children: (0, _wordpress_i18n.__)("Cancel")
-							}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+								children: (0, import__wp_global_wp$8.__)("Cancel")
+							}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 								__next40pxDefaultSize: true,
 								"aria-disabled": !isNameValid,
 								variant: "primary",
 								type: "submit",
-								children: (0, _wordpress_i18n.__)("Enable")
+								children: (0, import__wp_global_wp$8.__)("Enable")
 							})]
 						})
 					]
@@ -1892,37 +2095,37 @@ react = __toESM(react, 1);
 		});
 	}
 	function DisallowOverridesModal({ onClose, onSave }) {
-		const descriptionId = (0, _wordpress_element.useId)();
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Modal, {
-			title: (0, _wordpress_i18n.__)("Disable overrides"),
+		const descriptionId = (0, import__wp_global_wp$7.useId)();
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Modal, {
+			title: (0, import__wp_global_wp$8.__)("Disable overrides"),
 			onRequestClose: onClose,
 			aria: { describedby: descriptionId },
 			size: "small",
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)("form", {
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("form", {
 				onSubmit: (event) => {
 					event.preventDefault();
 					onSave();
 					onClose();
 				},
-				children: /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+				children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 					direction: "column",
 					gap: "xl",
-					children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(Text, {
+					children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Text, {
 						id: descriptionId,
-						children: (0, _wordpress_i18n.__)("Are you sure you want to disable an override for this block? By disabling, any custom content for this block throughout every instance of this pattern will be reverted to the original content of the synced pattern.")
-					}), /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Stack, {
+						children: (0, import__wp_global_wp$8.__)("Are you sure you want to disable an override for this block? By disabling, any custom content for this block throughout every instance of this pattern will be reverted to the original content of the synced pattern.")
+					}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
 						gap: "sm",
 						justify: "end",
-						children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+						children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 							__next40pxDefaultSize: true,
 							variant: "tertiary",
 							onClick: onClose,
-							children: (0, _wordpress_i18n.__)("Cancel")
-						}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+							children: (0, import__wp_global_wp$8.__)("Cancel")
+						}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 							__next40pxDefaultSize: true,
 							variant: "primary",
 							type: "submit",
-							children: (0, _wordpress_i18n.__)("Disable")
+							children: (0, import__wp_global_wp$8.__)("Disable")
 						})]
 					})]
 				})
@@ -1932,14 +2135,14 @@ react = __toESM(react, 1);
 
 // packages/patterns/build-module/components/pattern-overrides-controls.mjs
 	function PatternOverridesControls({ attributes, setAttributes, name: blockName }) {
-		const controlId = (0, _wordpress_element.useId)();
-		const [showAllowOverridesModal, setShowAllowOverridesModal] = (0, _wordpress_element.useState)(false);
-		const [showDisallowOverridesModal, setShowDisallowOverridesModal] = (0, _wordpress_element.useState)(false);
+		const controlId = (0, import__wp_global_wp$7.useId)();
+		const [showAllowOverridesModal, setShowAllowOverridesModal] = (0, import__wp_global_wp$7.useState)(false);
+		const [showDisallowOverridesModal, setShowDisallowOverridesModal] = (0, import__wp_global_wp$7.useState)(false);
 		const hasName = !!attributes.metadata?.name;
 		const defaultBindings = attributes.metadata?.bindings?.__default;
 		const hasOverrides = hasName && defaultBindings?.source === "core/pattern-overrides";
 		const isConnectedToOtherSources = defaultBindings?.source && defaultBindings.source !== "core/pattern-overrides";
-		const { updateBlockBindings } = (0, _wordpress_block_editor.useBlockBindingsUtils)();
+		const { updateBlockBindings } = (0, import__wp_global_wp$12.useBlockBindingsUtils)();
 		function updateBindings(isChecked, customName) {
 			if (customName) setAttributes({ metadata: {
 				...attributes.metadata,
@@ -1949,15 +2152,15 @@ react = __toESM(react, 1);
 		}
 		if (isConnectedToOtherSources) return null;
 		const hasUnsupportedImageAttributes = blockName === "core/image" && !!attributes.href?.length;
-		const helpText = !hasOverrides && hasUnsupportedImageAttributes ? (0, _wordpress_i18n.__)(`Overrides currently don't support image links. Remove the link first before enabling overrides.`) : (0, _wordpress_i18n.__)("Allow changes to this block throughout instances of this pattern.");
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [
-			/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.InspectorControls, {
+		const helpText = !hasOverrides && hasUnsupportedImageAttributes ? (0, import__wp_global_wp$8.__)(`Overrides currently don't support image links. Remove the link first before enabling overrides.`) : (0, import__wp_global_wp$8.__)("Allow changes to this block throughout instances of this pattern.");
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [
+			/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$12.InspectorControls, {
 				group: "advanced",
-				children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.BaseControl, {
+				children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.BaseControl, {
 					id: controlId,
-					label: (0, _wordpress_i18n.__)("Overrides"),
+					label: (0, import__wp_global_wp$8.__)("Overrides"),
 					help: helpText,
-					children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Button, {
+					children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.Button, {
 						__next40pxDefaultSize: true,
 						className: "pattern-overrides-control__allow-overrides-button",
 						variant: "secondary",
@@ -1968,18 +2171,18 @@ react = __toESM(react, 1);
 						},
 						disabled: !hasOverrides && hasUnsupportedImageAttributes,
 						accessibleWhenDisabled: true,
-						children: hasOverrides ? (0, _wordpress_i18n.__)("Disable overrides") : (0, _wordpress_i18n.__)("Enable overrides")
+						children: hasOverrides ? (0, import__wp_global_wp$8.__)("Disable overrides") : (0, import__wp_global_wp$8.__)("Enable overrides")
 					})
 				})
 			}),
-			showAllowOverridesModal && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(AllowOverridesModal, {
+			showAllowOverridesModal && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(AllowOverridesModal, {
 				initialName: attributes.metadata?.name,
 				onClose: () => setShowAllowOverridesModal(false),
 				onSave: (newName) => {
 					updateBindings(true, newName);
 				}
 			}),
-			showDisallowOverridesModal && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(DisallowOverridesModal, {
+			showDisallowOverridesModal && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(DisallowOverridesModal, {
 				onClose: () => setShowDisallowOverridesModal(false),
 				onSave: () => updateBindings(false)
 			})
@@ -1990,10 +2193,10 @@ react = __toESM(react, 1);
 	const CONTENT = "content";
 	function ResetOverridesControl(props) {
 		const name = props.attributes.metadata?.name;
-		const registry = (0, _wordpress_data.useRegistry)();
-		const isOverridden = (0, _wordpress_data.useSelect)((select) => {
+		const registry = (0, import__wp_global_wp$13.useRegistry)();
+		const isOverridden = (0, import__wp_global_wp$13.useSelect)((select) => {
 			if (!name) return;
-			const { getBlockAttributes, getBlockParentsByBlockName } = select(_wordpress_block_editor.store);
+			const { getBlockAttributes, getBlockParentsByBlockName } = select(import__wp_global_wp$12.store);
 			const [patternClientId] = getBlockParentsByBlockName(props.clientId, "core/block", true);
 			if (!patternClientId) return;
 			const overrides = getBlockAttributes(patternClientId)[CONTENT];
@@ -2001,22 +2204,22 @@ react = __toESM(react, 1);
 			return overrides.hasOwnProperty(name);
 		}, [props.clientId, name]);
 		function onClick() {
-			const { getBlockAttributes, getBlockParentsByBlockName } = registry.select(_wordpress_block_editor.store);
+			const { getBlockAttributes, getBlockParentsByBlockName } = registry.select(import__wp_global_wp$12.store);
 			const [patternClientId] = getBlockParentsByBlockName(props.clientId, "core/block", true);
 			if (!patternClientId) return;
 			const overrides = getBlockAttributes(patternClientId)[CONTENT];
 			if (!overrides.hasOwnProperty(name)) return;
-			const { updateBlockAttributes, __unstableMarkLastChangeAsPersistent } = registry.dispatch(_wordpress_block_editor.store);
+			const { updateBlockAttributes, __unstableMarkLastChangeAsPersistent } = registry.dispatch(import__wp_global_wp$12.store);
 			__unstableMarkLastChangeAsPersistent();
 			let newOverrides = { ...overrides };
 			delete newOverrides[name];
 			if (!Object.keys(newOverrides).length) newOverrides = void 0;
 			updateBlockAttributes(patternClientId, { [CONTENT]: newOverrides });
 		}
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.__unstableBlockToolbarLastItem, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.ToolbarGroup, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.ToolbarButton, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$12.__unstableBlockToolbarLastItem, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.ToolbarGroup, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$6.ToolbarButton, {
 			onClick,
 			disabled: !isOverridden,
-			children: (0, _wordpress_i18n.__)("Reset")
+			children: (0, import__wp_global_wp$8.__)("Reset")
 		}) }) });
 	}
 
@@ -2049,5 +2252,5 @@ exports.store = store;
 Object.defineProperty(exports, '__esModule', { value: true });
 (window.wp ||= {}).patterns = exports;
 return exports;
-})({}, window.wp.data, window.wp.blocks, window.wp.coreData, window.wp.blockEditor, window.wp.privateApis, window.wp.components, window.wp.element, window.wp.i18n, window.ReactJSXRuntime, window.React, window.wp.notices, window.wp.compose, window.wp.htmlEntities, window.wp.primitives, window.wp.url, window.wp.a11y);
+})({});
 //# sourceMappingURL=index.js.map

@@ -1,4 +1,4 @@
-(function(exports, _wordpress_blocks, _wordpress_primitives, react_jsx_runtime, _wordpress_block_editor, _wordpress_components, _wordpress_i18n, _wordpress_element, _wordpress_core_data, react, _wordpress_warning, _wordpress_data, _wordpress_notices, _wordpress_compose, _wordpress_api_fetch, react_dom) {
+(function(exports) {
 
 "use strict";
 // \0rolldown/runtime.js
@@ -41,69 +41,86 @@
 		enumerable: true
 	}) : target, mod));
 
-react = __toESM(react, 1);
-_wordpress_warning = __toESM(_wordpress_warning, 1);
-_wordpress_api_fetch = __toESM(_wordpress_api_fetch, 1);
-react_dom = __toESM(react_dom, 1);
+// \0wp-global:wp.blocks
+	var require__wp_global_wp$11 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.blocks;
+	}));
+
+// \0wp-global:wp.element
+	var require__wp_global_wp$10 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.element;
+	}));
+
+// \0wp-global:wp.primitives
+	var require__wp_global_wp$9 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.primitives;
+	}));
+
+// \0wp-global:ReactJSXRuntime
+	var require__wp_global_ReactJSXRuntime = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.ReactJSXRuntime;
+	}));
 
 // packages/icons/build-module/library/brush.mjs
-	var brush_default = /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.SVG, {
+	var import__wp_global_wp$11 = require__wp_global_wp$9();
+	var import__wp_global_ReactJSXRuntime = require__wp_global_ReactJSXRuntime();
+	var brush_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M17 15.25L17.5858 14.6642C18.3668 13.8832 18.3668 12.6168 17.5858 11.8358L16.7071 10.9571C16.3166 10.5666 16.3166 9.93342 16.7071 9.54289L20 6.25C20.5523 5.69772 20.5523 4.80228 20 4.25C19.4477 3.69772 18.5523 3.69771 18 4.25L14.7071 7.54289C14.3166 7.93342 13.6834 7.93342 13.2929 7.54289L12.4142 6.66421C11.6332 5.88316 10.3668 5.88316 9.58579 6.66421L9 7.25M17 15.25L14.1213 18.1287C12.9497 19.3003 11.0503 19.3003 9.87868 18.1287L8 16.25M17 15.25L9 7.25M9 7.25L4 12.25L6 14.25M6 14.25L8 12.25M6 14.25L8 16.25M8 16.25L10 14.25" })
+		children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.Path, { d: "M17 15.25L17.5858 14.6642C18.3668 13.8832 18.3668 12.6168 17.5858 11.8358L16.7071 10.9571C16.3166 10.5666 16.3166 9.93342 16.7071 9.54289L20 6.25C20.5523 5.69772 20.5523 4.80228 20 4.25C19.4477 3.69772 18.5523 3.69771 18 4.25L14.7071 7.54289C14.3166 7.93342 13.6834 7.93342 13.2929 7.54289L12.4142 6.66421C11.6332 5.88316 10.3668 5.88316 9.58579 6.66421L9 7.25M17 15.25L14.1213 18.1287C12.9497 19.3003 11.0503 19.3003 9.87868 18.1287L8 16.25M17 15.25L9 7.25M9 7.25L4 12.25L6 14.25M6 14.25L8 12.25M6 14.25L8 16.25M8 16.25L10 14.25" })
 	});
 
 // packages/icons/build-module/library/check.mjs
-	var check_default = /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.SVG, {
+	var check_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M7 12L10 15L17 8" })
+		children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.Path, { d: "M7 12L10 15L17 8" })
 	});
 
 // packages/icons/build-module/library/chevron-down.mjs
-	var chevron_down_default = /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.SVG, {
+	var chevron_down_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M7 11L12 15L17 11" })
+		children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.Path, { d: "M7 11L12 15L17 11" })
 	});
 
 // packages/icons/build-module/library/group.mjs
-	var group_default = /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(_wordpress_primitives.SVG, {
+	var group_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_wp$11.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M4.75 11C4.75 10.3096 5.30964 9.75 6 9.75H13C13.6904 9.75 14.25 10.3096 14.25 11V18C14.25 18.6904 13.6904 19.25 13 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V11Z" }), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M9.75 6C9.75 5.30964 10.3096 4.75 11 4.75H18C18.6904 4.75 19.25 5.30964 19.25 6V13C19.25 13.6904 18.6904 14.25 18 14.25H11C10.3096 14.25 9.75 13.6904 9.75 13V6Z" })]
+		children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.Path, { d: "M4.75 11C4.75 10.3096 5.30964 9.75 6 9.75H13C13.6904 9.75 14.25 10.3096 14.25 11V18C14.25 18.6904 13.6904 19.25 13 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V11Z" }), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.Path, { d: "M9.75 6C9.75 5.30964 10.3096 4.75 11 4.75H18C18.6904 4.75 19.25 5.30964 19.25 6V13C19.25 13.6904 18.6904 14.25 18 14.25H11C10.3096 14.25 9.75 13.6904 9.75 13V6Z" })]
 	});
 
 // packages/icons/build-module/library/move-to.mjs
-	var move_to_default = /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.SVG, {
+	var move_to_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M11 4H15C16.933 4 18.5 5.567 18.5 7.5C18.5 9.433 16.933 11 15 11H8.5C6.567 11 5 12.567 5 14.5C5 16.433 6.567 18 8.5 18H11H17M14 21L17 18L14 15" })
+		children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.Path, { d: "M11 4H15C16.933 4 18.5 5.567 18.5 7.5C18.5 9.433 16.933 11 15 11H8.5C6.567 11 5 12.567 5 14.5C5 16.433 6.567 18 8.5 18H11H17M14 21L17 18L14 15" })
 	});
 
 // packages/icons/build-module/library/widget.mjs
-	var widget_default = /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(_wordpress_primitives.SVG, {
+	var widget_default = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_wp$11.SVG, {
 		xmlns: "http://www.w3.org/2000/svg",
 		viewBox: "0 0 24 24",
 		style: { fill: "none" },
 		stroke: "currentColor",
 		strokeWidth: "1.5",
-		children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, { d: "M19.25 8.25V7C19.25 6.30964 18.6904 5.75 18 5.75H17M7 5.75H6C5.30964 5.75 4.75 6.30964 4.75 7V8.25L4.75 19C4.75 19.6904 5.30964 20.25 6 20.25H18C18.6904 20.25 19.25 19.6904 19.25 19V8.25M19.25 8.25H4.75M7.25 11.75H9.25M11 11.75H13M14.75 11.75H16.75M7 5.75V3M7 5.75H17M17 5.75V3" }), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.Path, {
+		children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.Path, { d: "M19.25 8.25V7C19.25 6.30964 18.6904 5.75 18 5.75H17M7 5.75H6C5.30964 5.75 4.75 6.30964 4.75 7V8.25L4.75 19C4.75 19.6904 5.30964 20.25 6 20.25H18C18.6904 20.25 19.25 19.6904 19.25 19V8.25M19.25 8.25H4.75M7.25 11.75H9.25M11 11.75H13M14.75 11.75H16.75M7 5.75V3M7 5.75H17M17 5.75V3" }), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.Path, {
 			d: "M18 5.75H6C5.30964 5.75 4.75 6.30964 4.75 7V8.25H19.25V7C19.25 6.30964 18.6904 5.75 18 5.75Z",
 			fill: "currentColor"
 		})]
@@ -141,6 +158,7 @@ react_dom = __toESM(react_dom, 1);
 	};
 
 // node_modules/.store/clsx@2.1.1-XOLP1vUL9vEGfpiXm37fAw/node_modules/clsx/dist/clsx.mjs
+	var import__wp_global_wp = require__wp_global_wp$11();
 	function r(e) {
 		var t, f, n = "";
 		if ("string" == typeof e || "number" == typeof e) n += e;
@@ -155,7 +173,33 @@ react_dom = __toESM(react_dom, 1);
 		return n;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useRefWithInit.mjs
+// \0wp-global:wp.blockEditor
+	var require__wp_global_wp$8 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.blockEditor;
+	}));
+
+// \0wp-global:wp.components
+	var require__wp_global_wp$7 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.components;
+	}));
+
+// \0wp-global:wp.i18n
+	var require__wp_global_wp$6 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.i18n;
+	}));
+
+// \0wp-global:wp.coreData
+	var require__wp_global_wp$5 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.coreData;
+	}));
+
+// \0wp-global:React
+	var require__wp_global_React = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.React;
+	}));
+
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useRefWithInit.mjs
+	var import__wp_global_React = /* @__PURE__ */ __toESM(require__wp_global_React(), 1);
 	const UNINITIALIZED = {};
 	/**
 	* A React.useRef() that is initialized with a function. Note that it accepts an optional
@@ -165,12 +209,12 @@ react_dom = __toESM(react_dom, 1);
 	*   const ref = useRefWithInit(sortColumns, columns)
 	*/
 	function useRefWithInit(init, initArg) {
-		const ref = react.useRef(UNINITIALIZED);
+		const ref = import__wp_global_React.useRef(UNINITIALIZED);
 		if (ref.current === UNINITIALIZED) ref.current = init(initArg);
 		return ref;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useMergedRefs.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useMergedRefs.mjs
 /**
 	* Merges refs into a single memoized callback ref or `null`.
 	* This makes sure multiple refs are updated together and have the same value.
@@ -255,24 +299,24 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/reactVersion.mjs
-	const majorVersion = parseInt(react.version, 10);
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/reactVersion.mjs
+	const majorVersion = parseInt(import__wp_global_React.version, 10);
 	function isReactVersionAtLeast(reactVersionToCheck) {
 		return majorVersion >= reactVersionToCheck;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/getReactElementRef.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/getReactElementRef.mjs
 /**
 	* Extracts the `ref` from a React element, handling different React versions.
 	*/
 	function getReactElementRef(element) {
-		if (!/*#__PURE__*/ react.isValidElement(element)) return null;
+		if (!/*#__PURE__*/ import__wp_global_React.isValidElement(element)) return null;
 		const reactElement = element;
 		const propsWithRef = reactElement.props;
 		return (isReactVersionAtLeast(19) ? propsWithRef?.ref : reactElement.ref) ?? null;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/mergeObjects.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/mergeObjects.mjs
 	function mergeObjects(a, b) {
 		if (a && !b) return a;
 		if (!a && b) return b;
@@ -282,7 +326,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/createLogOnce.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/createLogOnce.mjs
 	let loggedMessages;
 	loggedMessages = /* @__PURE__ */ new Set();
 	/** Creates a dev-only logger that writes each unique message to `console[severity]` once. */
@@ -301,15 +345,15 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/warn.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/warn.mjs
 	const warn = createLogOnce("warn", "Base UI");
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/empty.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/empty.mjs
 	function NOOP() {}
 	const EMPTY_ARRAY = Object.freeze([]);
 	const EMPTY_OBJECT = Object.freeze({});
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/getStateAttributesProps.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/getStateAttributesProps.mjs
 	function getStateAttributesProps(state, customMapping) {
 		const props = {};
 		for (const key in state) {
@@ -325,7 +369,7 @@ react_dom = __toESM(react_dom, 1);
 		return props;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/resolveClassName.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/resolveClassName.mjs
 /**
 	* If the provided className is a string, it will be returned as is.
 	* Otherwise, the function will call the className function with the state as the first argument.
@@ -337,7 +381,7 @@ react_dom = __toESM(react_dom, 1);
 		return typeof className === "function" ? className(state) : className;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/resolveStyle.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/resolveStyle.mjs
 /**
 	* If the provided style is an object, it will be returned as is.
 	* Otherwise, the function will call the style function with the state as the first argument.
@@ -349,7 +393,7 @@ react_dom = __toESM(react_dom, 1);
 		return typeof style === "function" ? style(state) : style;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/merge-props/mergeProps.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/merge-props/mergeProps.mjs
 	const EMPTY_PROPS = {};
 	/**
 	* Merges multiple sets of React props. It follows the Object.assign pattern where the rightmost object's fields overwrite
@@ -496,7 +540,7 @@ react_dom = __toESM(react_dom, 1);
 		return event != null && typeof event === "object" && "nativeEvent" in event;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/useRenderElement.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/useRenderElement.mjs
 /**
 	* Renders a Base UI element.
 	*
@@ -546,8 +590,8 @@ react_dom = __toESM(react_dom, 1);
 	const LOWERCASE_CHARACTER_PATTERN = /[a-z]/;
 	function unwrapLazyRenderProp(render) {
 		if (render?.$$typeof !== REACT_LAZY_TYPE) return render;
-		const unwrapped = react.Children.toArray(render)[0];
-		return /*#__PURE__*/ react.isValidElement(unwrapped) ? unwrapped : render;
+		const unwrapped = import__wp_global_React.Children.toArray(render)[0];
+		return /*#__PURE__*/ import__wp_global_React.isValidElement(unwrapped) ? unwrapped : render;
 	}
 	function evaluateRenderProp(element, render, props, state) {
 		if (render) {
@@ -557,12 +601,12 @@ react_dom = __toESM(react_dom, 1);
 			}
 			const mergedProps = mergeProps(props, render.props);
 			mergedProps.ref = props.ref;
-			if (!/*#__PURE__*/ react.isValidElement(render)) throw new Error([
+			if (!/*#__PURE__*/ import__wp_global_React.isValidElement(render)) throw new Error([
 				"Base UI: The `render` prop was provided an invalid React element as `React.isValidElement(render)` is `false`.",
 				"A valid React element must be provided to the `render` prop because it is cloned with props to replace the default element.",
 				"https://base-ui.com/r/invalid-render-prop"
 			].join("\n"));
-			return /*#__PURE__*/ react.cloneElement(render, mergedProps);
+			return /*#__PURE__*/ import__wp_global_React.cloneElement(render, mergedProps);
 		}
 		return renderTag(element, props);
 	}
@@ -574,20 +618,20 @@ react_dom = __toESM(react_dom, 1);
 		warn(`The \`render\` prop received a function named \`${functionName}\` that starts with an uppercase letter.`, "This usually means a React component was passed directly as `render={Component}`.", "Base UI calls `render` as a plain function, which can break the Rules of Hooks during reconciliation.", "If this is an intentional render callback, rename it to start with a lowercase letter.", "Use `render={<Component />}` or `render={(props) => <Component {...props} />}` instead.", "https://base-ui.com/r/invalid-render-prop");
 	}
 	function renderTag(Tag, props) {
-		if (Tag === "button") return /*#__PURE__*/ (0, react.createElement)("button", {
+		if (Tag === "button") return /*#__PURE__*/ (0, import__wp_global_React.createElement)("button", {
 			type: "button",
 			...props,
 			key: props.key
 		});
-		if (Tag === "img") return /*#__PURE__*/ (0, react.createElement)("img", {
+		if (Tag === "img") return /*#__PURE__*/ (0, import__wp_global_React.createElement)("img", {
 			alt: "",
 			...props,
 			key: props.key
 		});
-		return /*#__PURE__*/ react.createElement(Tag, props);
+		return /*#__PURE__*/ import__wp_global_React.createElement(Tag, props);
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/safeReact.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/safeReact.mjs
 /**
 	* A clone of the React namespace for reading APIs that may be missing in older
 	* supported React versions. Bundlers can rewrite direct `React.someNewApi`
@@ -596,9 +640,9 @@ react_dom = __toESM(react_dom, 1);
 	*
 	* @see https://github.com/mui/material-ui/issues/41190#issuecomment-2040873379
 	*/
-	const SafeReact = { ...react };
+	const SafeReact = { ...import__wp_global_React };
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useStableCallback.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useStableCallback.mjs
 	const useInsertionEffect = SafeReact.useInsertionEffect;
 	const useSafeInsertionEffect = useInsertionEffect && useInsertionEffect !== SafeReact.useLayoutEffect ? useInsertionEffect : (fn) => fn();
 	/**
@@ -632,19 +676,24 @@ react_dom = __toESM(react_dom, 1);
 		throw new Error("Base UI: Cannot call an event handler while rendering.");
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useIsoLayoutEffect.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useIsoLayoutEffect.mjs
 	const noop = () => {};
-	const useIsoLayoutEffect = typeof document !== "undefined" ? react.useLayoutEffect : noop;
+	const useIsoLayoutEffect = typeof document !== "undefined" ? import__wp_global_React.useLayoutEffect : noop;
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useOnMount.mjs
+// \0wp-global:ReactDOM
+	var require__wp_global_ReactDOM = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.ReactDOM;
+	}));
+
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useOnMount.mjs
 /**
 	* A React.useEffect equivalent that runs once, when the component is mounted.
 	*/
 	function useOnMount(fn) {
-		react.useEffect(fn, EMPTY_ARRAY);
+		import__wp_global_React.useEffect(fn, EMPTY_ARRAY);
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useAnimationFrame.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useAnimationFrame.mjs
 /** Unlike `setTimeout`, rAF doesn't guarantee a positive integer return value, so we can't have
 	* a monomorphic `uint` type with `0` meaning empty.
 	* See warning note at:
@@ -727,7 +776,7 @@ react_dom = __toESM(react_dom, 1);
 		return timeout;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/resolveRef.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/resolveRef.mjs
 /**
 	* If the provided argument is a ref object, returns its `current` value.
 	* Otherwise, returns the argument itself.
@@ -737,7 +786,7 @@ react_dom = __toESM(react_dom, 1);
 		return "current" in maybeRef ? maybeRef.current : maybeRef;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/getFiniteAnimations.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/getFiniteAnimations.mjs
 /**
 	* Excludes infinite animations, whose finished promises never resolve while they run.
 	*/
@@ -748,7 +797,7 @@ react_dom = __toESM(react_dom, 1);
 		});
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/TransitionStatusDataAttributes.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/TransitionStatusDataAttributes.mjs
 /**
 	* Present when the component begins animating in.
 	*/
@@ -758,7 +807,8 @@ react_dom = __toESM(react_dom, 1);
 	*/
 	const endingStyle = "data-ending-style";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/useAnimationsFinished.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/useAnimationsFinished.mjs
+	var import__wp_global_ReactDOM = /* @__PURE__ */ __toESM(require__wp_global_ReactDOM(), 1);
 	let pendingCallbacks = null;
 	/**
 	* Runs the callback in a synchronous flush before the browser paints, so that the
@@ -773,7 +823,7 @@ react_dom = __toESM(react_dom, 1);
 			pendingCallbacks = callbacks;
 			queueMicrotask(() => {
 				pendingCallbacks = null;
-				react_dom.flushSync(() => {
+				import__wp_global_ReactDOM.flushSync(() => {
 					for (const callback of callbacks) callback();
 				});
 			});
@@ -799,7 +849,7 @@ react_dom = __toESM(react_dom, 1);
 			const resolvedElement = element;
 			const done = () => {
 				if (!batch) {
-					react_dom.flushSync(fnToExecute);
+					import__wp_global_ReactDOM.flushSync(fnToExecute);
 					return;
 				}
 				flushBeforePaint(() => {
@@ -845,7 +895,7 @@ react_dom = __toESM(react_dom, 1);
 		});
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/useOpenChangeComplete.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/useOpenChangeComplete.mjs
 /**
 	* Calls the provided function when the CSS open/close animation or transition completes.
 	*/
@@ -853,7 +903,7 @@ react_dom = __toESM(react_dom, 1);
 		const { enabled = true, open, ref, batch = false, onComplete: onCompleteParam } = parameters;
 		const onComplete = useStableCallback(onCompleteParam);
 		const runOnceAnimationsFinish = useAnimationsFinished(ref, open, batch);
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (!enabled) return;
 			const abortController = new AbortController();
 			runOnceAnimationsFinish(onComplete, abortController.signal);
@@ -868,7 +918,7 @@ react_dom = __toESM(react_dom, 1);
 		]);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/stateAttributesMapping.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/stateAttributesMapping.mjs
 	const STARTING_HOOK = { [startingStyle]: "" };
 	const ENDING_HOOK = { [endingStyle]: "" };
 	const transitionStatusMapping = { transitionStatus(value) {
@@ -877,7 +927,7 @@ react_dom = __toESM(react_dom, 1);
 		return null;
 	} };
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/useTransitionStatus.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/useTransitionStatus.mjs
 /**
 	* Provides a status string for CSS animations.
 	* @param open - a boolean that determines if the element is open.
@@ -888,8 +938,8 @@ react_dom = __toESM(react_dom, 1);
 	*   `defaultOpen` popup on page load, SSR'd markup) doesn't animate in.
 	*/
 	function useTransitionStatus(open, enableIdleState = false, deferEndingState = false, animateInitialOpen = false) {
-		const [transitionStatus, setTransitionStatus] = react.useState(open && enableIdleState ? "idle" : void 0);
-		const [mounted, setMounted] = react.useState(open && !animateInitialOpen);
+		const [transitionStatus, setTransitionStatus] = import__wp_global_React.useState(open && enableIdleState ? "idle" : void 0);
+		const [mounted, setMounted] = import__wp_global_React.useState(open && !animateInitialOpen);
 		if (open && !mounted) {
 			setMounted(true);
 			setTransitionStatus("starting");
@@ -946,7 +996,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useTimeout.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useTimeout.mjs
 	const EMPTY = 0;
 	var Timeout = class Timeout {
 		static create() {
@@ -985,16 +1035,243 @@ react_dom = __toESM(react_dom, 1);
 		return timeout;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/error.mjs
+// \0wp-global:wp.warning
+	var require__wp_global_wp$4 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.warning;
+	}));
+
+// packages/ui/build-module/utils/css/resets.module.css.mjs
+	const STYLE_HASH_ATTRIBUTE$12 = "data-wp-hash";
+	/**
+	* Returns the shared style runtime registry.
+	*
+	* The registry is stored on `globalThis` so separately bundled copies of this
+	* package can coordinate through the same document and style maps.
+	*
+	* @return The shared runtime registry.
+	*/
+	function getRuntime$12() {
+		const globalScope = globalThis;
+		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
+		globalScope.__wpStyleRuntime = {
+			documents: /* @__PURE__ */ new Map(),
+			styles: /* @__PURE__ */ new Map(),
+			injectedStyles: /* @__PURE__ */ new WeakMap()
+		};
+		if (typeof document !== "undefined") registerDocument$12(document);
+		return globalScope.__wpStyleRuntime;
+	}
+	/**
+	* Checks whether a document already contains a style tag for a hash.
+	*
+	* @param targetDocument Document to inspect.
+	* @param hash           Stable hash for the transformed CSS.
+	*
+	* @return Whether the style hash already exists in the document.
+	*/
+	function documentContainsStyleHash$12(targetDocument, hash) {
+		if (!targetDocument.head) return false;
+		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$12}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$12) === hash) return true;
+		return false;
+	}
+	/**
+	* Injects a registered style into a document, unless that document already
+	* contains a style tag for the same hash.
+	*
+	* @param targetDocument Document to inject the style into.
+	* @param hash           Stable hash for the transformed CSS.
+	* @param css            CSS text to inject.
+	*/
+	function injectStyle$12(targetDocument, hash, css) {
+		if (!targetDocument.head) return;
+		const runtime = getRuntime$12();
+		let injectedStyles = runtime.injectedStyles.get(targetDocument);
+		if (!injectedStyles) {
+			injectedStyles = /* @__PURE__ */ new Set();
+			runtime.injectedStyles.set(targetDocument, injectedStyles);
+		}
+		if (injectedStyles.has(hash)) return;
+		if (documentContainsStyleHash$12(targetDocument, hash)) {
+			injectedStyles.add(hash);
+			return;
+		}
+		const style = targetDocument.createElement("style");
+		style.setAttribute(STYLE_HASH_ATTRIBUTE$12, hash);
+		style.appendChild(targetDocument.createTextNode(css));
+		targetDocument.head.appendChild(style);
+		injectedStyles.add(hash);
+	}
+	/**
+	* Registers a document as a style injection target.
+	*
+	* Existing registered styles are replayed into the document immediately.
+	* Documents are reference-counted so multiple providers can safely register the
+	* same document without one cleanup removing it while another registration is
+	* still active.
+	*
+	* @param targetDocument Document to receive registered styles.
+	* @return Cleanup function that unregisters this document registration.
+	*/
+	function registerDocument$12(targetDocument) {
+		const runtime = getRuntime$12();
+		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
+		for (const [hash, css] of runtime.styles) injectStyle$12(targetDocument, hash, css);
+		return () => {
+			const count = runtime.documents.get(targetDocument);
+			if (count === void 0) return;
+			if (count <= 1) {
+				runtime.documents.delete(targetDocument);
+				return;
+			}
+			runtime.documents.set(targetDocument, count - 1);
+		};
+	}
+	/**
+	* Registers a style and injects it into all registered documents.
+	*
+	* The hash is used as the deduplication key, so calling this repeatedly with
+	* the same hash will not add duplicate style tags to a document.
+	* Registered styles are retained for the lifetime of the page so they can be
+	* replayed into documents that are registered later.
+	*
+	* @param hash Stable hash for the transformed CSS.
+	* @param css  CSS text to inject.
+	*/
+	function registerStyle$12(hash, css) {
+		const runtime = getRuntime$12();
+		runtime.styles.set(hash, css);
+		for (const targetDocument of runtime.documents.keys()) injectStyle$12(targetDocument, hash, css);
+	}
+	registerStyle$12("37477070fb", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.ccc29f9575c4c758__box-sizing{box-sizing:border-box;*,:after,:before{box-sizing:inherit}}}}");
+	var resets_module_default = { "box-sizing": "ccc29f9575c4c758__box-sizing" };
+
+// packages/ui/build-module/utils/css/global-css-defense.module.css.mjs
+	const STYLE_HASH_ATTRIBUTE$11 = "data-wp-hash";
+	/**
+	* Returns the shared style runtime registry.
+	*
+	* The registry is stored on `globalThis` so separately bundled copies of this
+	* package can coordinate through the same document and style maps.
+	*
+	* @return The shared runtime registry.
+	*/
+	function getRuntime$11() {
+		const globalScope = globalThis;
+		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
+		globalScope.__wpStyleRuntime = {
+			documents: /* @__PURE__ */ new Map(),
+			styles: /* @__PURE__ */ new Map(),
+			injectedStyles: /* @__PURE__ */ new WeakMap()
+		};
+		if (typeof document !== "undefined") registerDocument$11(document);
+		return globalScope.__wpStyleRuntime;
+	}
+	/**
+	* Checks whether a document already contains a style tag for a hash.
+	*
+	* @param targetDocument Document to inspect.
+	* @param hash           Stable hash for the transformed CSS.
+	*
+	* @return Whether the style hash already exists in the document.
+	*/
+	function documentContainsStyleHash$11(targetDocument, hash) {
+		if (!targetDocument.head) return false;
+		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$11}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$11) === hash) return true;
+		return false;
+	}
+	/**
+	* Injects a registered style into a document, unless that document already
+	* contains a style tag for the same hash.
+	*
+	* @param targetDocument Document to inject the style into.
+	* @param hash           Stable hash for the transformed CSS.
+	* @param css            CSS text to inject.
+	*/
+	function injectStyle$11(targetDocument, hash, css) {
+		if (!targetDocument.head) return;
+		const runtime = getRuntime$11();
+		let injectedStyles = runtime.injectedStyles.get(targetDocument);
+		if (!injectedStyles) {
+			injectedStyles = /* @__PURE__ */ new Set();
+			runtime.injectedStyles.set(targetDocument, injectedStyles);
+		}
+		if (injectedStyles.has(hash)) return;
+		if (documentContainsStyleHash$11(targetDocument, hash)) {
+			injectedStyles.add(hash);
+			return;
+		}
+		const style = targetDocument.createElement("style");
+		style.setAttribute(STYLE_HASH_ATTRIBUTE$11, hash);
+		style.appendChild(targetDocument.createTextNode(css));
+		targetDocument.head.appendChild(style);
+		injectedStyles.add(hash);
+	}
+	/**
+	* Registers a document as a style injection target.
+	*
+	* Existing registered styles are replayed into the document immediately.
+	* Documents are reference-counted so multiple providers can safely register the
+	* same document without one cleanup removing it while another registration is
+	* still active.
+	*
+	* @param targetDocument Document to receive registered styles.
+	* @return Cleanup function that unregisters this document registration.
+	*/
+	function registerDocument$11(targetDocument) {
+		const runtime = getRuntime$11();
+		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
+		for (const [hash, css] of runtime.styles) injectStyle$11(targetDocument, hash, css);
+		return () => {
+			const count = runtime.documents.get(targetDocument);
+			if (count === void 0) return;
+			if (count <= 1) {
+				runtime.documents.delete(targetDocument);
+				return;
+			}
+			runtime.documents.set(targetDocument, count - 1);
+		};
+	}
+	/**
+	* Registers a style and injects it into all registered documents.
+	*
+	* The hash is used as the deduplication key, so calling this repeatedly with
+	* the same hash will not add duplicate style tags to a document.
+	* Registered styles are retained for the lifetime of the page so they can be
+	* replayed into documents that are registered later.
+	*
+	* @param hash Stable hash for the transformed CSS.
+	* @param css  CSS text to inject.
+	*/
+	function registerStyle$11(hash, css) {
+		const runtime = getRuntime$11();
+		runtime.styles.set(hash, css);
+		for (const targetDocument of runtime.documents.keys()) injectStyle$11(targetDocument, hash, css);
+	}
+	registerStyle$11("71071f7e56", "._3a25942ed1264d55__button{box-sizing:var(--_gcd-button-box-sizing,border-box);font-family:var(--_gcd-button-font-family,inherit);font-size:var(--_gcd-button-font-size,inherit);font-weight:var(--_gcd-button-font-weight,inherit)}._19f7efe583261016__input{box-sizing:var(--_gcd-input-box-sizing,border-box);font-family:var(--_gcd-input-font-family,inherit);font-size:var(--_gcd-input-font-size,inherit);font-weight:var(--_gcd-input-font-weight,inherit);margin:var(--_gcd-input-margin,0);&::placeholder{color:var(--_gcd-input-placeholder-color,var(--wpds-color-foreground-interactive-neutral-weak,#6e6e6e))}&:is(textarea,[type=text],[type=password],[type=color],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){background-color:var(--_gcd-input-background-color,transparent);border:var(--_gcd-input-border,none);border-radius:var(--_gcd-input-border-radius,0);box-shadow:var(--_gcd-input-box-shadow,0 0 0 transparent);color:var(--_gcd-input-color,var(--wpds-color-foreground-interactive-neutral,#1e1e1e));&:focus{border-color:var(--_gcd-input-border-color-focus,var(--wp-admin-theme-color));box-shadow:var(--_gcd-input-box-shadow-focus,none);outline:var(--_gcd-input-outline-focus,none)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);border-color:var(--_gcd-input-border-color-disabled,transparent);box-shadow:var(--_gcd-input-box-shadow-disabled,none);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}&:is(textarea,[type=text],[type=password],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){line-height:var(--_gcd-input-line-height,inherit);min-height:var(--_gcd-input-min-height,auto);padding:var(--_gcd-input-padding,0)}&:is(input):not([type]){&[readonly]{background-color:var(--_gcd-input-background-color,transparent)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}}._9977682e6c13bbd7__textarea{box-sizing:var(--_gcd-textarea-box-sizing,border-box);overflow:var(--_gcd-textarea-overflow,auto);resize:var(--_gcd-textarea-resize,block)}@property --_gcd-div-outline{syntax:\"*\";inherits:false}@property --_gcd-a-outline{syntax:\"*\";inherits:false}._965abb1cb04930af__div{outline:var(--_gcd-div-outline,0 solid transparent)}p._9569dfdc7a90ce3c__p{font-size:var(--_gcd-p-font-size,13px);line-height:var(--_gcd-p-line-height,1.5);margin:var(--_gcd-p-margin,0)}:is(h1,h2,h3,h4,h5,h6)._8bb2f81d3bc8f2df__heading{color:var(--_gcd-heading-color,var(--wpds-color-foreground-content-neutral,#1e1e1e));font-size:var(--_gcd-heading-font-size,inherit);font-weight:var(--_gcd-heading-font-weight,var(--wpds-typography-font-weight-emphasis,600));margin:var(--_gcd-heading-margin,0)}._3693832dad9b2695__a,._3693832dad9b2695__a:is(:hover,:focus,:active){border-radius:var(--_gcd-a-border-radius,0);box-shadow:var(--_gcd-a-box-shadow,none);color:var(--_gcd-a-color,inherit);outline:var(--_gcd-a-outline,0 solid transparent);transition:var(--_gcd-a-transition,none)}._1d1a39170c47f00f__ol{list-style:var(--_gcd-ol-list-style,none);margin:var(--_gcd-ol-margin,0);padding-block:var(--_gcd-ol-padding-block,0);padding-inline:var(--_gcd-ol-padding-inline,0)}._8123f9c0ccf4f342__ul{list-style:var(--_gcd-ul-list-style,none);margin:var(--_gcd-ul-margin,0);padding-block:var(--_gcd-ul-padding-block,0);padding-inline:var(--_gcd-ul-padding-inline,0)}.abefa23a2bbcd406__li{margin:var(--_gcd-li-margin,0)}[role=treeitem] span._25d7fa87ee25b851__span[aria-hidden]{display:var(--_gcd-span-display,inline);font-family:var(--_gcd-span-font-family,inherit);font-size:var(--_gcd-span-font-size,inherit);line-height:var(--_gcd-span-line-height,1);pointer-events:var(--_gcd-span-pointer-events,auto);position:var(--_gcd-span-position,static)}");
+	var global_css_defense_module_default = {
+		"button": "_3a25942ed1264d55__button",
+		"input": "_19f7efe583261016__input",
+		"textarea": "_9977682e6c13bbd7__textarea",
+		"div": "_965abb1cb04930af__div",
+		"p": "_9569dfdc7a90ce3c__p",
+		"heading": "_8bb2f81d3bc8f2df__heading",
+		"a": "_3693832dad9b2695__a",
+		"ol": "_1d1a39170c47f00f__ol",
+		"ul": "_8123f9c0ccf4f342__ul",
+		"li": "abefa23a2bbcd406__li",
+		"span": "_25d7fa87ee25b851__span"
+	};
+
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/error.mjs
 	const error = createLogOnce("error", "Base UI");
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useControlled.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useControlled.mjs
 	function useControlled({ controlled, default: defaultProp, name, state = "value" }) {
-		const { current: isControlled } = react.useRef(controlled !== void 0);
-		const [valueState, setValue] = react.useState(() => defaultProp);
+		const { current: isControlled } = import__wp_global_React.useRef(controlled !== void 0);
+		const [valueState, setValue] = import__wp_global_React.useState(() => defaultProp);
 		const value = isControlled && controlled !== void 0 ? controlled : valueState;
 		{
-			react.useEffect(() => {
+			import__wp_global_React.useEffect(() => {
 				if (isControlled !== (controlled !== void 0)) error([
 					`A component is changing the ${isControlled ? "" : "un"}controlled ${state} state of ${name} to be ${isControlled ? "un" : ""}controlled.`,
 					"Elements should not switch from uncontrolled to controlled (or vice versa).",
@@ -1007,12 +1284,12 @@ react_dom = __toESM(react_dom, 1);
 				name,
 				controlled
 			]);
-			const { current: defaultValue } = react.useRef(defaultProp);
-			react.useEffect(() => {
+			const { current: defaultValue } = import__wp_global_React.useRef(defaultProp);
+			import__wp_global_React.useEffect(() => {
 				if (!isControlled && serializeToDevModeString(defaultValue) !== serializeToDevModeString(defaultProp)) error([`A component is changing the default ${state} state of an uncontrolled ${name} after being initialized. To suppress this warning opt to use a controlled ${name}.`].join("\n"));
 			}, [defaultProp]);
 		}
-		return [value, react.useCallback((newValue) => {
+		return [value, import__wp_global_React.useCallback((newValue) => {
 			if (!isControlled) setValue(newValue);
 		}, [])];
 	}
@@ -1036,8 +1313,8 @@ react_dom = __toESM(react_dom, 1);
 		}
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/composite/list/CompositeListContext.mjs
-	const CompositeListContext = /*#__PURE__*/ react.createContext({
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/composite/list/CompositeListContext.mjs
+	const CompositeListContext = /*#__PURE__*/ import__wp_global_React.createContext({
 		register: () => {},
 		unregister: () => {},
 		subscribeMapChange: () => () => {},
@@ -1045,23 +1322,23 @@ react_dom = __toESM(react_dom, 1);
 	});
 	CompositeListContext.displayName = "CompositeListContext";
 	function useCompositeListContext() {
-		return react.useContext(CompositeListContext);
+		return import__wp_global_React.useContext(CompositeListContext);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/composite/list/CompositeList.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/composite/list/CompositeList.mjs
 /**
 	* Provides context for a list of items in a composite component.
 	*/
 	function CompositeList(props) {
 		const { children, elementsRef, labelsRef, onMapChange: onMapChangeProp } = props;
 		const onMapChange = useStableCallback(onMapChangeProp);
-		const [, setMapTick] = react.useState(0);
+		const [, setMapTick] = import__wp_global_React.useState(0);
 		const listeners = useRefWithInit(createListeners).current;
 		const map = useRefWithInit(createMap).current;
-		const nextIndexRef = react.useRef(0);
-		const isDirtyRef = react.useRef(true);
-		const itemsRef = react.useRef(null);
-		const mutationObserverRef = react.useRef(null);
+		const nextIndexRef = import__wp_global_React.useRef(0);
+		const isDirtyRef = import__wp_global_React.useRef(true);
+		const itemsRef = import__wp_global_React.useRef(null);
+		const mutationObserverRef = import__wp_global_React.useRef(null);
 		const scheduleMapUpdate = useStableCallback(() => {
 			if (isDirtyRef.current) return;
 			isDirtyRef.current = true;
@@ -1156,7 +1433,7 @@ react_dom = __toESM(react_dom, 1);
 				listeners.delete(fn);
 			};
 		});
-		const contextValue = react.useMemo(() => ({
+		const contextValue = import__wp_global_React.useMemo(() => ({
 			register,
 			unregister,
 			subscribeMapChange,
@@ -1167,7 +1444,7 @@ react_dom = __toESM(react_dom, 1);
 			subscribeMapChange,
 			nextIndexRef
 		]);
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)(CompositeListContext.Provider, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(CompositeListContext.Provider, {
 			value: contextValue,
 			children
 		});
@@ -1222,24 +1499,24 @@ react_dom = __toESM(react_dom, 1);
 		return a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useForcedRerendering.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useForcedRerendering.mjs
 /**
 	* Returns a function that forces a rerender.
 	*/
 	function useForcedRerendering() {
-		const [, setState] = react.useState({});
-		return react.useCallback(() => {
+		const [, setState] = import__wp_global_React.useState({});
+		return import__wp_global_React.useCallback(() => {
 			setState({});
 		}, []);
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useId.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useId.mjs
 	let globalId = 0;
 	function useGlobalId(idOverride, prefix = "mui") {
-		const defaultId = react.useRef(void 0);
+		const defaultId = import__wp_global_React.useRef(void 0);
 		const forceRerender = useForcedRerendering();
 		const id = idOverride ?? defaultId.current;
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (defaultId.current == null) {
 				globalId += 1;
 				defaultId.current = `${prefix}-${globalId}`;
@@ -1268,7 +1545,7 @@ react_dom = __toESM(react_dom, 1);
 		return useGlobalId(idOverride, prefix);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/useBaseUiId.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/useBaseUiId.mjs
 /**
 	* Wraps `useId` and prefixes generated `id`s with `base-ui-`
 	* @param {string | undefined} idOverride overrides the generated id when provided
@@ -1278,7 +1555,7 @@ react_dom = __toESM(react_dom, 1);
 		return useId$1(idOverride, "base-ui");
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/createBaseUIEventDetails.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/createBaseUIEventDetails.mjs
 /**
 	* Maps a change `reason` string to the corresponding native event type.
 	*/
@@ -1317,7 +1594,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/reason-parts.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/reason-parts.mjs
 	const none = "none";
 	const triggerPress = "trigger-press";
 	const triggerHover = "trigger-hover";
@@ -1330,15 +1607,15 @@ react_dom = __toESM(react_dom, 1);
 	const imperativeAction = "imperative-action";
 	const windowResize = "window-resize";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/composite/list/useCompositeListItem.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/composite/list/useCompositeListItem.mjs
 /**
 	* Used to register a list item and its index (DOM position) in the `CompositeList`.
 	*/
 	function useCompositeListItem(params = {}) {
 		const { guess, label, metadata, textRef, index: externalIndex } = params;
 		const { register, unregister, subscribeMapChange, nextIndexRef } = useCompositeListContext();
-		const indexRef = react.useRef(-1);
-		const [internalIndex, setInternalIndex] = react.useState(externalIndex == null && guess ? () => {
+		const indexRef = import__wp_global_React.useRef(-1);
+		const [internalIndex, setInternalIndex] = import__wp_global_React.useState(externalIndex == null && guess ? () => {
 			if (indexRef.current === -1) {
 				const newIndex = nextIndexRef.current;
 				nextIndexRef.current += 1;
@@ -1347,8 +1624,8 @@ react_dom = __toESM(react_dom, 1);
 			return indexRef.current;
 		} : -1);
 		const index = externalIndex ?? internalIndex;
-		const componentRef = react.useRef(null);
-		const ref = react.useCallback((node) => {
+		const componentRef = import__wp_global_React.useRef(null);
+		const ref = import__wp_global_React.useCallback((node) => {
 			const previousNode = componentRef.current;
 			if (previousNode) unregister(previousNode);
 			componentRef.current = node;
@@ -1492,21 +1769,21 @@ react_dom = __toESM(react_dom, 1);
 		return win.parent && Object.getPrototypeOf(win.parent) ? win.frameElement : null;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/composite/root/CompositeRootContext.mjs
-	const CompositeRootContext = /*#__PURE__*/ react.createContext(void 0);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/composite/root/CompositeRootContext.mjs
+	const CompositeRootContext = /*#__PURE__*/ import__wp_global_React.createContext(void 0);
 	CompositeRootContext.displayName = "CompositeRootContext";
 	function useCompositeRootContext(optional = false) {
-		const context = react.useContext(CompositeRootContext);
+		const context = import__wp_global_React.useContext(CompositeRootContext);
 		if (context === void 0 && !optional) throw new Error("Base UI: CompositeRootContext is missing. Composite parts must be placed within <Composite.Root>.");
 		return context;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/useFocusableWhenDisabled.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/useFocusableWhenDisabled.mjs
 	function useFocusableWhenDisabled(parameters) {
 		const { focusableWhenDisabled, disabled, composite = false, tabIndex: tabIndexProp = 0, isNativeButton } = parameters;
 		const isFocusableComposite = composite && focusableWhenDisabled !== false;
 		const isNonFocusableComposite = composite && focusableWhenDisabled === false;
-		return { props: react.useMemo(() => {
+		return { props: import__wp_global_React.useMemo(() => {
 			const additionalProps = { onKeyDown(event) {
 				if (disabled && focusableWhenDisabled && event.key !== "Tab") event.preventDefault();
 			} };
@@ -1528,12 +1805,12 @@ react_dom = __toESM(react_dom, 1);
 		]) };
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/owner.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/owner.mjs
 	function ownerDocument(node) {
 		return node?.ownerDocument || document;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/dispatchClickWithModifiers.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/dispatchClickWithModifiers.mjs
 /**
 	* Dispatches a constructed click on the target so it carries the source event's
 	* modifier state, which `click()` always reports as unpressed. Like `click()`,
@@ -1558,10 +1835,10 @@ react_dom = __toESM(react_dom, 1);
 		}));
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/use-button/useButton.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/use-button/useButton.mjs
 	function useButton(parameters = {}) {
 		const { disabled = false, focusableWhenDisabled, tabIndex = 0, native: isNativeButton = true, composite: compositeProp } = parameters;
-		const elementRef = react.useRef(null);
+		const elementRef = import__wp_global_React.useRef(null);
 		const compositeRootContext = useCompositeRootContext(true);
 		const isCompositeItem = compositeProp ?? compositeRootContext !== void 0;
 		const { props: focusableWhenDisabledProps } = useFocusableWhenDisabled({
@@ -1571,7 +1848,7 @@ react_dom = __toESM(react_dom, 1);
 			tabIndex,
 			isNativeButton
 		});
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (!elementRef.current) return;
 			const isButtonTag = isButtonElement(elementRef.current);
 			if (isNativeButton) {
@@ -1584,7 +1861,7 @@ react_dom = __toESM(react_dom, 1);
 				error(`A component that acts as a button expected a non-<button> because the \`nativeButton\` prop is false. Rendering a <button> keeps native behavior while Base UI applies non-native attributes and handlers, which can add unintended extra attributes (such as \`role\` or \`aria-disabled\`). Use a non-<button> in the \`render\` prop, or set \`nativeButton\` to \`true\`.${ownerStackMessage}`);
 			}
 		}, [isNativeButton]);
-		const updateDisabled = react.useCallback(() => {
+		const updateDisabled = import__wp_global_React.useCallback(() => {
 			const element = elementRef.current;
 			if (!isButtonElement(element)) return;
 			if (isCompositeItem && disabled && focusableWhenDisabledProps.disabled === void 0 && element.disabled) element.disabled = false;
@@ -1595,7 +1872,7 @@ react_dom = __toESM(react_dom, 1);
 		]);
 		useIsoLayoutEffect(updateDisabled, [updateDisabled]);
 		return {
-			getButtonProps: react.useCallback((externalProps = {}) => {
+			getButtonProps: import__wp_global_React.useCallback((externalProps = {}) => {
 				const { onClick: externalOnClick, onMouseDown: externalOnMouseDown, onKeyUp: externalOnKeyUp, onKeyDown: externalOnKeyDown, onPointerDown: externalOnPointerDown, ...otherExternalProps } = externalProps;
 				return mergeProps({
 					onClick(event) {
@@ -1683,7 +1960,7 @@ react_dom = __toESM(react_dom, 1);
 		return isHTMLElement(elem) && elem.tagName === "A" && Boolean(elem.href);
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/addEventListener.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/addEventListener.mjs
 /**
 	* Adds an event listener and returns a cleanup function to remove it.
 	*/
@@ -1694,7 +1971,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useValueAsRef.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useValueAsRef.mjs
 /**
 	* Untracks the provided value by turning it into a ref to remove its reactivity.
 	*
@@ -1717,7 +1994,7 @@ react_dom = __toESM(react_dom, 1);
 		return latest;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/platform/shared.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/platform/shared.mjs
 /**
 	* Reads `navigator.userAgent` / `navigator.platform` (legacy but universally
 	* supported) into a normalized shape. In development, prefers the modern
@@ -1752,7 +2029,7 @@ react_dom = __toESM(react_dom, 1);
 	const lowerUserAgent = userAgent.toLowerCase();
 	const lowerPlatform = platform$1.toLowerCase();
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/platform/os.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/platform/os.mjs
 /** iPhone, iPad (including iPadOS 13+ reporting as macOS), iPod. */
 	const ios = /^i(os$|p)/.test(lowerPlatform) || lowerPlatform === "macintel" && maxTouchPoints > 1;
 	/** Android phones, tablets, and embedded Android browsers. */
@@ -1767,7 +2044,7 @@ react_dom = __toESM(react_dom, 1);
 	/** Any Apple OS (`mac || ios`). */
 	const apple = mac || ios;
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/platform/engine.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/platform/engine.mjs
 /** WebKit: Safari, all iOS browsers, GNOME Web. Excludes Blink. */
 	const webkit = typeof CSS !== "undefined" && !!CSS.supports?.("-webkit-backdrop-filter:none");
 	/** Gecko: Firefox. */
@@ -1775,18 +2052,18 @@ react_dom = __toESM(react_dom, 1);
 	/** Blink: Chrome, Edge, Opera, Brave, and other Chromium-based browsers. */
 	const blink = !webkit && lowerUserAgent.includes("chrom");
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/platform/screen-reader.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/platform/screen-reader.mjs
 /**
 	* The user *may* be using VoiceOver — actual activation is not detectable.
 	* True on any Apple platform (macOS, iOS, iPadOS).
 	*/
 	const voiceOver = apple;
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/platform/env.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/platform/env.mjs
 /** Running in jsdom or HappyDOM (used by unit tests). */
 	const jsdom = /jsdom|happydom/.test(lowerUserAgent);
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useScrollLock.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useScrollLock.mjs
 	let originalHtmlStyles = {};
 	let originalBodyStyles = {};
 	let originalHtmlScrollBehavior = "";
@@ -1979,7 +2256,7 @@ react_dom = __toESM(react_dom, 1);
 		}, [enabled, referenceElement]);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/utils/event.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/utils/event.mjs
 	function stopEvent(event) {
 		event.preventDefault();
 		event.stopPropagation();
@@ -2006,7 +2283,7 @@ react_dom = __toESM(react_dom, 1);
 		return type === "click" || type === "mousedown" || type === "keydown" || type === "keyup";
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/shadowDom.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/shadowDom.mjs
 	function activeElement(doc) {
 		let element = doc.activeElement;
 		while (element?.shadowRoot?.activeElement != null) element = element.shadowRoot.activeElement;
@@ -2042,7 +2319,7 @@ react_dom = __toESM(react_dom, 1);
 		return event.target;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/utils/constants.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/utils/constants.mjs
 	const FOCUSABLE_ATTRIBUTE = "data-base-ui-focusable";
 	const TYPEABLE_SELECTOR = "input:not([type='hidden']):not([disabled]),[contenteditable]:not([contenteditable='false']),textarea:not([disabled])";
 	const ARROW_LEFT$1 = "ArrowLeft";
@@ -2050,7 +2327,7 @@ react_dom = __toESM(react_dom, 1);
 	const ARROW_UP$1 = "ArrowUp";
 	const ARROW_DOWN$1 = "ArrowDown";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/CommonPopupDataAttributes.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/CommonPopupDataAttributes.mjs
 /**
 	* Present when the popup is open.
 	*/
@@ -2064,7 +2341,7 @@ react_dom = __toESM(react_dom, 1);
 	*/
 	const anchorHidden = "data-anchor-hidden";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/CommonTriggerDataAttributes.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/CommonTriggerDataAttributes.mjs
 /**
 	* Present when the popup is open.
 	*/
@@ -2074,7 +2351,7 @@ react_dom = __toESM(react_dom, 1);
 	*/
 	const pressed$1 = "data-pressed";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/popupStateMapping.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/popupStateMapping.mjs
 	const TRIGGER_HOOK = { [popupOpen$1]: "" };
 	const PRESSABLE_TRIGGER_HOOK = {
 		[popupOpen$1]: "",
@@ -2102,7 +2379,7 @@ react_dom = __toESM(react_dom, 1);
 		...transitionStatusMapping
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/utils/element.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/utils/element.mjs
 	function isEventTargetWithin(event, node) {
 		if (node == null) return false;
 		if ("composedPath" in event) return event.composedPath().includes(node);
@@ -2124,7 +2401,7 @@ react_dom = __toESM(react_dom, 1);
 		return floatingElement.hasAttribute("data-base-ui-focusable") ? floatingElement : floatingElement.querySelector(`[${"data-base-ui-focusable"}]`) || floatingElement;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/mergeCleanups.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/mergeCleanups.mjs
 /**
 	* Combines multiple cleanup functions into a single cleanup function.
 	*/
@@ -2137,7 +2414,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/visuallyHidden.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/visuallyHidden.mjs
 	const visuallyHiddenBase = {
 		clipPath: "inset(50%)",
 		overflow: "hidden",
@@ -2160,12 +2437,12 @@ react_dom = __toESM(react_dom, 1);
 		position: "absolute"
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/FocusGuard.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/FocusGuard.mjs
 /**
 	* @internal
 	*/
-	const FocusGuard = /*#__PURE__*/ react.forwardRef(function FocusGuard(props, ref) {
-		const [role, setRole] = react.useState();
+	const FocusGuard = /*#__PURE__*/ import__wp_global_React.forwardRef(function FocusGuard(props, ref) {
+		const [role, setRole] = import__wp_global_React.useState();
 		useIsoLayoutEffect(() => {
 			if (voiceOver && webkit) setRole("button");
 		}, []);
@@ -2173,7 +2450,7 @@ react_dom = __toESM(react_dom, 1);
 			tabIndex: 0,
 			role
 		};
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)("span", {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)("span", {
 			...props,
 			ref,
 			style: visuallyHidden,
@@ -2303,7 +2580,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/utils/composite.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/utils/composite.mjs
 	function isIndexOutOfListBounds(list, index) {
 		return index < 0 || index >= list.length;
 	}
@@ -2368,7 +2645,7 @@ react_dom = __toESM(react_dom, 1);
 		return styles.display !== "none" && styles.display !== "contents";
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/utils/tabbable.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/utils/tabbable.mjs
 	const CANDIDATE_SELECTOR = "a[href],button,input,select,textarea,summary,details,iframe,object,embed,[tabindex],[contenteditable]:not([contenteditable=\"false\"]),audio[controls],video[controls]";
 	function getParentElement(element) {
 		const assignedSlot = element.assignedSlot;
@@ -2498,7 +2775,7 @@ react_dom = __toESM(react_dom, 1);
 		});
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/utils/nodes.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/utils/nodes.mjs
 	function getNodeChildren(nodes, id, onlyOpenChildren = true) {
 		return nodes.filter((node) => node.parentId === id).flatMap((child) => [...!onlyOpenChildren || child.context?.open ? [child] : [], ...getNodeChildren(nodes, child.id, onlyOpenChildren)]);
 	}
@@ -2513,12 +2790,12 @@ react_dom = __toESM(react_dom, 1);
 		return allAncestors;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/utils/createAttribute.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/utils/createAttribute.mjs
 	function createAttribute(name) {
 		return `data-base-ui-${name}`;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/utils/enqueueFocus.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/utils/enqueueFocus.mjs
 	let rafId = 0;
 	function enqueueFocus(el, options = {}) {
 		const { preventScroll = false, sync = false, shouldFocus } = options;
@@ -2541,7 +2818,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/utils/markOthers.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/utils/markOthers.mjs
 	const markerName = "data-base-ui-inert";
 	let ariaHiddenCounterMap = /* @__PURE__ */ new WeakMap();
 	let uncontrolledElementsSet = /* @__PURE__ */ new WeakSet();
@@ -2633,7 +2910,7 @@ react_dom = __toESM(react_dom, 1);
 		return applyAttributeToOthers(avoidElements, ownerDocument(avoidElements[0]).body, ariaHidden, { mark });
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/constants.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/constants.mjs
 	const DISABLED_TRANSITIONS_STYLE = { style: { transition: "none" } };
 	const CLICK_TRIGGER_IDENTIFIER = "data-base-ui-click-trigger";
 	/**
@@ -2654,21 +2931,21 @@ react_dom = __toESM(react_dom, 1);
 		left: 0
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/components/FloatingPortal.mjs
-	const PortalContext = /*#__PURE__*/ react.createContext(null);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/components/FloatingPortal.mjs
+	const PortalContext = /*#__PURE__*/ import__wp_global_React.createContext(null);
 	PortalContext.displayName = "PortalContext";
-	const usePortalContext = () => react.useContext(PortalContext);
+	const usePortalContext = () => import__wp_global_React.useContext(PortalContext);
 	const attr = createAttribute("portal");
 	function useFloatingPortalNode(props = {}) {
 		const { ref, container: containerProp, componentProps = EMPTY_OBJECT, elementProps } = props;
 		const uniqueId = useId$1();
 		const parentPortalNode = usePortalContext()?.portalNode;
-		const [containerElement, setContainerElement] = react.useState(null);
-		const [portalNode, setPortalNode] = react.useState(null);
+		const [containerElement, setContainerElement] = import__wp_global_React.useState(null);
+		const [portalNode, setPortalNode] = import__wp_global_React.useState(null);
 		const setPortalNodeRef = useStableCallback((node) => {
 			if (node !== null) setPortalNode(node);
 		});
-		const containerRef = react.useRef(null);
+		const containerRef = import__wp_global_React.useRef(null);
 		useIsoLayoutEffect(() => {
 			if (containerProp === null) {
 				if (containerRef.current) {
@@ -2700,10 +2977,10 @@ react_dom = __toESM(react_dom, 1);
 				[attr]: ""
 			}, elementProps]
 		});
-		const portalSubtree = containerElement && portalElement ? /*#__PURE__*/ react_dom.createPortal(portalElement, containerElement) : null;
+		const portalSubtree = containerElement && portalElement ? /*#__PURE__*/ import__wp_global_ReactDOM.createPortal(portalElement, containerElement) : null;
 		return {
 			node: portalNode,
-			nodeId: /*#__PURE__*/ react.isValidElement(portalElement) ? portalElement.props.id : void 0,
+			nodeId: /*#__PURE__*/ import__wp_global_React.isValidElement(portalElement) ? portalElement.props.id : void 0,
 			subtree: portalSubtree
 		};
 	}
@@ -2716,7 +2993,7 @@ react_dom = __toESM(react_dom, 1);
 	* @see https://floating-ui.com/docs/FloatingPortal
 	* @internal
 	*/
-	const FloatingPortal = /*#__PURE__*/ react.forwardRef(function FloatingPortal(componentProps, forwardedRef) {
+	const FloatingPortal = /*#__PURE__*/ import__wp_global_React.forwardRef(function FloatingPortal(componentProps, forwardedRef) {
 		const { render, className, style, children, container, portalOwnerRole, ...elementProps } = componentProps;
 		const { node: portalNode, nodeId: portalNodeId, subtree: portalSubtree } = useFloatingPortalNode({
 			container,
@@ -2724,16 +3001,16 @@ react_dom = __toESM(react_dom, 1);
 			componentProps,
 			elementProps
 		});
-		const beforeOutsideRef = react.useRef(null);
-		const afterOutsideRef = react.useRef(null);
-		const beforeInsideRef = react.useRef(null);
-		const afterInsideRef = react.useRef(null);
-		const [focusManagerState, setFocusManagerState] = react.useState(null);
-		const focusInsideDisabledRef = react.useRef(false);
+		const beforeOutsideRef = import__wp_global_React.useRef(null);
+		const afterOutsideRef = import__wp_global_React.useRef(null);
+		const beforeInsideRef = import__wp_global_React.useRef(null);
+		const afterInsideRef = import__wp_global_React.useRef(null);
+		const [focusManagerState, setFocusManagerState] = import__wp_global_React.useState(null);
+		const focusInsideDisabledRef = import__wp_global_React.useRef(false);
 		const modal = focusManagerState?.modal;
 		const open = focusManagerState?.open;
 		const shouldRenderGuards = !!focusManagerState && !focusManagerState.modal && focusManagerState.open && !!portalNode;
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (!portalNode || modal) return;
 			function onFocus(event) {
 				if (portalNode && event.relatedTarget && isOutsideEvent(event)) {
@@ -2755,7 +3032,7 @@ react_dom = __toESM(react_dom, 1);
 			enableFocusInside(portalNode);
 			focusInsideDisabledRef.current = false;
 		}, [open, portalNode]);
-		const portalContextValue = react.useMemo(() => ({
+		const portalContextValue = import__wp_global_React.useMemo(() => ({
 			beforeOutsideRef,
 			afterOutsideRef,
 			beforeInsideRef,
@@ -2763,10 +3040,10 @@ react_dom = __toESM(react_dom, 1);
 			portalNode,
 			setFocusManagerState
 		}), [portalNode]);
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsxs)(react.Fragment, { children: [portalSubtree, /*#__PURE__*/ (0, react_jsx_runtime.jsxs)(PortalContext.Provider, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_React.Fragment, { children: [portalSubtree, /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsxs)(PortalContext.Provider, {
 			value: portalContextValue,
 			children: [
-				shouldRenderGuards && portalNode && /*#__PURE__*/ (0, react_jsx_runtime.jsx)(FocusGuard, {
+				shouldRenderGuards && portalNode && /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(FocusGuard, {
 					"data-type": "outside",
 					ref: beforeOutsideRef,
 					onFocus: (event) => {
@@ -2777,13 +3054,13 @@ react_dom = __toESM(react_dom, 1);
 						}
 					}
 				}),
-				shouldRenderGuards && portalNode && /*#__PURE__*/ (0, react_jsx_runtime.jsx)("span", {
+				shouldRenderGuards && portalNode && /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)("span", {
 					role: portalOwnerRole,
 					"aria-owns": portalNodeId,
 					style: ownerVisuallyHidden
 				}),
-				portalNode && /*#__PURE__*/ react_dom.createPortal(children, portalNode),
-				shouldRenderGuards && portalNode && /*#__PURE__*/ (0, react_jsx_runtime.jsx)(FocusGuard, {
+				portalNode && /*#__PURE__*/ import__wp_global_ReactDOM.createPortal(children, portalNode),
+				shouldRenderGuards && portalNode && /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(FocusGuard, {
 					"data-type": "outside",
 					ref: afterOutsideRef,
 					onFocus: (event) => {
@@ -2800,7 +3077,7 @@ react_dom = __toESM(react_dom, 1);
 	});
 	FloatingPortal.displayName = "FloatingPortal";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/utils/createEventEmitter.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/utils/createEventEmitter.mjs
 	function createEventEmitter() {
 		const map = /* @__PURE__ */ new Map();
 		return {
@@ -2817,21 +3094,21 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/components/FloatingTree.mjs
-	const FloatingNodeContext = /*#__PURE__*/ react.createContext(null);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/components/FloatingTree.mjs
+	const FloatingNodeContext = /*#__PURE__*/ import__wp_global_React.createContext(null);
 	FloatingNodeContext.displayName = "FloatingNodeContext";
-	const FloatingTreeContext = /*#__PURE__*/ react.createContext(null);
+	const FloatingTreeContext = /*#__PURE__*/ import__wp_global_React.createContext(null);
 	FloatingTreeContext.displayName = "FloatingTreeContext";
-	const useFloatingParentNodeId = () => react.useContext(FloatingNodeContext)?.id || null;
+	const useFloatingParentNodeId = () => import__wp_global_React.useContext(FloatingNodeContext)?.id || null;
 	/**
 	* Returns the nearest floating tree context, if available.
 	*/
 	const useFloatingTree = (externalTree) => {
-		const contextTree = react.useContext(FloatingTreeContext);
+		const contextTree = import__wp_global_React.useContext(FloatingTreeContext);
 		return externalTree ?? contextTree;
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/components/FloatingFocusManager.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/components/FloatingFocusManager.mjs
 	function getEventType(event, lastInteractionType) {
 		const win = getWindow(getTarget(event));
 		if (event instanceof win.KeyboardEvent) return "keyboard";
@@ -2903,14 +3180,14 @@ react_dom = __toESM(react_dom, 1);
 		const openRef = useValueAsRef(open);
 		const tree = useFloatingTree(externalTree);
 		const portalContext = usePortalContext();
-		const preventReturnFocusRef = react.useRef(false);
-		const isPointerDownRef = react.useRef(false);
-		const pointerDownOutsideRef = react.useRef(false);
-		const lastFocusedTabbableRef = react.useRef(null);
-		const closeTypeRef = react.useRef("");
-		const lastInteractionTypeRef = react.useRef("");
-		const beforeGuardRef = react.useRef(null);
-		const afterGuardRef = react.useRef(null);
+		const preventReturnFocusRef = import__wp_global_React.useRef(false);
+		const isPointerDownRef = import__wp_global_React.useRef(false);
+		const pointerDownOutsideRef = import__wp_global_React.useRef(false);
+		const lastFocusedTabbableRef = import__wp_global_React.useRef(null);
+		const closeTypeRef = import__wp_global_React.useRef("");
+		const lastInteractionTypeRef = import__wp_global_React.useRef("");
+		const beforeGuardRef = import__wp_global_React.useRef(null);
+		const afterGuardRef = import__wp_global_React.useRef(null);
 		const mergedBeforeGuardRef = useMergedRefs(beforeGuardRef, beforeContentFocusGuardRef, portalContext?.beforeInsideRef);
 		const mergedAfterGuardRef = useMergedRefs(afterGuardRef, portalContext?.afterInsideRef);
 		const blurTimeout = useTimeout();
@@ -2922,7 +3199,7 @@ react_dom = __toESM(react_dom, 1);
 			return container ? tabbable(container) : [];
 		});
 		const getResolvedInsideElements = useStableCallback(() => getInsideElements?.().filter((element) => element != null) ?? []);
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (disabled || !modal) return;
 			function onKeyDown(event) {
 				if (event.key === "Tab") {
@@ -2938,7 +3215,7 @@ react_dom = __toESM(react_dom, 1);
 			isUntrappedTypeableCombobox,
 			getTabbableContent
 		]);
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (disabled || !open) return;
 			const doc = ownerDocument(floatingFocusElement);
 			function clearPointerDownOutside() {
@@ -2971,7 +3248,7 @@ react_dom = __toESM(react_dom, 1);
 			pointerDownTimeout,
 			getResolvedInsideElements
 		]);
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (disabled || !closeOnFocusOut) return;
 			const doc = ownerDocument(floatingFocusElement);
 			function handlePointerDown() {
@@ -3062,7 +3339,7 @@ react_dom = __toESM(react_dom, 1);
 			previousFocusableElement,
 			getResolvedInsideElements
 		]);
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (disabled || !floating || !open) return;
 			const portalNodes = Array.from(portalContext?.portalNode?.querySelectorAll(`[${createAttribute("portal")}]`) || []);
 			const rootAncestorComboboxDomReference = (tree ? getNodeAncestors(tree.nodesRef.current, getNodeId()) : []).find((node) => isTypeableCombobox(node.context?.elements.domReference || null))?.context?.elements.domReference;
@@ -3149,7 +3426,7 @@ react_dom = __toESM(react_dom, 1);
 			openRef,
 			dataRef
 		]);
-		const pendingReturnFocusRef = react.useRef(null);
+		const pendingReturnFocusRef = import__wp_global_React.useRef(null);
 		useIsoLayoutEffect(() => {
 			if (disabled || !floatingFocusElement) {
 				pendingReturnFocusRef.current = null;
@@ -3262,8 +3539,8 @@ react_dom = __toESM(react_dom, 1);
 			};
 		}, [disabled, floatingFocusElement]);
 		const shouldRenderGuards = !disabled && (modal ? !isUntrappedTypeableCombobox : true) && (isInsidePortal || modal);
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsxs)(react.Fragment, { children: [
-			shouldRenderGuards && /*#__PURE__*/ (0, react_jsx_runtime.jsx)(FocusGuard, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_React.Fragment, { children: [
+			shouldRenderGuards && /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(FocusGuard, {
 				"data-type": "inside",
 				ref: mergedBeforeGuardRef,
 				onFocus: (event) => {
@@ -3278,7 +3555,7 @@ react_dom = __toESM(react_dom, 1);
 				}
 			}),
 			children,
-			shouldRenderGuards && /*#__PURE__*/ (0, react_jsx_runtime.jsx)(FocusGuard, {
+			shouldRenderGuards && /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(FocusGuard, {
 				"data-type": "inside",
 				ref: mergedAfterGuardRef,
 				onFocus: (event) => {
@@ -3293,7 +3570,7 @@ react_dom = __toESM(react_dom, 1);
 		] });
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/hooks/useClick.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/hooks/useClick.mjs
 /**
 	* Opens or closes the floating element when clicking the reference element.
 	* @see https://floating-ui.com/docs/useClick
@@ -3301,10 +3578,10 @@ react_dom = __toESM(react_dom, 1);
 	function useClick(store, props = {}) {
 		const { enabled = true, event: eventOption = "click", toggle = true, ignoreMouse = false, stickIfOpen = true, touchOpenDelay = 0, reason = triggerPress } = props;
 		const dataRef = store.context.dataRef;
-		const pointerTypeRef = react.useRef(void 0);
+		const pointerTypeRef = import__wp_global_React.useRef(void 0);
 		const frame = useAnimationFrame();
 		const touchOpenTimeout = useTimeout();
-		const reference = react.useMemo(() => {
+		const reference = import__wp_global_React.useMemo(() => {
 			function setOpenWithTouchDelay(nextOpen, nativeEvent, target, pointerType) {
 				const details = createChangeEventDetails(reason, nativeEvent, target);
 				if (nextOpen && pointerType === "touch" && touchOpenDelay > 0) touchOpenTimeout.start(touchOpenDelay, () => {
@@ -3368,10 +3645,10 @@ react_dom = __toESM(react_dom, 1);
 			touchOpenTimeout,
 			touchOpenDelay
 		]);
-		return react.useMemo(() => enabled ? { reference } : EMPTY_OBJECT, [enabled, reference]);
+		return import__wp_global_React.useMemo(() => enabled ? { reference } : EMPTY_OBJECT, [enabled, reference]);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/hooks/useDismiss.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/hooks/useDismiss.mjs
 	function alwaysFalse() {
 		return false;
 	}
@@ -3397,13 +3674,13 @@ react_dom = __toESM(react_dom, 1);
 		const outsidePressEnabled = outsidePress$1 !== false;
 		const getOutsidePressEventProp = useStableCallback(() => outsidePressEvent);
 		const { escapeKey: escapeKeyBubbles, outsidePress: outsidePressBubbles } = normalizeProp(bubbles);
-		const pressStartedInsideRef = react.useRef(false);
-		const pressStartPreventedRef = react.useRef(false);
-		const suppressNextOutsideClickRef = react.useRef(false);
-		const sawPressWhileOpenRef = react.useRef(false);
-		const isComposingRef = react.useRef(false);
-		const currentPointerTypeRef = react.useRef("");
-		const touchStateRef = react.useRef(null);
+		const pressStartedInsideRef = import__wp_global_React.useRef(false);
+		const pressStartPreventedRef = import__wp_global_React.useRef(false);
+		const suppressNextOutsideClickRef = import__wp_global_React.useRef(false);
+		const sawPressWhileOpenRef = import__wp_global_React.useRef(false);
+		const isComposingRef = import__wp_global_React.useRef(false);
+		const currentPointerTypeRef = import__wp_global_React.useRef("");
+		const touchStateRef = import__wp_global_React.useRef(null);
 		const cancelDismissOnEndTimeout = useTimeout();
 		const clearInsideReactTreeTimeout = useTimeout();
 		const compositionTimeout = useTimeout();
@@ -3450,7 +3727,7 @@ react_dom = __toESM(react_dom, 1);
 			if (!(event.defaultPrevented || event.nativeEvent.defaultPrevented)) return;
 			if (pressStartedInsideRef.current) pressStartPreventedRef.current = true;
 		});
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			function handleOpenChange(details) {
 				if (!details.open) sawPressWhileOpenRef.current = false;
 			}
@@ -3459,8 +3736,8 @@ react_dom = __toESM(react_dom, 1);
 				events.off("openchange", handleOpenChange);
 			};
 		}, [events]);
-		react.useEffect(() => clearInsideReactTree, [clearInsideReactTree]);
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => clearInsideReactTree, [clearInsideReactTree]);
+		import__wp_global_React.useEffect(() => {
 			if (!open || !enabled) {
 				if (!open) {
 					sawPressWhileOpenRef.current = false;
@@ -3693,12 +3970,12 @@ react_dom = __toESM(react_dom, 1);
 			cancelDismissOnEndTimeout,
 			compositionTimeout
 		]);
-		const reference = react.useMemo(() => ({
+		const reference = import__wp_global_React.useMemo(() => ({
 			onKeyDown: closeOnEscapeKeyDown,
 			onPointerDown: closeOnReferencePress,
 			onClick: closeOnReferencePress
 		}), [closeOnEscapeKeyDown, closeOnReferencePress]);
-		const floating = react.useMemo(() => ({
+		const floating = import__wp_global_React.useMemo(() => ({
 			onKeyDown: closeOnEscapeKeyDown,
 			onPointerDown: markInsidePressStartPrevented,
 			onMouseDown: markInsidePressStartPrevented,
@@ -3720,7 +3997,7 @@ react_dom = __toESM(react_dom, 1);
 			markPressStartedInsideReactTree,
 			markInsidePressStartPrevented
 		]);
-		return react.useMemo(() => enabled ? {
+		return import__wp_global_React.useMemo(() => enabled ? {
 			reference,
 			floating,
 			trigger: reference
@@ -3731,7 +4008,7 @@ react_dom = __toESM(react_dom, 1);
 		]);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/useUnmountAfterClose.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/useUnmountAfterClose.mjs
 /**
 	* Keeps a popup mounted through its closing animation and unmounts it once the animation
 	* finishes, unless the close cycle opted out through `preventUnmountOnClose`.
@@ -3749,8 +4026,8 @@ react_dom = __toESM(react_dom, 1);
 		useIsoLayoutEffect(() => {
 			if (open) setPreventUnmountOnClose(false);
 		}, [open, setPreventUnmountOnClose]);
-		const mountedRef = react.useRef(mounted);
-		const pendingUnmountRef = react.useRef(false);
+		const mountedRef = import__wp_global_React.useRef(mounted);
+		const pendingUnmountRef = import__wp_global_React.useRef(false);
 		const rerender = useForcedRerendering();
 		const unmount = () => {
 			mountedRef.current = false;
@@ -3789,7 +4066,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/popups/popupStoreUtils.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/popups/popupStoreUtils.mjs
 	const FOCUSABLE_POPUP_PROPS = {
 		tabIndex: -1,
 		[FOCUSABLE_ATTRIBUTE]: ""
@@ -3802,7 +4079,7 @@ react_dom = __toESM(react_dom, 1);
 		return () => preventUnmountOnClose;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/popups/popupTriggerMap.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/popups/popupTriggerMap.mjs
 /**
 	* Development-only reverse index of element to registered id, keyed by the owning map.
 	*
@@ -3895,12 +4172,7 @@ react_dom = __toESM(react_dom, 1);
 		}
 	};
 
-// \0wp-global:react
-	var require__wp_global_react = /* @__PURE__ */ __commonJSMin(((exports, module) => {
-		module.exports = window.React;
-	}));
-
-// node_modules/.store/use-sync-external-store@1.7.0-jHNF5n8408rkWhZ5NHKclA/node_modules/use-sync-external-store/cjs/use-sync-external-store-shim.development.js
+// node_modules/.store/use-sync-external-store@1.7.0-lteyBoC0FRNS4p9i_NKIMg/node_modules/use-sync-external-store/cjs/use-sync-external-store-shim.development.js
 /**
 	* @license React
 	* use-sync-external-store-shim.development.js
@@ -3959,18 +4231,18 @@ react_dom = __toESM(react_dom, 1);
 				return getSnapshot();
 			}
 			"undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ && "function" === typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStart && __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStart(Error());
-			var React = require__wp_global_react(), objectIs = "function" === typeof Object.is ? Object.is : is, useState = React.useState, useEffect = React.useEffect, useLayoutEffect = React.useLayoutEffect, useDebugValue = React.useDebugValue, didWarnOld18Alpha = !1, didWarnUncachedGetSnapshot = !1, shim = "undefined" === typeof window || "undefined" === typeof window.document || "undefined" === typeof window.document.createElement ? useSyncExternalStore$1 : useSyncExternalStore$2;
+			var React = require__wp_global_React(), objectIs = "function" === typeof Object.is ? Object.is : is, useState = React.useState, useEffect = React.useEffect, useLayoutEffect = React.useLayoutEffect, useDebugValue = React.useDebugValue, didWarnOld18Alpha = !1, didWarnUncachedGetSnapshot = !1, shim = "undefined" === typeof window || "undefined" === typeof window.document || "undefined" === typeof window.document.createElement ? useSyncExternalStore$1 : useSyncExternalStore$2;
 			exports.useSyncExternalStore = void 0 !== React.useSyncExternalStore ? React.useSyncExternalStore : shim;
 			"undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ && "function" === typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStop && __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStop(Error());
 		})();
 	}));
 
-// node_modules/.store/use-sync-external-store@1.7.0-jHNF5n8408rkWhZ5NHKclA/node_modules/use-sync-external-store/shim/index.js
+// node_modules/.store/use-sync-external-store@1.7.0-lteyBoC0FRNS4p9i_NKIMg/node_modules/use-sync-external-store/shim/index.js
 	var require_shim = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		module.exports = require_use_sync_external_store_shim_development();
 	}));
 
-// node_modules/.store/use-sync-external-store@1.7.0-jHNF5n8408rkWhZ5NHKclA/node_modules/use-sync-external-store/cjs/use-sync-external-store-shim/with-selector.development.js
+// node_modules/.store/use-sync-external-store@1.7.0-lteyBoC0FRNS4p9i_NKIMg/node_modules/use-sync-external-store/cjs/use-sync-external-store-shim/with-selector.development.js
 /**
 	* @license React
 	* use-sync-external-store-shim/with-selector.development.js
@@ -3986,7 +4258,7 @@ react_dom = __toESM(react_dom, 1);
 				return x === y && (0 !== x || 1 / x === 1 / y) || x !== x && y !== y;
 			}
 			"undefined" !== typeof __REACT_DEVTOOLS_GLOBAL_HOOK__ && "function" === typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStart && __REACT_DEVTOOLS_GLOBAL_HOOK__.registerInternalModuleStart(Error());
-			var React = require__wp_global_react(), shim = require_shim(), objectIs = "function" === typeof Object.is ? Object.is : is, useSyncExternalStore = shim.useSyncExternalStore, useRef = React.useRef, useEffect = React.useEffect, useMemo = React.useMemo, useDebugValue = React.useDebugValue;
+			var React = require__wp_global_React(), shim = require_shim(), objectIs = "function" === typeof Object.is ? Object.is : is, useSyncExternalStore = shim.useSyncExternalStore, useRef = React.useRef, useEffect = React.useEffect, useMemo = React.useMemo, useDebugValue = React.useDebugValue;
 			exports.useSyncExternalStoreWithSelector = function(subscribe, getSnapshot, getServerSnapshot, selector, isEqual) {
 				var instRef = useRef(null);
 				if (null === instRef.current) {
@@ -4039,12 +4311,12 @@ react_dom = __toESM(react_dom, 1);
 		})();
 	}));
 
-// node_modules/.store/use-sync-external-store@1.7.0-jHNF5n8408rkWhZ5NHKclA/node_modules/use-sync-external-store/shim/with-selector.js
+// node_modules/.store/use-sync-external-store@1.7.0-lteyBoC0FRNS4p9i_NKIMg/node_modules/use-sync-external-store/shim/with-selector.js
 	var require_with_selector = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 		module.exports = require_with_selector_development();
 	}));
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/fastHooks.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/fastHooks.mjs
 	const hooks = [];
 	let currentInstance = void 0;
 	function getInstance() {
@@ -4054,7 +4326,7 @@ react_dom = __toESM(react_dom, 1);
 		hooks.push(hook);
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/store/useStore.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/store/useStore.mjs
 	var import_shim = require_shim();
 	var import_with_selector = require_with_selector();
 	const useStoreImplementation = isReactVersionAtLeast(19) ? useStoreFast : useStoreLegacy;
@@ -4062,7 +4334,7 @@ react_dom = __toESM(react_dom, 1);
 		return useStoreImplementation(store, selector, a1, a2, a3);
 	}
 	function useStoreR19(store, selector, a1, a2, a3) {
-		const getSelection = react.useCallback(() => selector(store.getSnapshot(), a1, a2, a3), [
+		const getSelection = import__wp_global_React.useCallback(() => selector(store.getSnapshot(), a1, a2, a3), [
 			store,
 			selector,
 			a1,
@@ -4145,7 +4417,7 @@ react_dom = __toESM(react_dom, 1);
 		return (0, import_with_selector.useSyncExternalStoreWithSelector)(store.subscribe, store.getSnapshot, store.getSnapshot, (state) => selector(state, a1, a2, a3));
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/store/Store.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/store/Store.mjs
 /**
 	* A data store implementation that allows subscribing to state changes and updating the state.
 	* It uses an observer pattern to notify subscribers when the state changes.
@@ -4245,7 +4517,7 @@ react_dom = __toESM(react_dom, 1);
 		}
 	};
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/store/ReactStore.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/store/ReactStore.mjs
 /**
 	* A Store that supports controlled state keys, non-reactive values and provides utility methods for React.
 	*/
@@ -4272,7 +4544,7 @@ react_dom = __toESM(react_dom, 1);
 		* by `useState` is updated before the next render (similarly to React's `useState`).
 		*/
 		useSyncedValue(key, value) {
-			react.useDebugValue(key);
+			import__wp_global_React.useDebugValue(key);
 			const store = this;
 			useIsoLayoutEffect(() => {
 				if (store.state[key] !== value) store.set(key, value);
@@ -4315,8 +4587,8 @@ react_dom = __toESM(react_dom, 1);
 		useSyncedValues(statePart) {
 			const store = this;
 			{
-				react.useDebugValue(statePart, (p) => Object.keys(p));
-				const keys = react.useRef(Object.keys(statePart)).current;
+				import__wp_global_React.useDebugValue(statePart, (p) => Object.keys(p));
+				const keys = import__wp_global_React.useRef(Object.keys(statePart)).current;
 				const nextKeys = Object.keys(statePart);
 				if (keys.length !== nextKeys.length || keys.some((key, index) => key !== nextKeys[index])) console.error("ReactStore.useSyncedValues expects the same prop keys on every render. Keys should be stable.");
 			}
@@ -4330,7 +4602,7 @@ react_dom = __toESM(react_dom, 1);
 		* is non-undefined, the store's state at `key` is updated to match `controlled`.
 		*/
 		useControlledProp(key, controlled) {
-			react.useDebugValue(key);
+			import__wp_global_React.useDebugValue(key);
 			const store = this;
 			const isControlled = controlled !== void 0;
 			useIsoLayoutEffect(() => {
@@ -4366,7 +4638,7 @@ react_dom = __toESM(react_dom, 1);
 		* @param key Key of the selector to use.
 		*/
 		useState(key, a1, a2, a3) {
-			react.useDebugValue(key);
+			import__wp_global_React.useDebugValue(key);
 			return useStore(this, this.selectors[key], a1, a2, a3);
 		}
 		/**
@@ -4377,7 +4649,7 @@ react_dom = __toESM(react_dom, 1);
 		* @param fn Function to assign.
 		*/
 		useContextCallback(key, fn) {
-			react.useDebugValue(key);
+			import__wp_global_React.useDebugValue(key);
 			const stableFunction = useStableCallback(fn ?? NOOP);
 			this.context[key] = stableFunction;
 		}
@@ -4388,7 +4660,7 @@ react_dom = __toESM(react_dom, 1);
 		* @param key Key of the state to set.
 		*/
 		useStateSetter(key) {
-			const ref = react.useRef(void 0);
+			const ref = import__wp_global_React.useRef(void 0);
 			if (ref.current === void 0) ref.current = (value) => {
 				this.set(key, value);
 			};
@@ -4417,7 +4689,7 @@ react_dom = __toESM(react_dom, 1);
 		}
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/components/FloatingRootStore.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/components/FloatingRootStore.mjs
 	const selectors$1 = {
 		open: (state) => state.open,
 		transitionStatus: (state) => state.transitionStatus,
@@ -4478,7 +4750,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/hooks/useFloatingRootContext.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/hooks/useFloatingRootContext.mjs
 	function useFloatingRootContext(options) {
 		const { open = false, onOpenChange, elements = {} } = options;
 		const floatingId = useId$1();
@@ -4521,7 +4793,7 @@ react_dom = __toESM(react_dom, 1);
 		return store;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/hooks/useListNavigation.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/hooks/useListNavigation.mjs
 	function isStationaryWebKitPointer(event) {
 		return webkit && event.movementX === 0 && event.movementY === 0;
 	}
@@ -4569,18 +4841,18 @@ react_dom = __toESM(react_dom, 1);
 		const floatingFocusElementRef = useValueAsRef(floatingFocusElement);
 		const parentId = useFloatingParentNodeId();
 		const tree = useFloatingTree(externalTree);
-		const focusItemOnOpenRef = react.useRef(focusItemOnOpen);
-		const indexRef = react.useRef(selectedIndex ?? -1);
-		const keyRef = react.useRef(null);
-		const isPointerModalityRef = react.useRef(true);
+		const focusItemOnOpenRef = import__wp_global_React.useRef(focusItemOnOpen);
+		const indexRef = import__wp_global_React.useRef(selectedIndex ?? -1);
+		const keyRef = import__wp_global_React.useRef(null);
+		const isPointerModalityRef = import__wp_global_React.useRef(true);
 		const onNavigate = useStableCallback((event) => {
 			onNavigateProp(indexRef.current === -1 ? null : indexRef.current, event);
 		});
-		const previousMountedRef = react.useRef(!!floatingElement);
-		const previousOpenRef = react.useRef(open);
-		const forceSyncFocusRef = react.useRef(false);
-		const forceScrollIntoViewRef = react.useRef(false);
-		const cancelQueuedFocusRef = react.useRef(null);
+		const previousMountedRef = import__wp_global_React.useRef(!!floatingElement);
+		const previousOpenRef = import__wp_global_React.useRef(open);
+		const forceSyncFocusRef = import__wp_global_React.useRef(false);
+		const forceScrollIntoViewRef = import__wp_global_React.useRef(false);
+		const cancelQueuedFocusRef = import__wp_global_React.useRef(null);
 		const disabledIndicesRef = useValueAsRef(disabledIndices);
 		const latestOpenRef = useValueAsRef(open);
 		const selectedIndexRef = useValueAsRef(selectedIndex);
@@ -4773,7 +5045,7 @@ react_dom = __toESM(react_dom, 1);
 				onNavigate(event);
 			}
 		});
-		const item = react.useMemo(() => {
+		const item = import__wp_global_React.useMemo(() => {
 			return {
 				onFocus(event) {
 					forceSyncFocusRef.current = true;
@@ -4815,7 +5087,7 @@ react_dom = __toESM(react_dom, 1);
 			resetOnPointerLeaveRef,
 			virtual
 		]);
-		const ariaActiveDescendantProp = react.useMemo(() => {
+		const ariaActiveDescendantProp = import__wp_global_React.useMemo(() => {
 			return virtual && open && hasActiveIndex && { "aria-activedescendant": `${id}-${activeIndex}` };
 		}, [
 			virtual,
@@ -4824,7 +5096,7 @@ react_dom = __toESM(react_dom, 1);
 			id,
 			activeIndex
 		]);
-		const floating = react.useMemo(() => {
+		const floating = import__wp_global_React.useMemo(() => {
 			return {
 				...!typeableComboboxReference ? ariaActiveDescendantProp : {},
 				onKeyDown(event) {
@@ -4856,7 +5128,7 @@ react_dom = __toESM(react_dom, 1);
 			domReferenceElement,
 			nestedReturnFocusRef
 		]);
-		const trigger = react.useMemo(() => {
+		const trigger = import__wp_global_React.useMemo(() => {
 			function openOnNavigationKeyDown(event) {
 				store.setOpen(true, createChangeEventDetails(listNavigation, event.nativeEvent, event.currentTarget));
 			}
@@ -4928,13 +5200,13 @@ react_dom = __toESM(react_dom, 1);
 			virtual,
 			floatingFocusElementRef
 		]);
-		const reference = react.useMemo(() => {
+		const reference = import__wp_global_React.useMemo(() => {
 			return {
 				...ariaActiveDescendantProp,
 				...trigger
 			};
 		}, [ariaActiveDescendantProp, trigger]);
-		return react.useMemo(() => enabled ? {
+		return import__wp_global_React.useMemo(() => enabled ? {
 			reference,
 			floating,
 			item,
@@ -4948,7 +5220,7 @@ react_dom = __toESM(react_dom, 1);
 		]);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/hooks/useTypeahead.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/hooks/useTypeahead.mjs
 /**
 	* Provides a matching callback that can be used to focus an item as the user
 	* types, often used in tandem with `useListNavigation()`.
@@ -4959,9 +5231,9 @@ react_dom = __toESM(react_dom, 1);
 		const onTyping = useStableCallback(onTypingProp);
 		const open = store.useState("open");
 		const timeout = useTimeout();
-		const stringRef = react.useRef("");
-		const prevIndexRef = react.useRef(selectedIndex ?? activeIndex ?? -1);
-		const matchIndexRef = react.useRef(null);
+		const stringRef = import__wp_global_React.useRef("");
+		const prevIndexRef = import__wp_global_React.useRef(selectedIndex ?? activeIndex ?? -1);
+		const matchIndexRef = import__wp_global_React.useRef(null);
 		const onKeyDown = useStableCallback((event) => {
 			function getElement(index) {
 				return elementsRef?.current[index];
@@ -5041,11 +5313,11 @@ react_dom = __toESM(react_dom, 1);
 			timeout,
 			onTyping
 		]);
-		const sharedProps = react.useMemo(() => ({
+		const sharedProps = import__wp_global_React.useMemo(() => ({
 			onKeyDown,
 			onBlur
 		}), [onKeyDown, onBlur]);
-		return react.useMemo(() => enabled ? {
+		return import__wp_global_React.useMemo(() => enabled ? {
 			reference: sharedProps,
 			floating: sharedProps
 		} : {}, [enabled, sharedProps]);
@@ -6014,8 +6286,8 @@ react_dom = __toESM(react_dom, 1);
 		});
 	};
 
-// node_modules/.store/@floating-ui/react-dom@2.1.9-AxWcAwqlMfOrAFOinFKSVg/node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs
-	var index = typeof document !== "undefined" ? react.useLayoutEffect : function noop() {};
+// node_modules/.store/@floating-ui/react-dom@2.1.9-_GxSRiGp9QrsjiIPopD_Bw/node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs
+	var index = typeof document !== "undefined" ? import__wp_global_React.useLayoutEffect : function noop() {};
 	function deepEqual(a, b) {
 		if (a === b) return true;
 		if (typeof a !== typeof b) return false;
@@ -6052,7 +6324,7 @@ react_dom = __toESM(react_dom, 1);
 		return Math.round(value * dpr) / dpr;
 	}
 	function useLatestRef(value) {
-		const ref = react.useRef(value);
+		const ref = import__wp_global_React.useRef(value);
 		index(() => {
 			ref.current = value;
 		});
@@ -6065,7 +6337,7 @@ react_dom = __toESM(react_dom, 1);
 	function useFloating(options) {
 		if (options === void 0) options = {};
 		const { placement = "bottom", strategy = "absolute", middleware = [], platform, elements: { reference: externalReference, floating: externalFloating } = {}, transform = true, whileElementsMounted, open } = options;
-		const [data, setData] = react.useState({
+		const [data, setData] = import__wp_global_React.useState({
 			x: 0,
 			y: 0,
 			strategy,
@@ -6073,17 +6345,17 @@ react_dom = __toESM(react_dom, 1);
 			middlewareData: {},
 			isPositioned: false
 		});
-		const [latestMiddleware, setLatestMiddleware] = react.useState(middleware);
+		const [latestMiddleware, setLatestMiddleware] = import__wp_global_React.useState(middleware);
 		if (!deepEqual(latestMiddleware, middleware)) setLatestMiddleware(middleware);
-		const [_reference, _setReference] = react.useState(null);
-		const [_floating, _setFloating] = react.useState(null);
-		const setReference = react.useCallback((node) => {
+		const [_reference, _setReference] = import__wp_global_React.useState(null);
+		const [_floating, _setFloating] = import__wp_global_React.useState(null);
+		const setReference = import__wp_global_React.useCallback((node) => {
 			if (node !== referenceRef.current) {
 				referenceRef.current = node;
 				_setReference(node);
 			}
 		}, []);
-		const setFloating = react.useCallback((node) => {
+		const setFloating = import__wp_global_React.useCallback((node) => {
 			if (node !== floatingRef.current) {
 				floatingRef.current = node;
 				_setFloating(node);
@@ -6091,14 +6363,14 @@ react_dom = __toESM(react_dom, 1);
 		}, []);
 		const referenceEl = externalReference || _reference;
 		const floatingEl = externalFloating || _floating;
-		const referenceRef = react.useRef(null);
-		const floatingRef = react.useRef(null);
-		const dataRef = react.useRef(data);
+		const referenceRef = import__wp_global_React.useRef(null);
+		const floatingRef = import__wp_global_React.useRef(null);
+		const dataRef = import__wp_global_React.useRef(data);
 		const hasWhileElementsMounted = whileElementsMounted != null;
 		const whileElementsMountedRef = useLatestRef(whileElementsMounted);
 		const platformRef = useLatestRef(platform);
 		const openRef = useLatestRef(open);
-		const update = react.useCallback(() => {
+		const update = import__wp_global_React.useCallback(() => {
 			if (!referenceRef.current || !floatingRef.current) return;
 			const config = {
 				placement,
@@ -6113,7 +6385,7 @@ react_dom = __toESM(react_dom, 1);
 				};
 				if (isMountedRef.current && !deepEqual(dataRef.current, fullData)) {
 					dataRef.current = fullData;
-					react_dom.flushSync(() => {
+					import__wp_global_ReactDOM.flushSync(() => {
 						setData(fullData);
 					});
 				}
@@ -6134,7 +6406,7 @@ react_dom = __toESM(react_dom, 1);
 				}));
 			}
 		}, [open]);
-		const isMountedRef = react.useRef(false);
+		const isMountedRef = import__wp_global_React.useRef(false);
 		index(() => {
 			isMountedRef.current = true;
 			return () => {
@@ -6155,17 +6427,17 @@ react_dom = __toESM(react_dom, 1);
 			whileElementsMountedRef,
 			hasWhileElementsMounted
 		]);
-		const refs = react.useMemo(() => ({
+		const refs = import__wp_global_React.useMemo(() => ({
 			reference: referenceRef,
 			floating: floatingRef,
 			setReference,
 			setFloating
 		}), [setReference, setFloating]);
-		const elements = react.useMemo(() => ({
+		const elements = import__wp_global_React.useMemo(() => ({
 			reference: referenceEl,
 			floating: floatingEl
 		}), [referenceEl, floatingEl]);
-		const floatingStyles = react.useMemo(() => {
+		const floatingStyles = import__wp_global_React.useMemo(() => {
 			const initialStyles = {
 				position: strategy,
 				left: 0,
@@ -6191,7 +6463,7 @@ react_dom = __toESM(react_dom, 1);
 			data.x,
 			data.y
 		]);
-		return react.useMemo(() => ({
+		return import__wp_global_React.useMemo(() => ({
 			...data,
 			update,
 			refs,
@@ -6271,7 +6543,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/composite/composite.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/composite/composite.mjs
 	const ARROW_UP = "ArrowUp";
 	const ARROW_DOWN = "ArrowDown";
 	const ARROW_LEFT = "ArrowLeft";
@@ -6287,24 +6559,24 @@ react_dom = __toESM(react_dom, 1);
 		"End"
 	]);
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/inertValue.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/inertValue.mjs
 	function inertValue(value) {
 		if (isReactVersionAtLeast(19)) return value;
 		return value ? "true" : void 0;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/InternalBackdrop.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/InternalBackdrop.mjs
 /**
 	* @internal
 	*/
-	const InternalBackdrop = /*#__PURE__*/ react.forwardRef(function InternalBackdrop(props, ref) {
+	const InternalBackdrop = /*#__PURE__*/ import__wp_global_React.forwardRef(function InternalBackdrop(props, ref) {
 		const { cutout, ...otherProps } = props;
 		let clipPath;
 		if (cutout) {
 			const rect = cutout.getBoundingClientRect();
 			clipPath = `polygon(0% 0%,100% 0%,100% 100%,0% 100%,0% 0%,${rect.left}px ${rect.top}px,${rect.left}px ${rect.bottom}px,${rect.right}px ${rect.bottom}px,${rect.right}px ${rect.top}px,${rect.left}px ${rect.top}px)`;
 		}
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)("div", {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
 			ref,
 			role: "presentation",
 			"data-base-ui-inert": "",
@@ -6320,7 +6592,7 @@ react_dom = __toESM(react_dom, 1);
 	});
 	InternalBackdrop.displayName = "InternalBackdrop";
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useEnhancedClickHandler.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useEnhancedClickHandler.mjs
 /**
 	* Provides a cross-browser way to determine the type of the pointer used to click.
 	* Safari and Firefox do not provide the PointerEvent to the click handler (they use MouseEvent) yet.
@@ -6329,14 +6601,14 @@ react_dom = __toESM(react_dom, 1);
 	* @param handler The function to be called when the button is clicked. The first parameter is the original event and the second parameter is the pointer type.
 	*/
 	function useEnhancedClickHandler(handler) {
-		const lastClickInteractionTypeRef = react.useRef("");
-		const handlePointerDown = react.useCallback((event) => {
+		const lastClickInteractionTypeRef = import__wp_global_React.useRef("");
+		const handlePointerDown = import__wp_global_React.useCallback((event) => {
 			if (event.defaultPrevented) return;
 			lastClickInteractionTypeRef.current = event.pointerType;
 			handler(event, event.pointerType);
 		}, [handler]);
 		return {
-			onClick: react.useCallback((event) => {
+			onClick: import__wp_global_React.useCallback((event) => {
 				if (event.detail === 0) {
 					handler(event, "keyboard");
 					return;
@@ -6349,9 +6621,9 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/useValueChanged.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/useValueChanged.mjs
 	function useValueChanged(value, onChange) {
-		const valueRef = react.useRef(value);
+		const valueRef = import__wp_global_React.useRef(value);
 		const onChangeCallback = useStableCallback(onChange);
 		useIsoLayoutEffect(() => {
 			if (valueRef.current !== value) onChangeCallback(valueRef.current);
@@ -6359,13 +6631,13 @@ react_dom = __toESM(react_dom, 1);
 		}, [value, onChangeCallback]);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/useOpenInteractionType.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/useOpenInteractionType.mjs
 	function useOpenMethodTriggerProps(open, setOpenMethod) {
 		const handleTriggerClick = useStableCallback((_, interactionType) => {
 			if (!(typeof open === "function" ? open() : open)) setOpenMethod(interactionType || (ios ? "touch" : ""));
 		});
 		const { onClick, onPointerDown } = useEnhancedClickHandler(handleTriggerClick);
-		return react.useMemo(() => ({
+		return import__wp_global_React.useMemo(() => ({
 			onClick,
 			onPointerDown
 		}), [onClick, onPointerDown]);
@@ -6376,27 +6648,27 @@ react_dom = __toESM(react_dom, 1);
 	* @param open The open state of the component.
 	*/
 	function useOpenInteractionType(open) {
-		const [openMethod, setOpenMethod] = react.useState(null);
+		const [openMethod, setOpenMethod] = import__wp_global_React.useState(null);
 		const triggerProps = useOpenMethodTriggerProps(open, setOpenMethod);
 		useValueChanged(open, (previousOpen) => {
 			if (previousOpen && !open) setOpenMethod(null);
 		});
-		return react.useMemo(() => ({
+		return import__wp_global_React.useMemo(() => ({
 			openMethod,
 			triggerProps
 		}), [openMethod, triggerProps]);
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/useOnFirstRender.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/useOnFirstRender.mjs
 	function useOnFirstRender(fn) {
-		const ref = react.useRef(true);
+		const ref = import__wp_global_React.useRef(true);
 		if (ref.current) {
 			ref.current = false;
 			fn();
 		}
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/areArraysEqual.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/areArraysEqual.mjs
 /**
 	* Compares two arrays element-wise.
 	*
@@ -6409,7 +6681,7 @@ react_dom = __toESM(react_dom, 1);
 		return true;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/itemEquality.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/itemEquality.mjs
 	const defaultItemEquality = (itemValue, selectedValue) => Object.is(itemValue, selectedValue);
 	function compareItemEquality(itemValue, selectedValue, comparer) {
 		if (itemValue == null || selectedValue == null) return Object.is(itemValue, selectedValue);
@@ -6452,7 +6724,7 @@ react_dom = __toESM(react_dom, 1);
 		return selectedValues.filter((selectedValue) => !compareItemEquality(itemValue, selectedValue, comparer));
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/serializeValue.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/serializeValue.mjs
 	function serializeValue(value) {
 		if (value == null) return "";
 		if (typeof value === "string") return value;
@@ -6463,7 +6735,7 @@ react_dom = __toESM(react_dom, 1);
 		}
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/resolveValueLabel.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/resolveValueLabel.mjs
 	function isGroup(item) {
 		return typeof item === "object" && item != null && Array.isArray(item.items);
 	}
@@ -6523,12 +6795,12 @@ react_dom = __toESM(react_dom, 1);
 	function resolveMultipleLabels(values, items, itemToStringLabel) {
 		return values.reduce((acc, value, index) => {
 			if (index > 0) acc.push(", ");
-			acc.push(/*#__PURE__*/ (0, react_jsx_runtime.jsx)(react.Fragment, { children: resolveSelectedLabel(value, items, itemToStringLabel) }, index));
+			acc.push(/*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_React.Fragment, { children: resolveSelectedLabel(value, items, itemToStringLabel) }, index));
 			return acc;
 		}, []);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/field/control/FieldControlDataAttributes.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/field/control/FieldControlDataAttributes.mjs
 /**
 	* Present when the field is in a valid state.
 	*/
@@ -6538,7 +6810,7 @@ react_dom = __toESM(react_dom, 1);
 	*/
 	const invalid = "data-invalid";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/field-constants/constants.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/field-constants/constants.mjs
 	const DEFAULT_VALIDITY_STATE = {
 		badInput: false,
 		customError: false,
@@ -6569,7 +6841,7 @@ react_dom = __toESM(react_dom, 1);
 		return { [invalid]: "" };
 	} };
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/field-root-context/FieldRootContext.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/field-root-context/FieldRootContext.mjs
 	const DEFAULT_FIELD_ROOT_CONTEXT = {
 		invalid: void 0,
 		name: void 0,
@@ -6601,15 +6873,15 @@ react_dom = __toESM(react_dom, 1);
 			change: NOOP
 		}
 	};
-	const FieldRootContext = /*#__PURE__*/ react.createContext(DEFAULT_FIELD_ROOT_CONTEXT);
+	const FieldRootContext = /*#__PURE__*/ import__wp_global_React.createContext(DEFAULT_FIELD_ROOT_CONTEXT);
 	FieldRootContext.displayName = "FieldRootContext";
 	function useFieldRootContext(optional = true) {
-		const context = react.useContext(FieldRootContext);
+		const context = import__wp_global_React.useContext(FieldRootContext);
 		if (context.setValidityData === NOOP && !optional) throw new Error("Base UI: FieldRootContext is missing. Field parts must be placed within <Field.Root>.");
 		return context;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/field-register-control/useRegisterFieldControl.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/field-register-control/useRegisterFieldControl.mjs
 	function useRegisterFieldControl(controlRef, id, value, getFormValueOverride, enabled = true, name) {
 		const { registerFieldControl } = useFieldRootContext();
 		const sourceRef = useRefWithInit(() => Symbol());
@@ -6644,8 +6916,8 @@ react_dom = __toESM(react_dom, 1);
 		}, [registerFieldControl, sourceRef]);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/form-context/FormContext.mjs
-	const FormContext = /*#__PURE__*/ react.createContext({
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/form-context/FormContext.mjs
+	const FormContext = /*#__PURE__*/ import__wp_global_React.createContext({
 		elementRef: { current: null },
 		formRef: { current: { fields: /* @__PURE__ */ new Map() } },
 		errors: {},
@@ -6655,15 +6927,15 @@ react_dom = __toESM(react_dom, 1);
 	});
 	FormContext.displayName = "FormContext";
 	function useFormContext() {
-		return react.useContext(FormContext);
+		return import__wp_global_React.useContext(FormContext);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/labelable-provider/LabelableContext.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/labelable-provider/LabelableContext.mjs
 /**
 	* A context for providing [labelable elements](https://html.spec.whatwg.org/multipage/forms.html#category-label)\
 	* with an accessible name (label) and description.
 	*/
-	const LabelableContext = /*#__PURE__*/ react.createContext({
+	const LabelableContext = /*#__PURE__*/ import__wp_global_React.createContext({
 		controlId: void 0,
 		registerControlId: NOOP,
 		resetControlId: NOOP,
@@ -6675,17 +6947,17 @@ react_dom = __toESM(react_dom, 1);
 	});
 	LabelableContext.displayName = "LabelableContext";
 	function useLabelableContext() {
-		return react.useContext(LabelableContext);
+		return import__wp_global_React.useContext(LabelableContext);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/labelable-provider/useLabelableId.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/labelable-provider/useLabelableId.mjs
 	function useLabelableId(params = {}) {
 		const { id, enabled = true } = params;
 		const { controlId, registerControlId, resetControlId } = useLabelableContext();
 		const defaultId = useBaseUiId();
 		const controlSourceRef = useRefWithInit(() => Symbol());
-		const hasRegisteredRef = react.useRef(false);
-		const hadExplicitIdRef = react.useRef(false);
+		const hasRegisteredRef = import__wp_global_React.useRef(false);
+		const hadExplicitIdRef = import__wp_global_React.useRef(false);
 		const unregisterControlId = useStableCallback(() => {
 			if (!hasRegisteredRef.current || registerControlId === NOOP) return;
 			hasRegisteredRef.current = false;
@@ -6726,14 +6998,14 @@ react_dom = __toESM(react_dom, 1);
 		return (enabled ? controlId : void 0) ?? id ?? defaultId;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/direction-context/DirectionContext.mjs
-	const DirectionContext = /*#__PURE__*/ react.createContext(void 0);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/direction-context/DirectionContext.mjs
+	const DirectionContext = /*#__PURE__*/ import__wp_global_React.createContext(void 0);
 	DirectionContext.displayName = "DirectionContext";
 	function useDirection() {
-		return react.useContext(DirectionContext)?.direction ?? "ltr";
+		return import__wp_global_React.useContext(DirectionContext)?.direction ?? "ltr";
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/field-root-context/useSetFieldFocused.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/field-root-context/useSetFieldFocused.mjs
 /**
 	* Returns the field's `setFocused`, recording which control the focused state belongs to.
 	*
@@ -6763,7 +7035,7 @@ react_dom = __toESM(react_dom, 1);
 		return setFieldFocused;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/getPseudoElementBounds.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/getPseudoElementBounds.mjs
 	const BOUNDARY_OFFSET = 5;
 	/**
 	* Determines if a mouse event occurred within the bounds of an element
@@ -6796,12 +7068,12 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/resolveAriaLabelledBy.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/resolveAriaLabelledBy.mjs
 	function resolveAriaLabelledBy(fieldLabelId, localLabelId) {
 		return fieldLabelId ?? localLabelId;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/hooks/useFloating.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/hooks/useFloating.mjs
 /**
 	* Provides data to position a floating element and context to add interactions.
 	* The caller supplies the root store, which owns the reference and floating elements.
@@ -6814,10 +7086,10 @@ react_dom = __toESM(react_dom, 1);
 		const domReferenceElement = store.useState("domReferenceElement");
 		const open = store.useState("open");
 		const floatingId = store.useState("floatingId");
-		const [positionReference, setPositionReferenceRaw] = react.useState(null);
-		const domReferenceRef = react.useRef(null);
+		const [positionReference, setPositionReferenceRaw] = import__wp_global_React.useState(null);
+		const domReferenceRef = import__wp_global_React.useRef(null);
 		const tree = useFloatingTree(externalTree);
-		const storeElements = react.useMemo(() => ({
+		const storeElements = import__wp_global_React.useMemo(() => ({
 			reference: referenceElement,
 			floating: floatingElement,
 			domReference: domReferenceElement
@@ -6833,7 +7105,7 @@ react_dom = __toESM(react_dom, 1);
 				...positionReference && { reference: positionReference }
 			}
 		});
-		const setPositionReference = react.useCallback((node) => {
+		const setPositionReference = import__wp_global_React.useCallback((node) => {
 			const computedPositionReference = isElement(node) ? {
 				getBoundingClientRect: () => node.getBoundingClientRect(),
 				getClientRects: () => node.getClientRects(),
@@ -6842,16 +7114,16 @@ react_dom = __toESM(react_dom, 1);
 			setPositionReferenceRaw(computedPositionReference);
 			position.refs.setReference(computedPositionReference);
 		}, [position.refs]);
-		const refs = react.useMemo(() => ({
+		const refs = import__wp_global_React.useMemo(() => ({
 			...position.refs,
 			setPositionReference,
 			domReference: domReferenceRef
 		}), [position.refs, setPositionReference]);
-		const elements = react.useMemo(() => ({
+		const elements = import__wp_global_React.useMemo(() => ({
 			...position.elements,
 			domReference: domReferenceElement
 		}), [position.elements, domReferenceElement]);
-		const context = react.useMemo(() => ({
+		const context = import__wp_global_React.useMemo(() => ({
 			...position,
 			dataRef: store.context.dataRef,
 			open,
@@ -6879,7 +7151,7 @@ react_dom = __toESM(react_dom, 1);
 			const node = tree?.nodesRef.current.find((n) => n.id === nodeId);
 			if (node) node.context = context;
 		});
-		return react.useMemo(() => ({
+		return import__wp_global_React.useMemo(() => ({
 			...position,
 			context,
 			refs,
@@ -6894,7 +7166,7 @@ react_dom = __toESM(react_dom, 1);
 		]);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/floating-ui-react/middleware/arrow.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/floating-ui-react/middleware/arrow.mjs
 /**
 	* Fork of the original `arrow` middleware from Floating UI that always uses the floating element
 	* as the arrow's offset parent.
@@ -6957,7 +7229,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/hideMiddleware.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/hideMiddleware.mjs
 	const hide = {
 		name: "hide",
 		async fn(state) {
@@ -6968,13 +7240,13 @@ react_dom = __toESM(react_dom, 1);
 		}
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/adaptiveOriginConstants.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/adaptiveOriginConstants.mjs
 	const DEFAULT_SIDES = {
 		sideX: "left",
 		sideY: "top"
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/CommonPositionerCssVars.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/CommonPositionerCssVars.mjs
 /**
 	* The available width between the trigger and the edge of the viewport.
 	* @type {number}
@@ -7001,7 +7273,7 @@ react_dom = __toESM(react_dom, 1);
 	*/
 	const transformOrigin$1 = "--transform-origin";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/useAnchorPositioning.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/useAnchorPositioning.mjs
 	const AVAILABLE_WIDTH_VAR = availableWidth;
 	const AVAILABLE_HEIGHT_VAR = availableHeight;
 	function getLogicalSide(sideParam, renderedSide, isRtl) {
@@ -7048,7 +7320,7 @@ react_dom = __toESM(react_dom, 1);
 		const anchorValueRef = useValueAsRef(anchor);
 		const mountedRef = useValueAsRef(mounted);
 		const isRtl = useDirection() === "rtl";
-		const [mountPlacement, setMountPlacement] = react.useState(null);
+		const [mountPlacement, setMountPlacement] = import__wp_global_React.useState(null);
 		if (!mounted && mountPlacement !== null) setMountPlacement(null);
 		const lockAlign = lazyFlip === "placement";
 		const mountSide = mountPlacement ? getSide(mountPlacement) : null;
@@ -7085,7 +7357,7 @@ react_dom = __toESM(react_dom, 1);
 			boundary: collisionBoundary === "clipping-ancestors" ? "clippingAncestors" : collisionBoundary,
 			padding: collisionPadding
 		};
-		const arrowRef = react.useRef(null);
+		const arrowRef = import__wp_global_React.useRef(null);
 		const sideOffsetRef = useValueAsRef(sideOffset);
 		const alignOffsetRef = useValueAsRef(alignOffset);
 		const sideOffsetDep = typeof sideOffset !== "function" ? sideOffset : 0;
@@ -7187,7 +7459,7 @@ react_dom = __toESM(react_dom, 1);
 				positionReference: null
 			});
 		}, [mounted, floatingRootContext]);
-		const autoUpdateOptions = react.useMemo(() => ({
+		const autoUpdateOptions = import__wp_global_React.useMemo(() => ({
 			ancestorScroll: !disableAnchorTracking,
 			elementResize: !disableAnchorTracking && typeof ResizeObserver !== "undefined",
 			layoutShift: !disableAnchorTracking && typeof IntersectionObserver !== "undefined"
@@ -7204,7 +7476,7 @@ react_dom = __toESM(react_dom, 1);
 		});
 		const { sideX, sideY } = middlewareData.adaptiveOrigin || DEFAULT_SIDES;
 		const resolvedPosition = isPositioned ? positionMethod : "fixed";
-		const floatingStyles = react.useMemo(() => {
+		const floatingStyles = import__wp_global_React.useMemo(() => {
 			let base;
 			if (!isPositioned) base = {
 				position: resolvedPosition,
@@ -7234,7 +7506,7 @@ react_dom = __toESM(react_dom, 1);
 			originalFloatingStyles,
 			isPositioned
 		]);
-		const registeredPositionReferenceRef = react.useRef(null);
+		const registeredPositionReferenceRef = import__wp_global_React.useRef(null);
 		useIsoLayoutEffect(() => {
 			if (!mounted) return;
 			const anchorValue = anchorValueRef.current;
@@ -7250,7 +7522,7 @@ react_dom = __toESM(react_dom, 1);
 			anchorDep,
 			anchorValueRef
 		]);
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (!mounted) return;
 			const anchorValue = anchorValueRef.current;
 			if (typeof anchorValue === "function") return;
@@ -7264,7 +7536,7 @@ react_dom = __toESM(react_dom, 1);
 			anchorDep,
 			anchorValueRef
 		]);
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (keepMounted && mounted && elements.reference && elements.floating) return autoUpdate(elements.reference, elements.floating, update, autoUpdateOptions);
 		}, [
 			keepMounted,
@@ -7290,13 +7562,13 @@ react_dom = __toESM(react_dom, 1);
 			side,
 			placementAlign
 		]);
-		const arrowStyles = react.useMemo(() => ({
+		const arrowStyles = import__wp_global_React.useMemo(() => ({
 			position: "absolute",
 			top: middlewareData.arrow?.y,
 			left: middlewareData.arrow?.x
 		}), [middlewareData.arrow]);
 		const arrowUncentered = middlewareData.arrow?.centerOffset !== 0;
-		return react.useMemo(() => ({
+		return import__wp_global_React.useMemo(() => ({
 			positionerStyles: floatingStyles,
 			arrowStyles,
 			arrowRef,
@@ -7328,12 +7600,12 @@ react_dom = __toESM(react_dom, 1);
 		return param != null && "current" in param;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/getDisabledMountTransitionStyles.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/getDisabledMountTransitionStyles.mjs
 	function getDisabledMountTransitionStyles(transitionStatus) {
 		return transitionStatus === "starting" ? DISABLED_TRANSITIONS_STYLE : EMPTY_OBJECT;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/usePositioner.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/usePositioner.mjs
 /**
 	* Renders the shared outer Positioner element used by popup components.
 	* Applies the common role, hidden state, transition styles, state attributes, and optional inert styling.
@@ -7357,7 +7629,7 @@ react_dom = __toESM(react_dom, 1);
 		});
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/useAnchoredPopupScrollLock.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/useAnchoredPopupScrollLock.mjs
 	const VIEWPORT_WIDTH_TOLERANCE_PX = 20;
 	/**
 	* Manages scroll lock for anchored popups. For non-touch opens, scroll lock is applied when
@@ -7365,7 +7637,7 @@ react_dom = __toESM(react_dom, 1);
 	* viewport-sized.
 	*/
 	function useAnchoredPopupScrollLock(enabled, touchOpen, positionerElement, referenceElement) {
-		const [touchOpenShouldLockScroll, setTouchOpenShouldLockScroll] = react.useState(false);
+		const [touchOpenShouldLockScroll, setTouchOpenShouldLockScroll] = import__wp_global_React.useState(false);
 		useIsoLayoutEffect(() => {
 			if (!enabled || !touchOpen || positionerElement == null) {
 				setTouchOpenShouldLockScroll(false);
@@ -7382,14 +7654,14 @@ react_dom = __toESM(react_dom, 1);
 		useScrollLock(enabled && (!touchOpen || touchOpenShouldLockScroll), referenceElement);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/listbox-separator/ListboxSeparator.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/listbox-separator/ListboxSeparator.mjs
 /**
 	* A visual separator between items.
 	* Renders a `<div>` element.
 	*
 	* @internal
 	*/
-	const ListboxSeparator = /*#__PURE__*/ react.forwardRef(function ListboxSeparator(componentProps, forwardedRef) {
+	const ListboxSeparator = /*#__PURE__*/ import__wp_global_React.forwardRef(function ListboxSeparator(componentProps, forwardedRef) {
 		const { className, render, orientation = "horizontal", style, ...elementProps } = componentProps;
 		return useRenderElement("div", componentProps, {
 			state: { orientation },
@@ -7399,14 +7671,14 @@ react_dom = __toESM(react_dom, 1);
 	});
 	ListboxSeparator.displayName = "ListboxSeparator";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/field/item/FieldItemContext.mjs
-	const FieldItemContext = /*#__PURE__*/ react.createContext({ disabled: false });
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/field/item/FieldItemContext.mjs
+	const FieldItemContext = /*#__PURE__*/ import__wp_global_React.createContext({ disabled: false });
 	FieldItemContext.displayName = "FieldItemContext";
 	function useFieldItemContext() {
-		return react.useContext(FieldItemContext);
+		return import__wp_global_React.useContext(FieldItemContext);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/field/utils/getCombinedFieldValidityData.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/field/utils/getCombinedFieldValidityData.mjs
 /**
 	* Combines the field's client-side, stateful validity data with the external invalid state to
 	* determine the field's true validity.
@@ -7421,7 +7693,7 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/field/root/useFieldValidation.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/field/root/useFieldValidation.mjs
 	const validityKeys = Object.keys(DEFAULT_VALIDITY_STATE);
 	/**
 	* Whether an input participates in the surrounding Base UI Form. Inputs that are effectively
@@ -7464,11 +7736,11 @@ react_dom = __toESM(react_dom, 1);
 		const { setValidityData, validate, validityData, validationDebounceTime, invalid, markedDirtyRef, state, shouldValidateOnChange, validationMode, registeredFieldIdRef } = params;
 		const { controlId, getDescriptionProps } = useLabelableContext();
 		const timeout = useTimeout();
-		const inputRef = react.useRef(null);
+		const inputRef = import__wp_global_React.useRef(null);
 		const registeredInputs = useRefWithInit(() => /* @__PURE__ */ new Map()).current;
-		const validationCommitIdRef = react.useRef(0);
-		const customValidityRef = react.useRef(null);
-		const registerInput = react.useCallback((element, registration) => {
+		const validationCommitIdRef = import__wp_global_React.useRef(0);
+		const customValidityRef = import__wp_global_React.useRef(null);
+		const registerInput = import__wp_global_React.useCallback((element, registration) => {
 			registeredInputs.set(element, registration);
 			return () => {
 				registeredInputs.delete(element);
@@ -7599,12 +7871,12 @@ react_dom = __toESM(react_dom, 1);
 			});
 			else commit(value, !validateOnChange);
 		});
-		const getValidationProps = react.useCallback((disabled, externalProps = {}) => mergeProps(getDescriptionProps(externalProps), state.valid === false && !state.disabled && !disabled ? { "aria-invalid": true } : EMPTY_OBJECT), [
+		const getValidationProps = import__wp_global_React.useCallback((disabled, externalProps = {}) => mergeProps(getDescriptionProps(externalProps), state.valid === false && !state.disabled && !disabled ? { "aria-invalid": true } : EMPTY_OBJECT), [
 			getDescriptionProps,
 			state.disabled,
 			state.valid
 		]);
-		return react.useMemo(() => ({
+		return import__wp_global_React.useMemo(() => ({
 			getValidationProps,
 			inputRef,
 			registeredInputs,
@@ -7622,7 +7894,7 @@ react_dom = __toESM(react_dom, 1);
 		]);
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/useRegisteredLabelId.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/useRegisteredLabelId.mjs
 	function useRegisteredLabelId(idProp, setLabelId) {
 		const id = useBaseUiId(idProp);
 		useIsoLayoutEffect(() => {
@@ -7634,7 +7906,7 @@ react_dom = __toESM(react_dom, 1);
 		return id;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/labelable-provider/useLabel.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/labelable-provider/useLabel.mjs
 	function useLabel(params = {}) {
 		const { id: idProp, fallbackControlId, native = false, setLabelId: setLabelIdProp, focusControl: focusControlProp } = params;
 		const { controlId: contextControlId, setLabelId: setContextLabelId } = useLabelableContext();
@@ -7685,23 +7957,23 @@ react_dom = __toESM(react_dom, 1);
 		element.focus({ focusVisible: true });
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/toolbar/root/ToolbarRootContext.mjs
-	const ToolbarRootContext = /*#__PURE__*/ react.createContext(void 0);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/toolbar/root/ToolbarRootContext.mjs
+	const ToolbarRootContext = /*#__PURE__*/ import__wp_global_React.createContext(void 0);
 	ToolbarRootContext.displayName = "ToolbarRootContext";
 	function useToolbarRootContext(optional) {
-		const context = react.useContext(ToolbarRootContext);
+		const context = import__wp_global_React.useContext(ToolbarRootContext);
 		if (context === void 0 && !optional) throw new Error("Base UI: ToolbarRootContext is missing. Toolbar parts must be placed within <Toolbar.Root>.");
 		return context;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/usePreviousValue.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/usePreviousValue.mjs
 /**
 	* Returns a previous value of its argument.
 	* @param value Current value.
 	* @returns Previous value, or null if there is no previous value.
 	*/
 	function usePreviousValue(value) {
-		const [state, setState] = react.useState({
+		const [state, setState] = import__wp_global_React.useState({
 			current: value,
 			previous: null
 		});
@@ -7712,7 +7984,7 @@ react_dom = __toESM(react_dom, 1);
 		return state.previous;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/direction-provider/DirectionProvider.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/direction-provider/DirectionProvider.mjs
 /**
 	* Enables RTL behavior for Base UI components.
 	*
@@ -7720,47 +7992,47 @@ react_dom = __toESM(react_dom, 1);
 	*/
 	const DirectionProvider$1 = function DirectionProvider(props) {
 		const { direction = "ltr" } = props;
-		const contextValue = react.useMemo(() => ({ direction }), [direction]);
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)(DirectionContext.Provider, {
+		const contextValue = import__wp_global_React.useMemo(() => ({ direction }), [direction]);
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(DirectionContext.Provider, {
 			value: contextValue,
 			children: props.children
 		});
 	};
 	DirectionProvider$1.displayName = "DirectionProvider";
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/isElementDisabled.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/isElementDisabled.mjs
 	function isElementDisabled(element) {
 		return element == null || element.hasAttribute("disabled") || element.getAttribute("aria-disabled") === "true";
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/csp-context/CSPContext.mjs
-	const CSPContext = /*#__PURE__*/ react.createContext(void 0);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/csp-context/CSPContext.mjs
+	const CSPContext = /*#__PURE__*/ import__wp_global_React.createContext(void 0);
 	CSPContext.displayName = "CSPContext";
 	const DEFAULT_CSP_CONTEXT_VALUE = { disableStyleElements: false };
 	function useCSPContext() {
-		return react.useContext(CSPContext) ?? DEFAULT_CSP_CONTEXT_VALUE;
+		return import__wp_global_React.useContext(CSPContext) ?? DEFAULT_CSP_CONTEXT_VALUE;
 	}
 
-// node_modules/.store/@base-ui/utils@0.5.0--7My7Lubseca8je9LSEweA/node_modules/@base-ui/utils/clamp.mjs
+// node_modules/.store/@base-ui/utils@0.5.0-gGk-knFQOMLc7RquzpC70w/node_modules/@base-ui/utils/clamp.mjs
 	function clamp(val, min = Number.MIN_SAFE_INTEGER, max = Number.MAX_SAFE_INTEGER) {
 		return Math.max(min, Math.min(val, max));
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/fieldset/root/FieldsetRootContext.mjs
-	const FieldsetRootContext = /*#__PURE__*/ react.createContext(void 0);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/fieldset/root/FieldsetRootContext.mjs
+	const FieldsetRootContext = /*#__PURE__*/ import__wp_global_React.createContext(void 0);
 	FieldsetRootContext.displayName = "FieldsetRootContext";
 	function useFieldsetRootContext(optional = false) {
-		const context = react.useContext(FieldsetRootContext);
+		const context = import__wp_global_React.useContext(FieldsetRootContext);
 		if (!context && !optional) throw new Error("Base UI: FieldsetRootContext is missing. Fieldset parts must be placed within <Fieldset.Root>.");
 		return context;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/labelable-provider/LabelableProvider.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/labelable-provider/LabelableProvider.mjs
 	const LabelableProvider = function LabelableProvider(props) {
 		const defaultId = useBaseUiId();
-		const [controlIdState, setControlIdState] = react.useState(defaultId);
-		const [labelId, setLabelId] = react.useState();
-		const [messageIds, setMessageIds] = react.useState([]);
+		const [controlIdState, setControlIdState] = import__wp_global_React.useState(defaultId);
+		const [labelId, setLabelId] = import__wp_global_React.useState();
+		const [messageIds, setMessageIds] = import__wp_global_React.useState([]);
 		const controlId = controlIdState === void 0 ? defaultId : controlIdState;
 		const registrationsRef = useRefWithInit(() => /* @__PURE__ */ new Map());
 		const { messageIds: parentMessageIds } = useLabelableContext();
@@ -7781,7 +8053,7 @@ react_dom = __toESM(react_dom, 1);
 		const resetControlId = useStableCallback(() => {
 			if (registrationsRef.current.size === 0) setControlIdState(defaultId);
 		});
-		const getDescriptionProps = react.useCallback((externalProps) => {
+		const getDescriptionProps = import__wp_global_React.useCallback((externalProps) => {
 			const ids = externalProps["aria-describedby"] ? externalProps["aria-describedby"].split(" ") : [];
 			ids.push(...parentMessageIds, ...messageIds);
 			return {
@@ -7789,7 +8061,7 @@ react_dom = __toESM(react_dom, 1);
 				"aria-describedby": Array.from(new Set(ids)).join(" ") || void 0
 			};
 		}, [parentMessageIds, messageIds]);
-		const contextValue = react.useMemo(() => ({
+		const contextValue = import__wp_global_React.useMemo(() => ({
 			controlId,
 			registerControlId,
 			resetControlId,
@@ -7808,20 +8080,20 @@ react_dom = __toESM(react_dom, 1);
 			setMessageIds,
 			getDescriptionProps
 		]);
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)(LabelableContext.Provider, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(LabelableContext.Provider, {
 			value: contextValue,
 			children: props.children
 		});
 	};
 	LabelableProvider.displayName = "LabelableProvider";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/internals/field-register-control/useFieldControlRegistration.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/internals/field-register-control/useFieldControlRegistration.mjs
 	function useFieldControlRegistration(params) {
 		const { change, commit, invalid, markedDirtyRef, name, setRegisteredFieldName, registeredFieldIdRef, setValidityData, validityData } = params;
 		const { formRef } = useFormContext();
-		const activeFieldControlSourceRef = react.useRef(null);
-		const registrationRef = react.useRef(null);
-		const initialValueCapturedRef = react.useRef(false);
+		const activeFieldControlSourceRef = import__wp_global_React.useRef(null);
+		const registrationRef = import__wp_global_React.useRef(null);
+		const initialValueCapturedRef = import__wp_global_React.useRef(false);
 		const getValueForForm = useStableCallback(() => {
 			const registration = registrationRef.current;
 			if (!registration) return;
@@ -7915,26 +8187,26 @@ react_dom = __toESM(react_dom, 1);
 		})];
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/field/root/FieldRoot.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/field/root/FieldRoot.mjs
 /**
 	* @internal
 	*/
-	const FieldRootInner = /*#__PURE__*/ react.forwardRef(function FieldRootInner(componentProps, forwardedRef) {
+	const FieldRootInner = /*#__PURE__*/ import__wp_global_React.forwardRef(function FieldRootInner(componentProps, forwardedRef) {
 		const { errors, validationMode: formValidationMode, submitCountRef } = useFormContext();
 		const { render, className, validate: validateProp, validationDebounceTime = 0, validationMode = formValidationMode, name, disabled: disabledProp = false, invalid: invalidProp, dirty: dirtyProp, touched: touchedProp, actionsRef, style, ...elementProps } = componentProps;
 		const disabledFieldset = useFieldsetRootContext(true)?.disabled;
 		const validate = useStableCallback(validateProp || (() => null));
 		const disabled = disabledFieldset || disabledProp;
-		const [touchedState, setTouchedUnwrapped] = react.useState(false);
-		const [dirtyState, setDirtyUnwrapped] = react.useState(false);
-		const [filled, setFilled] = react.useState(false);
-		const [focused, setFocused] = react.useState(false);
-		const focusOwnerRef = react.useRef(void 0);
+		const [touchedState, setTouchedUnwrapped] = import__wp_global_React.useState(false);
+		const [dirtyState, setDirtyUnwrapped] = import__wp_global_React.useState(false);
+		const [filled, setFilled] = import__wp_global_React.useState(false);
+		const [focused, setFocused] = import__wp_global_React.useState(false);
+		const focusOwnerRef = import__wp_global_React.useRef(void 0);
 		const dirty = dirtyProp ?? dirtyState;
 		const touched = touchedProp ?? touchedState;
-		const markedDirtyRef = react.useRef(dirty);
-		const registeredFieldIdRef = react.useRef(void 0);
-		const [registeredFieldName, setRegisteredFieldName] = react.useState();
+		const markedDirtyRef = import__wp_global_React.useRef(dirty);
+		const registeredFieldIdRef = import__wp_global_React.useRef(void 0);
+		const [registeredFieldName, setRegisteredFieldName] = import__wp_global_React.useState();
 		const effectiveName = name ?? registeredFieldName;
 		useIsoLayoutEffect(() => {
 			if (dirtyProp !== void 0) markedDirtyRef.current = dirtyProp;
@@ -7952,7 +8224,7 @@ react_dom = __toESM(react_dom, 1);
 		const formError = effectiveName && Object.hasOwn(errors, effectiveName) ? errors[effectiveName] : null;
 		const hasFormError = !!(Array.isArray(formError) ? formError.length : formError);
 		const invalid = invalidProp === true || hasFormError;
-		const [validityData, setValidityData] = react.useState({
+		const [validityData, setValidityData] = import__wp_global_React.useState({
 			state: DEFAULT_VALIDITY_STATE,
 			error: "",
 			errors: [],
@@ -7960,7 +8232,7 @@ react_dom = __toESM(react_dom, 1);
 			initialValue: null
 		});
 		const valid = !invalid && (disabled ? null : validityData.state.valid);
-		const state = react.useMemo(() => ({
+		const state = import__wp_global_React.useMemo(() => ({
 			disabled,
 			touched,
 			dirty,
@@ -7998,8 +8270,8 @@ react_dom = __toESM(react_dom, 1);
 			setValidityData,
 			validityData
 		});
-		react.useImperativeHandle(actionsRef, () => ({ validate: validateFieldControl }), [validateFieldControl]);
-		const contextValue = react.useMemo(() => ({
+		import__wp_global_React.useImperativeHandle(actionsRef, () => ({ validate: validateFieldControl }), [validateFieldControl]);
+		const contextValue = import__wp_global_React.useMemo(() => ({
 			invalid,
 			name: effectiveName,
 			validityData,
@@ -8036,28 +8308,28 @@ react_dom = __toESM(react_dom, 1);
 			props: elementProps,
 			stateAttributesMapping: fieldValidityMapping
 		});
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)(FieldRootContext.Provider, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(FieldRootContext.Provider, {
 			value: contextValue,
 			children: element
 		});
 	});
 	FieldRootInner.displayName = "FieldRootInner";
-	const FieldRoot = /*#__PURE__*/ react.forwardRef(function FieldRoot(componentProps, forwardedRef) {
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)(LabelableProvider, { children: /*#__PURE__*/ (0, react_jsx_runtime.jsx)(FieldRootInner, {
+	const FieldRoot = /*#__PURE__*/ import__wp_global_React.forwardRef(function FieldRoot(componentProps, forwardedRef) {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(LabelableProvider, { children: /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(FieldRootInner, {
 			...componentProps,
 			ref: forwardedRef
 		}) });
 	});
 	FieldRoot.displayName = "FieldRoot";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/field/label/FieldLabel.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/field/label/FieldLabel.mjs
 /**
 	* An accessible label that is automatically associated with the field control.
 	* Renders a `<label>` element.
 	*
 	* Documentation: [Base UI Field](https://base-ui.com/react/components/field)
 	*/
-	const FieldLabel = /*#__PURE__*/ react.forwardRef(function FieldLabel(componentProps, forwardedRef) {
+	const FieldLabel = /*#__PURE__*/ import__wp_global_React.forwardRef(function FieldLabel(componentProps, forwardedRef) {
 		const { render, className, style, id: idProp, nativeLabel = true, ...elementProps } = componentProps;
 		const fieldRootContext = useFieldRootContext(false);
 		const fieldItemContext = useFieldItemContext();
@@ -8066,12 +8338,12 @@ react_dom = __toESM(react_dom, 1);
 			...fieldRootContext.state,
 			disabled: fieldRootContext.disabled || fieldItemContext.disabled
 		};
-		const labelRef = react.useRef(null);
+		const labelRef = import__wp_global_React.useRef(null);
 		const labelProps = useLabel({
 			id: labelId ?? idProp,
 			native: nativeLabel
 		});
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (!labelRef.current) return;
 			const isLabelTag = labelRef.current.tagName === "LABEL";
 			if (nativeLabel) {
@@ -8093,14 +8365,14 @@ react_dom = __toESM(react_dom, 1);
 	});
 	FieldLabel.displayName = "FieldLabel";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/field/description/FieldDescription.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/field/description/FieldDescription.mjs
 /**
 	* A paragraph with additional information about the field.
 	* Renders a `<p>` element.
 	*
 	* Documentation: [Base UI Field](https://base-ui.com/react/components/field)
 	*/
-	const FieldDescription = /*#__PURE__*/ react.forwardRef(function FieldDescription(componentProps, forwardedRef) {
+	const FieldDescription = /*#__PURE__*/ import__wp_global_React.forwardRef(function FieldDescription(componentProps, forwardedRef) {
 		const { render, id: idProp, className, style, ...elementProps } = componentProps;
 		const id = useBaseUiId(idProp);
 		const fieldRootContext = useFieldRootContext(false);
@@ -8126,12 +8398,12 @@ react_dom = __toESM(react_dom, 1);
 	});
 	FieldDescription.displayName = "FieldDescription";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/styles.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/styles.mjs
 	const DISABLE_SCROLLBAR_CLASS_NAME = "base-ui-disable-scrollbar";
 	const styleDisableScrollbar = {
 		className: DISABLE_SCROLLBAR_CLASS_NAME,
 		getElement(nonce) {
-			return /*#__PURE__*/ (0, react_jsx_runtime.jsx)("style", {
+			return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)("style", {
 				nonce,
 				href: DISABLE_SCROLLBAR_CLASS_NAME,
 				precedence: "base-ui:low",
@@ -8141,7 +8413,7 @@ react_dom = __toESM(react_dom, 1);
 	};
 	styleDisableScrollbar.getElement.displayName = "styleDisableScrollbar.getElement";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/utils/scrollEdges.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/utils/scrollEdges.mjs
 	const SCROLL_EDGE_TOLERANCE_PX = 1;
 	function getMaxScrollOffset(scrollSize, clientSize) {
 		return Math.max(0, scrollSize - clientSize);
@@ -8159,23 +8431,23 @@ react_dom = __toESM(react_dom, 1);
 		return clamped;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/root/SelectRootContext.mjs
-	const SelectRootContext = /*#__PURE__*/ react.createContext(void 0);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/root/SelectRootContext.mjs
+	const SelectRootContext = /*#__PURE__*/ import__wp_global_React.createContext(void 0);
 	SelectRootContext.displayName = "SelectRootContext";
-	const SelectFloatingContext = /*#__PURE__*/ react.createContext(void 0);
+	const SelectFloatingContext = /*#__PURE__*/ import__wp_global_React.createContext(void 0);
 	SelectFloatingContext.displayName = "SelectFloatingContext";
 	function useSelectRootContext() {
-		const store = react.useContext(SelectRootContext);
+		const store = import__wp_global_React.useContext(SelectRootContext);
 		if (store === void 0) throw new Error("Base UI: SelectRootContext is missing. Select parts must be placed within <Select.Root>.");
 		return store;
 	}
 	function useSelectFloatingContext() {
-		const context = react.useContext(SelectFloatingContext);
+		const context = import__wp_global_React.useContext(SelectFloatingContext);
 		if (context === void 0) throw new Error("Base UI: SelectFloatingContext is missing. Select parts must be placed within <Select.Root>.");
 		return context;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/store.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/store.mjs
 /**
 	* Non-reactive values shared with the select parts. Nothing here is observable through
 	* `selectors`, so writing to a ref never notifies subscribers.
@@ -8231,7 +8503,7 @@ react_dom = __toESM(react_dom, 1);
 		hasScrollArrows: (state) => state.hasScrollArrows
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/root/SelectRoot.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/root/SelectRoot.mjs
 /**
 	* Groups all parts of the select.
 	* Doesn't render its own HTML element.
@@ -8257,23 +8529,23 @@ react_dom = __toESM(react_dom, 1);
 			name: "Select",
 			state: "open"
 		});
-		const listRef = react.useRef([]);
-		const labelsRef = react.useRef([]);
-		const popupRef = react.useRef(null);
-		const scrollHandlerRef = react.useRef(null);
-		const scrollArrowsMountedCountRef = react.useRef(0);
-		const valueRef = react.useRef(null);
-		const valuesRef = react.useRef([]);
-		const typingRef = react.useRef(false);
-		const firstItemTextRef = react.useRef(null);
-		const selectedItemTextRef = react.useRef(null);
-		const selectionRef = react.useRef({
+		const listRef = import__wp_global_React.useRef([]);
+		const labelsRef = import__wp_global_React.useRef([]);
+		const popupRef = import__wp_global_React.useRef(null);
+		const scrollHandlerRef = import__wp_global_React.useRef(null);
+		const scrollArrowsMountedCountRef = import__wp_global_React.useRef(0);
+		const valueRef = import__wp_global_React.useRef(null);
+		const valuesRef = import__wp_global_React.useRef([]);
+		const typingRef = import__wp_global_React.useRef(false);
+		const firstItemTextRef = import__wp_global_React.useRef(null);
+		const selectedItemTextRef = import__wp_global_React.useRef(null);
+		const selectionRef = import__wp_global_React.useRef({
 			allowSelectedMouseUp: false,
 			allowUnselectedMouseUp: false,
 			dragY: 0
 		});
-		const alignItemWithTriggerActiveRef = react.useRef(false);
-		const initialValueRef = react.useRef(value);
+		const alignItemWithTriggerActiveRef = import__wp_global_React.useRef(false);
+		const initialValueRef = import__wp_global_React.useRef(value);
 		const { openMethod, triggerProps: interactionTypeProps } = useOpenInteractionType(open);
 		const store = useRefWithInit(() => new ReactStore({
 			id: generatedId,
@@ -8331,7 +8603,7 @@ react_dom = __toESM(react_dom, 1);
 			alignItemWithTriggerActiveRef,
 			initialValueRef
 		}, selectors)).current;
-		const [preventUnmountOnClose, setPreventUnmountOnClose] = react.useState(false);
+		const [preventUnmountOnClose, setPreventUnmountOnClose] = import__wp_global_React.useState(false);
 		const { mounted, transitionStatus, forceUnmount: handleUnmount } = useUnmountAfterClose({
 			open,
 			ref: popupRef,
@@ -8353,7 +8625,7 @@ react_dom = __toESM(react_dom, 1);
 		const positionerElement = store.useState("positionerElement");
 		const previousOpenMethod = usePreviousValue(openMethod);
 		const renderedOpenMethod = openMethod ?? previousOpenMethod;
-		const serializedValue = react.useMemo(() => {
+		const serializedValue = import__wp_global_React.useMemo(() => {
 			if (multiple) return "";
 			return stringifyAsValue(value, itemToStringValue);
 		}, [
@@ -8361,7 +8633,7 @@ react_dom = __toESM(react_dom, 1);
 			value,
 			itemToStringValue
 		]);
-		const fieldStringValue = react.useMemo(() => {
+		const fieldStringValue = import__wp_global_React.useMemo(() => {
 			if (multiple && Array.isArray(value)) return value.map((currentValue) => stringifyAsValue(currentValue, itemToStringValue));
 			return stringifyAsValue(value, itemToStringValue);
 		}, [
@@ -8406,7 +8678,7 @@ react_dom = __toESM(react_dom, 1);
 				if (validationMode === "onBlur") validation.commit(value);
 			}
 		});
-		react.useImperativeHandle(actionsRef, () => ({
+		import__wp_global_React.useImperativeHandle(actionsRef, () => ({
 			unmount: handleUnmount,
 			close: () => {
 				if (store.state.open) setOpen(false, createChangeEventDetails(imperativeAction));
@@ -8468,20 +8740,20 @@ react_dom = __toESM(react_dom, 1);
 				typingRef.current = typing;
 			}
 		});
-		const mergedTriggerProps = react.useMemo(() => mergeProps(typeahead.reference, listNavigation.reference, dismiss.reference, click.reference, interactionTypeProps), [
+		const mergedTriggerProps = import__wp_global_React.useMemo(() => mergeProps(typeahead.reference, listNavigation.reference, dismiss.reference, click.reference, interactionTypeProps), [
 			click.reference,
 			typeahead.reference,
 			listNavigation.reference,
 			dismiss.reference,
 			interactionTypeProps
 		]);
-		const popupProps = react.useMemo(() => mergeProps(FOCUSABLE_POPUP_PROPS, typeahead.floating, listNavigation.floating, dismiss.floating), [
+		const popupProps = import__wp_global_React.useMemo(() => mergeProps(FOCUSABLE_POPUP_PROPS, typeahead.floating, listNavigation.floating, dismiss.floating), [
 			typeahead.floating,
 			listNavigation.floating,
 			dismiss.floating
 		]);
 		const itemProps = listNavigation.item ?? EMPTY_OBJECT;
-		const itemRoot = react.useMemo(() => ({
+		const itemRoot = import__wp_global_React.useMemo(() => ({
 			props: itemProps,
 			multiple,
 			disabled,
@@ -8528,11 +8800,11 @@ react_dom = __toESM(react_dom, 1);
 		});
 		const ref = useMergedRefs(inputRef, validation.inputRef);
 		const hiddenInputName = multiple ? void 0 : name;
-		const hiddenInputs = react.useMemo(() => {
+		const hiddenInputs = import__wp_global_React.useMemo(() => {
 			if (!multiple || !Array.isArray(value) || !name) return null;
 			return value.map((v) => {
 				const currentSerializedValue = stringifyAsValue(v, itemToStringValue);
-				return /*#__PURE__*/ (0, react_jsx_runtime.jsx)("input", {
+				return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)("input", {
 					type: "hidden",
 					form,
 					name,
@@ -8548,14 +8820,14 @@ react_dom = __toESM(react_dom, 1);
 			itemToStringValue,
 			disabled
 		]);
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsxs)(SelectRootContext.Provider, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsxs)(SelectRootContext.Provider, {
 			value: store,
 			children: [
-				/*#__PURE__*/ (0, react_jsx_runtime.jsx)(SelectFloatingContext.Provider, {
+				/*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectFloatingContext.Provider, {
 					value: floatingContext,
 					children
 				}),
-				/*#__PURE__*/ (0, react_jsx_runtime.jsx)("input", {
+				/*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)("input", {
 					...validation.getValidationProps(disabled, {
 						onFocus() {
 							store.state.triggerElement?.focus({ focusVisible: true });
@@ -8598,7 +8870,7 @@ react_dom = __toESM(react_dom, 1);
 		});
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/trigger/SelectTriggerDataAttributes.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/trigger/SelectTriggerDataAttributes.mjs
 /**
 	* Present when the corresponding select is open.
 	*/
@@ -8613,7 +8885,7 @@ react_dom = __toESM(react_dom, 1);
 	*/
 	const popupSide = "data-popup-side";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/trigger/SelectTrigger.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/trigger/SelectTrigger.mjs
 	const SELECTED_DELAY = 400;
 	const stateAttributesMapping$2 = {
 		...pressableTriggerOpenStateMapping,
@@ -8627,7 +8899,7 @@ react_dom = __toESM(react_dom, 1);
 	*
 	* Documentation: [Base UI Select](https://base-ui.com/react/components/select)
 	*/
-	const SelectTrigger = /*#__PURE__*/ react.forwardRef(function SelectTrigger(componentProps, forwardedRef) {
+	const SelectTrigger = /*#__PURE__*/ import__wp_global_React.forwardRef(function SelectTrigger(componentProps, forwardedRef) {
 		const { render, className, id: idProp, disabled: disabledProp = false, nativeButton = true, style, ...elementProps } = componentProps;
 		const { setTouched, validationMode, validation, state: fieldState, disabled: fieldDisabled } = useFieldRootContext();
 		const { labelId: fieldLabelId } = useLabelableContext();
@@ -8651,7 +8923,7 @@ react_dom = __toESM(react_dom, 1);
 		const ariaLabelledBy = resolveAriaLabelledBy(fieldLabelId, selectLabelId);
 		useLabelableId({ id: idProp });
 		const positionerRef = useValueAsRef(positionerElement);
-		const triggerRef = react.useRef(null);
+		const triggerRef = import__wp_global_React.useRef(null);
 		const setFocused = useSetFieldFocused(disabled, triggerRef);
 		const { getButtonProps, buttonRef } = useButton({
 			disabled,
@@ -8661,7 +8933,7 @@ react_dom = __toESM(react_dom, 1);
 		const timeoutFocus = useTimeout();
 		const timeoutMouseDown = useTimeout();
 		const selectedDelayTimeout = useTimeout();
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (open) {
 				selectedDelayTimeout.start(SELECTED_DELAY, () => {
 					store.context.selectionRef.current.allowUnselectedMouseUp = true;
@@ -8746,7 +9018,7 @@ react_dom = __toESM(react_dom, 1);
 	});
 	SelectTrigger.displayName = "SelectTrigger";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/value/SelectValue.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/value/SelectValue.mjs
 	const stateAttributesMapping$1 = { value: () => null };
 	/**
 	* A text label of the currently selected item.
@@ -8754,7 +9026,7 @@ react_dom = __toESM(react_dom, 1);
 	*
 	* Documentation: [Base UI Select](https://base-ui.com/react/components/select)
 	*/
-	const SelectValue = /*#__PURE__*/ react.forwardRef(function SelectValue(componentProps, forwardedRef) {
+	const SelectValue = /*#__PURE__*/ import__wp_global_React.forwardRef(function SelectValue(componentProps, forwardedRef) {
 		const { className, render, children: childrenProp, placeholder, style, ...elementProps } = componentProps;
 		const store = useSelectRootContext();
 		const value = store.useState("value");
@@ -8782,7 +9054,7 @@ react_dom = __toESM(react_dom, 1);
 	});
 	SelectValue.displayName = "SelectValue";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/portal/SelectPortal.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/portal/SelectPortal.mjs
 /**
 	* A portal element that moves the popup to a different part of the DOM.
 	* By default, the portal element is appended to `<body>`.
@@ -8790,28 +9062,28 @@ react_dom = __toESM(react_dom, 1);
 	*
 	* Documentation: [Base UI Select](https://base-ui.com/react/components/select)
 	*/
-	const SelectPortal = /*#__PURE__*/ react.forwardRef(function SelectPortal(portalProps, forwardedRef) {
+	const SelectPortal = /*#__PURE__*/ import__wp_global_React.forwardRef(function SelectPortal(portalProps, forwardedRef) {
 		const store = useSelectRootContext();
 		const mounted = store.useState("mounted");
 		const forceMount = store.useState("forceMount");
 		if (!(mounted || forceMount)) return null;
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)(FloatingPortal, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(FloatingPortal, {
 			ref: forwardedRef,
 			...portalProps
 		});
 	});
 	SelectPortal.displayName = "SelectPortal";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/positioner/SelectPositionerContext.mjs
-	const SelectPositionerContext = /*#__PURE__*/ react.createContext(void 0);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/positioner/SelectPositionerContext.mjs
+	const SelectPositionerContext = /*#__PURE__*/ import__wp_global_React.createContext(void 0);
 	SelectPositionerContext.displayName = "SelectPositionerContext";
 	function useSelectPositionerContext() {
-		const context = react.useContext(SelectPositionerContext);
+		const context = import__wp_global_React.useContext(SelectPositionerContext);
 		if (!context) throw new Error("Base UI: SelectPositionerContext is missing. SelectPositioner parts must be placed within <Select.Positioner>.");
 		return context;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/popup/utils.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/popup/utils.mjs
 	function clearStyles(element, originalStyles) {
 		if (element) Object.assign(element.style, originalStyles);
 	}
@@ -8822,7 +9094,7 @@ react_dom = __toESM(react_dom, 1);
 		overflowY: "auto"
 	};
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/positioner/SelectPositioner.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/positioner/SelectPositioner.mjs
 	const FIXED = { position: "fixed" };
 	/**
 	* Positions the select popup.
@@ -8830,7 +9102,7 @@ react_dom = __toESM(react_dom, 1);
 	*
 	* Documentation: [Base UI Select](https://base-ui.com/react/components/select)
 	*/
-	const SelectPositioner = /*#__PURE__*/ react.forwardRef(function SelectPositioner(componentProps, forwardedRef) {
+	const SelectPositioner = /*#__PURE__*/ import__wp_global_React.forwardRef(function SelectPositioner(componentProps, forwardedRef) {
 		const { anchor, className, render, positionMethod, side, align, sideOffset, alignOffset, collisionBoundary = "clipping-ancestors", collisionPadding, arrowPadding, sticky, disableAnchorTracking, alignItemWithTrigger = true, collisionAvoidance = DROPDOWN_COLLISION_AVOIDANCE, style, ...elementProps } = componentProps;
 		const store = useSelectRootContext();
 		const floatingRootContext = useSelectFloatingContext();
@@ -8843,12 +9115,12 @@ react_dom = __toESM(react_dom, 1);
 		const triggerElement = store.useState("triggerElement");
 		const isItemEqualToValue = store.useState("isItemEqualToValue");
 		const transitionStatus = store.useState("transitionStatus");
-		const scrollUpArrowRef = react.useRef(null);
-		const scrollDownArrowRef = react.useRef(null);
-		const [controlledAlignItemWithTrigger, setControlledAlignItemWithTrigger] = react.useState(alignItemWithTrigger);
+		const scrollUpArrowRef = import__wp_global_React.useRef(null);
+		const scrollDownArrowRef = import__wp_global_React.useRef(null);
+		const [controlledAlignItemWithTrigger, setControlledAlignItemWithTrigger] = import__wp_global_React.useState(alignItemWithTrigger);
 		const alignItemWithTriggerActive = mounted && controlledAlignItemWithTrigger && openMethod !== "touch";
 		if (!mounted && controlledAlignItemWithTrigger !== alignItemWithTrigger) setControlledAlignItemWithTrigger(alignItemWithTrigger);
-		react.useImperativeHandle(store.context.alignItemWithTriggerActiveRef, () => alignItemWithTriggerActive);
+		import__wp_global_React.useImperativeHandle(store.context.alignItemWithTriggerActiveRef, () => alignItemWithTriggerActive);
 		useAnchoredPopupScrollLock((alignItemWithTriggerActive || modal) && open, openMethod === "touch", positionerElement, triggerElement);
 		const positioning = useAnchorPositioning({
 			anchor,
@@ -8887,7 +9159,7 @@ react_dom = __toESM(react_dom, 1);
 			hidden: !mounted,
 			inert: !open
 		});
-		const prevMapSizeRef = react.useRef(0);
+		const prevMapSizeRef = import__wp_global_React.useRef(0);
 		const onMapChange = useStableCallback((map) => {
 			if (store.context.valuesRef.current.length === 0) return;
 			const prevSize = prevMapSizeRef.current;
@@ -8924,7 +9196,7 @@ react_dom = __toESM(react_dom, 1);
 				clearStyles(store.context.popupRef.current, stylesToClear);
 			}
 		});
-		const contextValue = react.useMemo(() => ({
+		const contextValue = import__wp_global_React.useMemo(() => ({
 			...positioning,
 			side: renderedSide,
 			alignItemWithTriggerActive,
@@ -8937,13 +9209,13 @@ react_dom = __toESM(react_dom, 1);
 			alignItemWithTriggerActive,
 			setControlledAlignItemWithTrigger
 		]);
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)(CompositeList, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(CompositeList, {
 			elementsRef: store.context.listRef,
 			labelsRef: store.context.labelsRef,
 			onMapChange,
-			children: /*#__PURE__*/ (0, react_jsx_runtime.jsxs)(SelectPositionerContext.Provider, {
+			children: /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsxs)(SelectPositionerContext.Provider, {
 				value: contextValue,
-				children: [mounted && modal && /*#__PURE__*/ (0, react_jsx_runtime.jsx)(InternalBackdrop, {
+				children: [mounted && modal && /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(InternalBackdrop, {
 					inert: inertValue(!open),
 					cutout: triggerElement
 				}), element]
@@ -8952,14 +9224,14 @@ react_dom = __toESM(react_dom, 1);
 	});
 	SelectPositioner.displayName = "SelectPositioner";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/positioner/SelectPositionerCssVars.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/positioner/SelectPositionerCssVars.mjs
 /**
 	* The coordinates that this element is anchored to. Used for animations and transitions.
 	* @type {string}
 	*/
 	const transformOrigin = "--transform-origin";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/popup/SelectPopup.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/popup/SelectPopup.mjs
 	const stateAttributesMapping = {
 		...popupStateMapping,
 		...transitionStatusMapping
@@ -8970,7 +9242,7 @@ react_dom = __toESM(react_dom, 1);
 	*
 	* Documentation: [Base UI Select](https://base-ui.com/react/components/select)
 	*/
-	const SelectPopup = /*#__PURE__*/ react.forwardRef(function SelectPopup(componentProps, forwardedRef) {
+	const SelectPopup = /*#__PURE__*/ import__wp_global_React.forwardRef(function SelectPopup(componentProps, forwardedRef) {
 		const { render, className, style, finalFocus, ...elementProps } = componentProps;
 		const store = useSelectRootContext();
 		const multiple = store.useState("multiple");
@@ -8990,9 +9262,9 @@ react_dom = __toESM(react_dom, 1);
 		const triggerElement = store.useState("triggerElement");
 		const positionerElement = store.useState("positionerElement");
 		const listElement = store.useState("listElement");
-		const reachedMaxHeightRef = react.useRef(false);
-		const initialPlacedRef = react.useRef(false);
-		const originalPositionerStylesRef = react.useRef({});
+		const reachedMaxHeightRef = import__wp_global_React.useRef(false);
+		const initialPlacedRef = import__wp_global_React.useRef(false);
+		const originalPositionerStylesRef = import__wp_global_React.useRef({});
 		const scrollArrowFrame = useAnimationFrame();
 		const handleScroll = useStableCallback((scroller) => {
 			if (!positionerElement || !store.context.popupRef.current || !initialPlacedRef.current) return;
@@ -9038,7 +9310,7 @@ react_dom = __toESM(react_dom, 1);
 			if (nextPositionerHeight >= maxAvailableHeight - 1) reachedMaxHeightRef.current = true;
 			store.context.handleScrollArrowVisibility(scroller);
 		});
-		react.useImperativeHandle(store.context.scrollHandlerRef, () => handleScroll, [handleScroll]);
+		import__wp_global_React.useImperativeHandle(store.context.scrollHandlerRef, () => handleScroll, [handleScroll]);
 		useOpenChangeComplete({
 			open,
 			ref: store.context.popupRef,
@@ -9178,7 +9450,7 @@ react_dom = __toESM(react_dom, 1);
 			direction,
 			isPositioned
 		]);
-		react.useEffect(() => {
+		import__wp_global_React.useEffect(() => {
 			if (!alignItemWithTriggerActive || !positionerElement || !open) return;
 			const win = getWindow(positionerElement);
 			function handleResize(event) {
@@ -9219,7 +9491,7 @@ react_dom = __toESM(react_dom, 1);
 				elementProps
 			]
 		});
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsxs)(react.Fragment, { children: [!disableStyleElements && styleDisableScrollbar.getElement(nonce), /*#__PURE__*/ (0, react_jsx_runtime.jsx)(FloatingFocusManager, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_React.Fragment, { children: [!disableStyleElements && styleDisableScrollbar.getElement(nonce), /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(FloatingFocusManager, {
 			context: floatingRootContext,
 			modal: false,
 			disabled: !mounted,
@@ -9272,14 +9544,14 @@ react_dom = __toESM(react_dom, 1);
 		};
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/list/SelectList.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/list/SelectList.mjs
 /**
 	* A container for the select items.
 	* Renders a `<div>` element.
 	*
 	* Documentation: [Base UI Select](https://base-ui.com/react/components/select)
 	*/
-	const SelectList = /*#__PURE__*/ react.forwardRef(function SelectList(componentProps, forwardedRef) {
+	const SelectList = /*#__PURE__*/ import__wp_global_React.forwardRef(function SelectList(componentProps, forwardedRef) {
 		const { render, className, style, ...elementProps } = componentProps;
 		const store = useSelectRootContext();
 		const multiple = store.useState("multiple");
@@ -9306,25 +9578,25 @@ react_dom = __toESM(react_dom, 1);
 	});
 	SelectList.displayName = "SelectList";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/item/SelectItemContext.mjs
-	const SelectItemContext = /*#__PURE__*/ react.createContext(void 0);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/item/SelectItemContext.mjs
+	const SelectItemContext = /*#__PURE__*/ import__wp_global_React.createContext(void 0);
 	SelectItemContext.displayName = "SelectItemContext";
 	function useSelectItemContext() {
-		const context = react.useContext(SelectItemContext);
+		const context = import__wp_global_React.useContext(SelectItemContext);
 		if (!context) throw new Error("Base UI: SelectItemContext is missing. SelectItem parts must be placed within <Select.Item>.");
 		return context;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/item/SelectItem.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/item/SelectItem.mjs
 /**
 	* An individual option in the select popup.
 	* Renders a `<div>` element.
 	*
 	* Documentation: [Base UI Select](https://base-ui.com/react/components/select)
 	*/
-	const SelectItem = /*#__PURE__*/ react.memo(/*#__PURE__*/ react.forwardRef(function SelectItem(componentProps, forwardedRef) {
+	const SelectItem = /*#__PURE__*/ import__wp_global_React.memo(/*#__PURE__*/ import__wp_global_React.forwardRef(function SelectItem(componentProps, forwardedRef) {
 		const { render, className, style, value: itemValue = null, label, disabled: disabledProp = false, nativeButton = false, ...elementProps } = componentProps;
-		const textRef = react.useRef(null);
+		const textRef = import__wp_global_React.useRef(null);
 		const listItem = useCompositeListItem({
 			guess: true,
 			label,
@@ -9338,7 +9610,7 @@ react_dom = __toESM(react_dom, 1);
 		const selected = store.useState("isSelected", itemValue);
 		const selectedByFocus = store.useState("isSelectedByFocus", listItem.index);
 		const index = listItem.index;
-		const itemRef = react.useRef(null);
+		const itemRef = import__wp_global_React.useRef(null);
 		useIsoLayoutEffect(() => {
 			const values = store.context.valuesRef.current;
 			values[index] = itemValue;
@@ -9372,8 +9644,8 @@ react_dom = __toESM(react_dom, 1);
 			store,
 			itemValue
 		]);
-		const pointerTypeRef = react.useRef("mouse");
-		const allowMouseSelectionRef = react.useRef(false);
+		const pointerTypeRef = import__wp_global_React.useRef("mouse");
+		const allowMouseSelectionRef = import__wp_global_React.useRef(false);
 		const { getButtonProps, buttonRef } = useButton({
 			disabled,
 			focusableWhenDisabled: true,
@@ -9459,7 +9731,7 @@ react_dom = __toESM(react_dom, 1);
 				getButtonProps
 			]
 		});
-		const contextValue = react.useMemo(() => ({
+		const contextValue = import__wp_global_React.useMemo(() => ({
 			selected,
 			index,
 			textRef,
@@ -9470,25 +9742,25 @@ react_dom = __toESM(react_dom, 1);
 			textRef,
 			selectedByFocus
 		]);
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)(SelectItemContext.Provider, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectItemContext.Provider, {
 			value: contextValue,
 			children: element
 		});
 	}));
 	SelectItem.displayName = "SelectItem";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/item-text/SelectItemText.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/item-text/SelectItemText.mjs
 /**
 	* A text label of the select item.
 	* Renders a `<div>` element.
 	*
 	* Documentation: [Base UI Select](https://base-ui.com/react/components/select)
 	*/
-	const SelectItemText = /*#__PURE__*/ react.memo(/*#__PURE__*/ react.forwardRef(function SelectItemText(componentProps, forwardedRef) {
+	const SelectItemText = /*#__PURE__*/ import__wp_global_React.memo(/*#__PURE__*/ import__wp_global_React.forwardRef(function SelectItemText(componentProps, forwardedRef) {
 		const { index, textRef, selectedByFocus } = useSelectItemContext();
 		const store = useSelectRootContext();
 		const { render, className, style, ...elementProps } = componentProps;
-		const localRef = react.useCallback((node) => {
+		const localRef = import__wp_global_React.useCallback((node) => {
 			if (!node) return;
 			if (index === 0) store.context.firstItemTextRef.current = node;
 			if (selectedByFocus) store.context.selectedItemTextRef.current = node;
@@ -9508,26 +9780,26 @@ react_dom = __toESM(react_dom, 1);
 	}));
 	SelectItemText.displayName = "SelectItemText";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/group/SelectGroupContext.mjs
-	const SelectGroupContext = /*#__PURE__*/ react.createContext(void 0);
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/group/SelectGroupContext.mjs
+	const SelectGroupContext = /*#__PURE__*/ import__wp_global_React.createContext(void 0);
 	SelectGroupContext.displayName = "SelectGroupContext";
 	function useSelectGroupContext() {
-		const context = react.useContext(SelectGroupContext);
+		const context = import__wp_global_React.useContext(SelectGroupContext);
 		if (context === void 0) throw new Error("Base UI: SelectGroupContext is missing. SelectGroup parts must be placed within <Select.Group>.");
 		return context;
 	}
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/group/SelectGroup.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/group/SelectGroup.mjs
 /**
 	* Groups related select items with the corresponding label.
 	* Renders a `<div>` element.
 	*
 	* Documentation: [Base UI Select](https://base-ui.com/react/components/select)
 	*/
-	const SelectGroup = /*#__PURE__*/ react.forwardRef(function SelectGroup(componentProps, forwardedRef) {
+	const SelectGroup = /*#__PURE__*/ import__wp_global_React.forwardRef(function SelectGroup(componentProps, forwardedRef) {
 		const { render, className, style, ...elementProps } = componentProps;
-		const [labelId, setLabelId] = react.useState();
-		const contextValue = react.useMemo(() => ({
+		const [labelId, setLabelId] = import__wp_global_React.useState();
+		const contextValue = import__wp_global_React.useMemo(() => ({
 			labelId,
 			setLabelId
 		}), [labelId, setLabelId]);
@@ -9538,21 +9810,21 @@ react_dom = __toESM(react_dom, 1);
 				"aria-labelledby": labelId
 			}, elementProps]
 		});
-		return /*#__PURE__*/ (0, react_jsx_runtime.jsx)(SelectGroupContext.Provider, {
+		return /*#__PURE__*/ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectGroupContext.Provider, {
 			value: contextValue,
 			children: element
 		});
 	});
 	SelectGroup.displayName = "SelectGroup";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/group-label/SelectGroupLabel.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/group-label/SelectGroupLabel.mjs
 /**
 	* An accessible label that is automatically associated with its parent group.
 	* Renders a `<div>` element.
 	*
 	* Documentation: [Base UI Select](https://base-ui.com/react/components/select)
 	*/
-	const SelectGroupLabel = /*#__PURE__*/ react.forwardRef(function SelectGroupLabel(componentProps, forwardedRef) {
+	const SelectGroupLabel = /*#__PURE__*/ import__wp_global_React.forwardRef(function SelectGroupLabel(componentProps, forwardedRef) {
 		const { render, className, style, id: idProp, ...elementProps } = componentProps;
 		const { setLabelId } = useSelectGroupContext();
 		const id = useBaseUiId(idProp);
@@ -9572,7 +9844,7 @@ react_dom = __toESM(react_dom, 1);
 	});
 	SelectGroupLabel.displayName = "SelectGroupLabel";
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/select/separator/SelectSeparator.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/select/separator/SelectSeparator.mjs
 /**
 	* A visual separator between items or groups.
 	* Renders a `<div>` element.
@@ -9581,7 +9853,7 @@ react_dom = __toESM(react_dom, 1);
 	*/
 	const SelectSeparator = ListboxSeparator;
 
-// node_modules/.store/@base-ui/react@1.9.0-uHNeM94OdjIeOtpyYGvL0A/node_modules/@base-ui/react/use-render/useRender.mjs
+// node_modules/.store/@base-ui/react@1.9.0-_uE95PoFH9cb9dS8BL7S4g/node_modules/@base-ui/react/use-render/useRender.mjs
 /**
 	* Renders a Base UI element.
 	*
@@ -9591,1373 +9863,12 @@ react_dom = __toESM(react_dom, 1);
 		return useRenderElement(params.defaultTagName ?? "div", params, params);
 	}
 
-// packages/ui/build-module/icon/icon.mjs
-/**
-	* Renders an SVG icon with a 24px default size.
-	*
-	* ```jsx
-	* import { wordpress } from '@wordpress/icons';
-	*
-	* <Icon icon={ wordpress } />
-	* ```
-	*/
-	const Icon = (0, _wordpress_element.forwardRef)(function UnforwardedIcon({ icon, size = 24, style, ...restProps }, ref) {
-		const mergedStyle = icon.props.style || style ? {
-			...icon.props.style,
-			...style
-		} : void 0;
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_primitives.SVG, {
-			ref,
-			...icon.props,
-			...restProps,
-			...mergedStyle ? { style: mergedStyle } : {},
-			width: size,
-			height: size
-		});
-	});
+// \0wp-global:wp.compose
+	var require__wp_global_wp$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.compose;
+	}));
 
-// packages/ui/build-module/visually-hidden/visually-hidden.mjs
-	const STYLE_HASH_ATTRIBUTE$19 = "data-wp-hash";
-	/**
-	* Returns the shared style runtime registry.
-	*
-	* The registry is stored on `globalThis` so separately bundled copies of this
-	* package can coordinate through the same document and style maps.
-	*
-	* @return The shared runtime registry.
-	*/
-	function getRuntime$19() {
-		const globalScope = globalThis;
-		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
-		globalScope.__wpStyleRuntime = {
-			documents: /* @__PURE__ */ new Map(),
-			styles: /* @__PURE__ */ new Map(),
-			injectedStyles: /* @__PURE__ */ new WeakMap()
-		};
-		if (typeof document !== "undefined") registerDocument$19(document);
-		return globalScope.__wpStyleRuntime;
-	}
-	/**
-	* Checks whether a document already contains a style tag for a hash.
-	*
-	* @param targetDocument Document to inspect.
-	* @param hash           Stable hash for the transformed CSS.
-	*
-	* @return Whether the style hash already exists in the document.
-	*/
-	function documentContainsStyleHash$19(targetDocument, hash) {
-		if (!targetDocument.head) return false;
-		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$19}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$19) === hash) return true;
-		return false;
-	}
-	/**
-	* Injects a registered style into a document, unless that document already
-	* contains a style tag for the same hash.
-	*
-	* @param targetDocument Document to inject the style into.
-	* @param hash           Stable hash for the transformed CSS.
-	* @param css            CSS text to inject.
-	*/
-	function injectStyle$19(targetDocument, hash, css) {
-		if (!targetDocument.head) return;
-		const runtime = getRuntime$19();
-		let injectedStyles = runtime.injectedStyles.get(targetDocument);
-		if (!injectedStyles) {
-			injectedStyles = /* @__PURE__ */ new Set();
-			runtime.injectedStyles.set(targetDocument, injectedStyles);
-		}
-		if (injectedStyles.has(hash)) return;
-		if (documentContainsStyleHash$19(targetDocument, hash)) {
-			injectedStyles.add(hash);
-			return;
-		}
-		const style = targetDocument.createElement("style");
-		style.setAttribute(STYLE_HASH_ATTRIBUTE$19, hash);
-		style.appendChild(targetDocument.createTextNode(css));
-		targetDocument.head.appendChild(style);
-		injectedStyles.add(hash);
-	}
-	/**
-	* Registers a document as a style injection target.
-	*
-	* Existing registered styles are replayed into the document immediately.
-	* Documents are reference-counted so multiple providers can safely register the
-	* same document without one cleanup removing it while another registration is
-	* still active.
-	*
-	* @param targetDocument Document to receive registered styles.
-	* @return Cleanup function that unregisters this document registration.
-	*/
-	function registerDocument$19(targetDocument) {
-		const runtime = getRuntime$19();
-		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
-		for (const [hash, css] of runtime.styles) injectStyle$19(targetDocument, hash, css);
-		return () => {
-			const count = runtime.documents.get(targetDocument);
-			if (count === void 0) return;
-			if (count <= 1) {
-				runtime.documents.delete(targetDocument);
-				return;
-			}
-			runtime.documents.set(targetDocument, count - 1);
-		};
-	}
-	/**
-	* Registers a style and injects it into all registered documents.
-	*
-	* The hash is used as the deduplication key, so calling this repeatedly with
-	* the same hash will not add duplicate style tags to a document.
-	* Registered styles are retained for the lifetime of the page so they can be
-	* replayed into documents that are registered later.
-	*
-	* @param hash Stable hash for the transformed CSS.
-	* @param css  CSS text to inject.
-	*/
-	function registerStyle$19(hash, css) {
-		const runtime = getRuntime$19();
-		runtime.styles.set(hash, css);
-		for (const targetDocument of runtime.documents.keys()) injectStyle$19(targetDocument, hash, css);
-	}
-	registerStyle$19("7caae29f9e", ".e2c3cbe6ada7d785__visually-hidden{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal;padding:0;position:absolute;width:1px;word-break:normal}");
-	var style_module_default$6 = { "visually-hidden": "e2c3cbe6ada7d785__visually-hidden" };
-	/**
-	* Visually hides content while keeping it accessible to screen readers.
-	* Useful when providing context that's only meaningful to assistive technology.
-	*
-	* Renders a `<div>` by default. Use the `render` prop to swap the
-	* underlying element while preserving the visually-hidden behavior.
-	*
-	* When composing with another component that uses the `render` prop
-	* pattern, keep `VisuallyHidden` as the **host** (outer component) and
-	* pass the other component via `render`. This keeps the other
-	* component's HTML element and semantics intact, while `VisuallyHidden`
-	* only adds its hiding styles:
-	*
-	* ```jsx
-	* // OtherComponent keeps its semantic element (e.g. <h2>).
-	* <VisuallyHidden render={ <OtherComponent /> }>
-	*   Accessible text
-	* </VisuallyHidden>
-	* ```
-	*/
-	const VisuallyHidden = (0, _wordpress_element.forwardRef)(function UnforwardedVisuallyHidden({ render, ...restProps }, ref) {
-		return useRender({
-			render,
-			ref,
-			props: mergeProps({ className: style_module_default$6["visually-hidden"] }, restProps, { "data-visually-hidden": "" })
-		});
-	});
-
-// packages/ui/build-module/utils/item-popup/item-content.mjs
-	function parseItemContent(children, { Label, Description, validationMessage }) {
-		const [label, ...descriptions] = _wordpress_element.Children.toArray(children);
-		const hasLabel = (0, _wordpress_element.isValidElement)(label) && label.type === Label;
-		const descriptionElements = descriptions.filter((description) => (0, _wordpress_element.isValidElement)(description) && description.type === Description);
-		if (!hasLabel || descriptionElements.length !== descriptions.length) throw new Error(validationMessage);
-		return {
-			descriptionIds: descriptionElements.map((description) => description.props.id),
-			hasLabel,
-			labelId: hasLabel ? label.props.id : void 0
-		};
-	}
-	function useItemContent(children, components, { "aria-describedby": ariaDescribedBy, "aria-label": ariaLabel, "aria-labelledby": ariaLabelledBy } = {}) {
-		const generatedLabelId = (0, _wordpress_element.useId)();
-		const generatedDescriptionId = (0, _wordpress_element.useId)();
-		const { descriptionIds, hasLabel, labelId } = parseItemContent(children, components);
-		const resolvedLabelId = hasLabel ? labelId ?? generatedLabelId : void 0;
-		const resolvedDescriptionIds = descriptionIds.map((descriptionId, index) => descriptionId ?? `${generatedDescriptionId}-${index}`);
-		const itemDescribedBy = Array.from(/* @__PURE__ */ new Set([...ariaDescribedBy?.split(/\s+/).filter(Boolean) ?? [], ...resolvedDescriptionIds])).join(" ");
-		let descriptionIndex = 0;
-		const { Label, Description, descriptionValidationToken } = components;
-		return {
-			contentChildren: _wordpress_element.Children.map(children, (child) => {
-				if (!(0, _wordpress_element.isValidElement)(child)) return child;
-				if (child.type === Label) return child.props.id === resolvedLabelId ? child : (0, _wordpress_element.cloneElement)(child, { id: resolvedLabelId });
-				if (child.type !== Description) return child;
-				const descriptionId = resolvedDescriptionIds[descriptionIndex++];
-				if (!descriptionValidationToken && child.props.id === descriptionId) return child;
-				return (0, _wordpress_element.cloneElement)(child, {
-					id: descriptionId,
-					...descriptionValidationToken && { validationToken: descriptionValidationToken }
-				});
-			}),
-			resolvedLabelId,
-			itemAriaProps: {
-				"aria-describedby": itemDescribedBy || void 0,
-				"aria-label": ariaLabel,
-				"aria-labelledby": ariaLabelledBy ?? (ariaLabel ? void 0 : resolvedLabelId)
-			}
-		};
-	}
-
-// packages/ui/build-module/text/text.mjs
-	const STYLE_HASH_ATTRIBUTE$18 = "data-wp-hash";
-	/**
-	* Returns the shared style runtime registry.
-	*
-	* The registry is stored on `globalThis` so separately bundled copies of this
-	* package can coordinate through the same document and style maps.
-	*
-	* @return The shared runtime registry.
-	*/
-	function getRuntime$18() {
-		const globalScope = globalThis;
-		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
-		globalScope.__wpStyleRuntime = {
-			documents: /* @__PURE__ */ new Map(),
-			styles: /* @__PURE__ */ new Map(),
-			injectedStyles: /* @__PURE__ */ new WeakMap()
-		};
-		if (typeof document !== "undefined") registerDocument$18(document);
-		return globalScope.__wpStyleRuntime;
-	}
-	/**
-	* Checks whether a document already contains a style tag for a hash.
-	*
-	* @param targetDocument Document to inspect.
-	* @param hash           Stable hash for the transformed CSS.
-	*
-	* @return Whether the style hash already exists in the document.
-	*/
-	function documentContainsStyleHash$18(targetDocument, hash) {
-		if (!targetDocument.head) return false;
-		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$18}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$18) === hash) return true;
-		return false;
-	}
-	/**
-	* Injects a registered style into a document, unless that document already
-	* contains a style tag for the same hash.
-	*
-	* @param targetDocument Document to inject the style into.
-	* @param hash           Stable hash for the transformed CSS.
-	* @param css            CSS text to inject.
-	*/
-	function injectStyle$18(targetDocument, hash, css) {
-		if (!targetDocument.head) return;
-		const runtime = getRuntime$18();
-		let injectedStyles = runtime.injectedStyles.get(targetDocument);
-		if (!injectedStyles) {
-			injectedStyles = /* @__PURE__ */ new Set();
-			runtime.injectedStyles.set(targetDocument, injectedStyles);
-		}
-		if (injectedStyles.has(hash)) return;
-		if (documentContainsStyleHash$18(targetDocument, hash)) {
-			injectedStyles.add(hash);
-			return;
-		}
-		const style = targetDocument.createElement("style");
-		style.setAttribute(STYLE_HASH_ATTRIBUTE$18, hash);
-		style.appendChild(targetDocument.createTextNode(css));
-		targetDocument.head.appendChild(style);
-		injectedStyles.add(hash);
-	}
-	/**
-	* Registers a document as a style injection target.
-	*
-	* Existing registered styles are replayed into the document immediately.
-	* Documents are reference-counted so multiple providers can safely register the
-	* same document without one cleanup removing it while another registration is
-	* still active.
-	*
-	* @param targetDocument Document to receive registered styles.
-	* @return Cleanup function that unregisters this document registration.
-	*/
-	function registerDocument$18(targetDocument) {
-		const runtime = getRuntime$18();
-		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
-		for (const [hash, css] of runtime.styles) injectStyle$18(targetDocument, hash, css);
-		return () => {
-			const count = runtime.documents.get(targetDocument);
-			if (count === void 0) return;
-			if (count <= 1) {
-				runtime.documents.delete(targetDocument);
-				return;
-			}
-			runtime.documents.set(targetDocument, count - 1);
-		};
-	}
-	/**
-	* Registers a style and injects it into all registered documents.
-	*
-	* The hash is used as the deduplication key, so calling this repeatedly with
-	* the same hash will not add duplicate style tags to a document.
-	* Registered styles are retained for the lifetime of the page so they can be
-	* replayed into documents that are registered later.
-	*
-	* @param hash Stable hash for the transformed CSS.
-	* @param css  CSS text to inject.
-	*/
-	function registerStyle$18(hash, css) {
-		const runtime = getRuntime$18();
-		runtime.styles.set(hash, css);
-		for (const targetDocument of runtime.documents.keys()) injectStyle$18(targetDocument, hash, css);
-	}
-	registerStyle$18("f1111e65b4", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._071bdd99bfd7971d__text{--_gcd-heading-font-size:var(--_wp-ui-text-font-size);--_gcd-heading-font-weight:var(--_wp-ui-text-font-weight);--_gcd-p-font-size:var(--_wp-ui-text-font-size);--_gcd-p-line-height:var(--_wp-ui-text-line-height);text-wrap:pretty;font-family:var(--_wp-ui-text-font-family);font-size:var(--_wp-ui-text-font-size);font-weight:var(--_wp-ui-text-font-weight);line-height:var(--_wp-ui-text-line-height);margin:0}._044639169be0ddc8__heading-2xl{--_wp-ui-text-font-family:var(--wpds-typography-font-family-heading,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-emphasis,600);--_wp-ui-text-font-size:var(--wpds-typography-font-size-2xl,32px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-2xl,40px)}._6d09f119bc9d4082__heading-xl{--_wp-ui-text-font-family:var(--wpds-typography-font-family-heading,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-emphasis,600);--_wp-ui-text-font-size:var(--wpds-typography-font-size-xl,20px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-md,24px)}._91d66fab1e491589__heading-lg{--_wp-ui-text-font-family:var(--wpds-typography-font-family-heading,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-emphasis,600);--_wp-ui-text-font-size:var(--wpds-typography-font-size-lg,15px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-sm,20px)}.fa45095e6c448022__heading-md{--_wp-ui-text-font-family:var(--wpds-typography-font-family-heading,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-emphasis,600);--_wp-ui-text-font-size:var(--wpds-typography-font-size-md,13px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-sm,20px)}._8005563893523539__heading-sm{--_wp-ui-text-font-family:var(--wpds-typography-font-family-heading,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-emphasis,600);--_wp-ui-text-font-size:var(--wpds-typography-font-size-xs,11px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-xs,16px);text-transform:uppercase}._304c298de3ee1214__body-xl{--_wp-ui-text-font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-default,400);--_wp-ui-text-font-size:var(--wpds-typography-font-size-xl,20px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-xl,32px)}._739e6a8e329f4d6a__body-lg{--_wp-ui-text-font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-default,400);--_wp-ui-text-font-size:var(--wpds-typography-font-size-lg,15px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-md,24px)}._330441fcf3fa3e88__body-md{--_wp-ui-text-font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-default,400);--_wp-ui-text-font-size:var(--wpds-typography-font-size-md,13px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-sm,20px)}.cf8040c939c453ff__body-sm{--_wp-ui-text-font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-default,400);--_wp-ui-text-font-size:var(--wpds-typography-font-size-sm,12px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-xs,16px)}}}");
-	var style_module_default$5 = {
-		"text": "_071bdd99bfd7971d__text",
-		"heading-2xl": "_044639169be0ddc8__heading-2xl",
-		"heading-xl": "_6d09f119bc9d4082__heading-xl",
-		"heading-lg": "_91d66fab1e491589__heading-lg",
-		"heading-md": "fa45095e6c448022__heading-md",
-		"heading-sm": "_8005563893523539__heading-sm",
-		"body-xl": "_304c298de3ee1214__body-xl",
-		"body-lg": "_739e6a8e329f4d6a__body-lg",
-		"body-md": "_330441fcf3fa3e88__body-md",
-		"body-sm": "cf8040c939c453ff__body-sm"
-	};
-	registerStyle$18("b92a7a208a", ".b09f93ca9db3975d__button{box-sizing:var(--_gcd-button-box-sizing,border-box);font-family:var(--_gcd-button-font-family,inherit);font-size:var(--_gcd-button-font-size,inherit);font-weight:var(--_gcd-button-font-weight,inherit)}._3b1f4d7ae484fd26__input{box-sizing:var(--_gcd-input-box-sizing,border-box);font-family:var(--_gcd-input-font-family,inherit);font-size:var(--_gcd-input-font-size,inherit);font-weight:var(--_gcd-input-font-weight,inherit);margin:var(--_gcd-input-margin,0);&::placeholder{color:var(--_gcd-input-placeholder-color,var(--wpds-color-foreground-interactive-neutral-weak,#6e6e6e))}&:is(textarea,[type=text],[type=password],[type=color],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){background-color:var(--_gcd-input-background-color,transparent);border:var(--_gcd-input-border,none);border-radius:var(--_gcd-input-border-radius,0);box-shadow:var(--_gcd-input-box-shadow,0 0 0 transparent);color:var(--_gcd-input-color,var(--wpds-color-foreground-interactive-neutral,#1e1e1e));&:focus{border-color:var(--_gcd-input-border-color-focus,var(--wp-admin-theme-color));box-shadow:var(--_gcd-input-box-shadow-focus,none);outline:var(--_gcd-input-outline-focus,none)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);border-color:var(--_gcd-input-border-color-disabled,transparent);box-shadow:var(--_gcd-input-box-shadow-disabled,none);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}&:is(textarea,[type=text],[type=password],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){line-height:var(--_gcd-input-line-height,inherit);min-height:var(--_gcd-input-min-height,auto);padding:var(--_gcd-input-padding,0)}&:is(input):not([type]){&[readonly]{background-color:var(--_gcd-input-background-color,transparent)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}}.fb17c95f73a15f65__textarea{box-sizing:var(--_gcd-textarea-box-sizing,border-box);overflow:var(--_gcd-textarea-overflow,auto);resize:var(--_gcd-textarea-resize,block)}@property --_gcd-div-outline{syntax:\"*\";inherits:false}@property --_gcd-a-outline{syntax:\"*\";inherits:false}._9accb800c6690ecb__div{outline:var(--_gcd-div-outline,0 solid transparent)}p._34eaa4d831dd080e__p{font-size:var(--_gcd-p-font-size,13px);line-height:var(--_gcd-p-line-height,1.5);margin:var(--_gcd-p-margin,0)}:is(h1,h2,h3,h4,h5,h6)._582c55aabf0291c9__heading{color:var(--_gcd-heading-color,var(--wpds-color-foreground-content-neutral,#1e1e1e));font-size:var(--_gcd-heading-font-size,inherit);font-weight:var(--_gcd-heading-font-weight,var(--wpds-typography-font-weight-emphasis,600));margin:var(--_gcd-heading-margin,0)}.ff54babdded157be__a,.ff54babdded157be__a:is(:hover,:focus,:active){border-radius:var(--_gcd-a-border-radius,0);box-shadow:var(--_gcd-a-box-shadow,none);color:var(--_gcd-a-color,inherit);outline:var(--_gcd-a-outline,0 solid transparent);transition:var(--_gcd-a-transition,none)}.a975f2dfdaa36915__ol{list-style:var(--_gcd-ol-list-style,none);margin:var(--_gcd-ol-margin,0);padding-block:var(--_gcd-ol-padding-block,0);padding-inline:var(--_gcd-ol-padding-inline,0)}.b653a0298d3bb01d__li{margin:var(--_gcd-li-margin,0)}[role=treeitem] span.af98d421cd1131bd__span[aria-hidden]{display:var(--_gcd-span-display,inline);font-family:var(--_gcd-span-font-family,inherit);font-size:var(--_gcd-span-font-size,inherit);line-height:var(--_gcd-span-line-height,1);pointer-events:var(--_gcd-span-pointer-events,auto);position:var(--_gcd-span-position,static)}");
-	var global_css_defense_module_default$3 = {
-		"button": "b09f93ca9db3975d__button",
-		"input": "_3b1f4d7ae484fd26__input",
-		"textarea": "fb17c95f73a15f65__textarea",
-		"div": "_9accb800c6690ecb__div",
-		"p": "_34eaa4d831dd080e__p",
-		"heading": "_582c55aabf0291c9__heading",
-		"a": "ff54babdded157be__a",
-		"ol": "a975f2dfdaa36915__ol",
-		"li": "b653a0298d3bb01d__li",
-		"span": "af98d421cd1131bd__span"
-	};
-	/**
-	* A text component for rendering content with predefined typographic variants.
-	* Built on design tokens for consistent typography across the UI.
-	*/
-	const Text = (0, _wordpress_element.forwardRef)(function UnforwardedText({ variant = "body-md", render, className, ...props }, ref) {
-		return useRender({
-			render,
-			defaultTagName: "span",
-			ref,
-			props: mergeProps(props, { className: clsx(style_module_default$5.text, global_css_defense_module_default$3.heading, global_css_defense_module_default$3.p, style_module_default$5[variant], className) })
-		});
-	});
-
-// packages/ui/build-module/utils/render-slot-with-children.mjs
-/**
-	* Fills an optional "slot" element prop with content by cloning it and
-	* injecting the given `children`. When `slot` is undefined, the provided
-	* `defaultSlot` is used in its place.
-	*
-	* Shared by overlay `Popup` components for their slot-shaped customization
-	* props (e.g. `portal`, `positioner`), so the merge behavior — defaults,
-	* children injection — stays consistent across all of them.
-	*
-	* Callers should type the slot prop as `ReactElement<Omit<Props, 'children'>>`:
-	* any subtree passed on the slot element is overwritten by `children`.
-	*
-	* @param slot        Optional element from the slot prop (e.g. `<Tooltip.Portal … />`
-	*                    or `<Tooltip.Positioner … />`). When omitted, `defaultSlot`
-	*                    is used. Injected `children` replace any subtree the caller
-	*                    may have passed on the slot element.
-	* @param defaultSlot Unpopulated default element used when `slot` is omitted
-	*                    (e.g. `<Tooltip.Portal />`).
-	* @param children    Content to inject as the slot's children (backdrop,
-	*                    positioner, popup subtree, etc.).
-	*/
-	function renderSlotWithChildren(slot, defaultSlot, children) {
-		return (0, _wordpress_element.cloneElement)(slot ?? defaultSlot, { children });
-	}
-
-// packages/ui/build-module/utils/css/item-popup.mjs
-	const STYLE_HASH_ATTRIBUTE$17 = "data-wp-hash";
-	/**
-	* Returns the shared style runtime registry.
-	*
-	* The registry is stored on `globalThis` so separately bundled copies of this
-	* package can coordinate through the same document and style maps.
-	*
-	* @return The shared runtime registry.
-	*/
-	function getRuntime$17() {
-		const globalScope = globalThis;
-		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
-		globalScope.__wpStyleRuntime = {
-			documents: /* @__PURE__ */ new Map(),
-			styles: /* @__PURE__ */ new Map(),
-			injectedStyles: /* @__PURE__ */ new WeakMap()
-		};
-		if (typeof document !== "undefined") registerDocument$17(document);
-		return globalScope.__wpStyleRuntime;
-	}
-	/**
-	* Checks whether a document already contains a style tag for a hash.
-	*
-	* @param targetDocument Document to inspect.
-	* @param hash           Stable hash for the transformed CSS.
-	*
-	* @return Whether the style hash already exists in the document.
-	*/
-	function documentContainsStyleHash$17(targetDocument, hash) {
-		if (!targetDocument.head) return false;
-		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$17}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$17) === hash) return true;
-		return false;
-	}
-	/**
-	* Injects a registered style into a document, unless that document already
-	* contains a style tag for the same hash.
-	*
-	* @param targetDocument Document to inject the style into.
-	* @param hash           Stable hash for the transformed CSS.
-	* @param css            CSS text to inject.
-	*/
-	function injectStyle$17(targetDocument, hash, css) {
-		if (!targetDocument.head) return;
-		const runtime = getRuntime$17();
-		let injectedStyles = runtime.injectedStyles.get(targetDocument);
-		if (!injectedStyles) {
-			injectedStyles = /* @__PURE__ */ new Set();
-			runtime.injectedStyles.set(targetDocument, injectedStyles);
-		}
-		if (injectedStyles.has(hash)) return;
-		if (documentContainsStyleHash$17(targetDocument, hash)) {
-			injectedStyles.add(hash);
-			return;
-		}
-		const style = targetDocument.createElement("style");
-		style.setAttribute(STYLE_HASH_ATTRIBUTE$17, hash);
-		style.appendChild(targetDocument.createTextNode(css));
-		targetDocument.head.appendChild(style);
-		injectedStyles.add(hash);
-	}
-	/**
-	* Registers a document as a style injection target.
-	*
-	* Existing registered styles are replayed into the document immediately.
-	* Documents are reference-counted so multiple providers can safely register the
-	* same document without one cleanup removing it while another registration is
-	* still active.
-	*
-	* @param targetDocument Document to receive registered styles.
-	* @return Cleanup function that unregisters this document registration.
-	*/
-	function registerDocument$17(targetDocument) {
-		const runtime = getRuntime$17();
-		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
-		for (const [hash, css] of runtime.styles) injectStyle$17(targetDocument, hash, css);
-		return () => {
-			const count = runtime.documents.get(targetDocument);
-			if (count === void 0) return;
-			if (count <= 1) {
-				runtime.documents.delete(targetDocument);
-				return;
-			}
-			runtime.documents.set(targetDocument, count - 1);
-		};
-	}
-	/**
-	* Registers a style and injects it into all registered documents.
-	*
-	* The hash is used as the deduplication key, so calling this repeatedly with
-	* the same hash will not add duplicate style tags to a document.
-	* Registered styles are retained for the lifetime of the page so they can be
-	* replayed into documents that are registered later.
-	*
-	* @param hash Stable hash for the transformed CSS.
-	* @param css  CSS text to inject.
-	*/
-	function registerStyle$17(hash, css) {
-		const runtime = getRuntime$17();
-		runtime.styles.set(hash, css);
-		for (const targetDocument of runtime.documents.keys()) injectStyle$17(targetDocument, hash, css);
-	}
-	registerStyle$17("f626eef57a", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._069972d5e326bada__dropdown-motion,._66136bf671f00b1f__dropdown-motion--fade-only{--wp-ui-dropdown-slide-distance:4px;--wp-ui-dropdown-slide-duration:var(--wpds-motion-duration-md,200ms);--wp-ui-dropdown-slide-easing:var(--wpds-motion-easing-expressive,cubic-bezier(0.25,0,0,1));--wp-ui-dropdown-fade-duration:var(--wpds-motion-duration-sm,100ms);--wp-ui-dropdown-fade-easing:linear;@media not (prefers-reduced-motion){transition-duration:var(--wp-ui-dropdown-slide-duration),var(--wp-ui-dropdown-fade-duration);transition-property:transform,opacity;transition-timing-function:var(--wp-ui-dropdown-slide-easing),var(--wp-ui-dropdown-fade-easing);will-change:transform,opacity}opacity:1;&[data-instant]{transition:none}&[data-ending-style],&[data-starting-style]{opacity:0}}._069972d5e326bada__dropdown-motion{transform:translate(0);&[data-side=bottom][data-ending-style],&[data-side=bottom][data-starting-style]{transform:translateY(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=top][data-ending-style],&[data-side=top][data-starting-style]{transform:translateY(var(--wp-ui-dropdown-slide-distance))}&[data-side=left][data-ending-style],&[data-side=left][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=right][data-ending-style],&[data-side=right][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=inline-start][data-ending-style],&[data-side=inline-start][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=inline-end][data-ending-style],&[data-side=inline-end][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-start][data-ending-style],&:dir(rtl)[data-side=inline-start][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-end][data-ending-style],&:dir(rtl)[data-side=inline-end][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}}}}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.e917243bda44e28a__popup{--wp-ui-popup-padding:var(--wpds-dimension-padding-xs,4px);--_wp-ui-popup-item-text-line-height:var(--wpds-typography-line-height-xs,16px);background-color:var(--wpds-color-background-surface-neutral-strong,#fff);border:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb);border-radius:var(--wpds-border-radius-md,4px);box-shadow:var(--wpds-shadow-outer-md,0 2px 3px #0000000d,0 4px 5px #0000000a,0 12px 12px #00000008,0 16px 16px #00000005);display:grid;grid-template-areas:\"header\" \"status\" \"main\";grid-template-rows:auto auto minmax(0,1fr);max-height:min(var(--available-height),480px,60dvh);max-width:min(var(--available-width),var(--_wp-ui-item-popup-max-width,var(--available-width)));min-width:var(--anchor-width)}.a9e76ec65e0ccfa3__is-width-anchor{width:var(--anchor-width)}._38ba4006800e9bff__is-width-content,.a9e76ec65e0ccfa3__is-width-anchor,.e0197581d7333713__is-width-available{--_wp-ui-item-popup-max-width:var(--available-width)}._38ba4006800e9bff__is-width-content{width:auto}._327e8c24c899a760__is-width-sm{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-sm,320px)}._1abe06e09e09860c__is-width-md{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-md,400px)}._06ee41ecb2671172__is-width-lg{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-lg,560px)}._92b785a402a0adf6__fixed-width-presets._06ee41ecb2671172__is-width-lg,._92b785a402a0adf6__fixed-width-presets._1abe06e09e09860c__is-width-md,._92b785a402a0adf6__fixed-width-presets._327e8c24c899a760__is-width-sm{width:min(var(--available-width),var(--_wp-ui-item-popup-max-width))}.e0197581d7333713__is-width-available{width:var(--available-width)}.f3219b25eca4b1b5__is-align-item-with-trigger[data-side=none] .e917243bda44e28a__popup{max-height:none}._5b76e82d460f52ae__list-chrome{--_wp-ui-popup-selection-offset:0px;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px)}._5b76e82d460f52ae__list-chrome:has(._37e006ad6970ba81__item-icon){--_wp-ui-popup-selection-offset:calc(var(--wpds-dimension-size-2xs, 16px) + var(--wpds-dimension-gap-xs, 4px) - var(--wpds-dimension-padding-xs, 4px))}._73e7d476cc3bc0b9__list{display:grid;grid-template-areas:\"scrollable\" \"footer\";grid-template-rows:minmax(0,1fr) auto}.f6b66b03322f1ee1__list-scroller{overflow-block:auto;overscroll-behavior:contain;scroll-padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:not(:empty){padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:has(._02107fe2758a66a4__group-label){scroll-padding-block-start:calc(var(--wpds-dimension-size-sm, 24px) + var(--wp-ui-popup-padding, 0px))}._50f8c7ab241bd882__list-scrollable-container{grid-area:scrollable}._627648031bbfdf7b__list-footer{grid-area:footer;padding-block:var(--wp-ui-popup-padding)}._50f8c7ab241bd882__list-scrollable-container:not(:empty)+._627648031bbfdf7b__list-footer{border-block-start:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb)}._18afc2fa990a5f5c__group:not(:first-child){margin-block-start:var(--wpds-dimension-gap-sm,8px)}._02107fe2758a66a4__group-label{align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;min-height:var(--wpds-dimension-size-sm,24px);padding-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));padding-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}.f6b66b03322f1ee1__list-scroller ._02107fe2758a66a4__group-label{background-color:var(--wpds-color-background-surface-neutral-strong,#fff);inset-block-start:calc(var(--wp-ui-popup-padding, 0px)*-1);position:sticky;z-index:1}._79bcb3c92ca6fa7d__separator{background-color:var(--wpds-color-stroke-surface-neutral-weak,#f0f0f0);height:var(--wpds-border-width-xs,1px);margin-block:var(--wpds-dimension-gap-xs,4px);margin-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));margin-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}@media (forced-colors:active){._79bcb3c92ca6fa7d__separator{background-color:CanvasText}}._2cbce1c5b5adb1e9__item-layout{--wp-ui-popup-item-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:var(--wpds-dimension-padding-xs,4px);align-items:center;border-radius:var(--wpds-border-radius-sm,2px);display:flex;gap:var(--wpds-dimension-gap-xs,4px);justify-content:flex-start;line-height:var(--_wp-ui-popup-item-text-line-height);margin-inline:var(--wp-ui-popup-padding);min-height:var(--wp-ui-popup-item-height);min-width:0;overflow-wrap:anywhere;padding-block:var(--wp-ui-popup-item-padding-block);padding-inline:var(--wp-ui-popup-item-padding-inline)}._2cbce1c5b5adb1e9__item-layout:has(>._37e006ad6970ba81__item-icon){align-content:center;align-items:start;display:grid;grid-template-columns:auto minmax(0,1fr);padding-inline-start:calc(var(--wp-ui-popup-item-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}._1dd78cbede6e35cd__item{user-select:none}._1dd78cbede6e35cd__item:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}._1dd78cbede6e35cd__item._2daa1b8a04feffd0__is-size-small{--wp-ui-popup-item-height:var(--wpds-dimension-size-sm,24px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:2px}._1dd78cbede6e35cd__item:not([data-selected]) .ae3474ebab641a04__item-indicator-icon{opacity:0}._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:var(--wpds-color-background-interactive-brand-strong-active,color-mix(in oklch,var(--wp-admin-theme-color,#3858e9) 93%,#000));color:var(--wpds-color-foreground-interactive-brand-strong-active,#fff);outline:none}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:Highlight;color:HighlightText;forced-color-adjust:none}}._1dd78cbede6e35cd__item[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}._1dd78cbede6e35cd__item[data-disabled]:focus-visible{--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:0}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-disabled]{color:GrayText}}._37e006ad6970ba81__item-icon{align-items:center;display:flex;height:var(--_wp-ui-popup-item-text-line-height);justify-content:center;pointer-events:none;width:var(--wpds-dimension-size-2xs,16px)}.ae3474ebab641a04__item-indicator-icon{flex-shrink:0}.aeb976f46feda2c9__item-content{align-items:center;display:flex;gap:var(--wpds-dimension-gap-xs,4px);min-width:0}.b1b7303021a6b12b__item-text{display:flex;flex-direction:column;min-width:0;row-gap:var(--wpds-dimension-gap-xs,4px)}._48db068fa209168b__item-label{--_gcd-heading-color:currentColor;min-width:0}._3896dba36e8bf6f6__item-description{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e)}._1dd78cbede6e35cd__item[data-disabled] ._3896dba36e8bf6f6__item-description,._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]) ._3896dba36e8bf6f6__item-description{--_gcd-heading-color:currentColor;color:inherit}.d4cb1f31e4f8c202__loading-indicator{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px)}.c1b9c01364ebfd4d__status:has(.d4cb1f31e4f8c202__loading-indicator){padding-block:var(--wp-ui-popup-padding)}:where(.e917243bda44e28a__popup) ._5b76e82d460f52ae__list-chrome,:where(.e917243bda44e28a__popup) .fb643bfb5fbbf8f1__empty:not(:empty){grid-area:main}:where(.e917243bda44e28a__popup) .c1b9c01364ebfd4d__status{grid-area:status}.c1b9c01364ebfd4d__status:not(:empty):not(:has([data-visually-hidden],.d4cb1f31e4f8c202__loading-indicator)),.fb643bfb5fbbf8f1__empty:not(:empty){--wp-ui-popup-empty-min-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-empty-padding-inline:var(--wpds-dimension-padding-md,12px);align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px);min-height:var(--wp-ui-popup-empty-min-height);padding-inline:var(--wp-ui-popup-empty-padding-inline)}}@layer compositions{._3896dba36e8bf6f6__item-description,._48db068fa209168b__item-label{--_gcd-p-line-height:var(--_wp-ui-popup-item-text-line-height);line-height:var(--_wp-ui-popup-item-text-line-height)}.deaa5468b0962ef5__loading-spinner{height:var(--wpds-dimension-size-3xs,12px);width:var(--wpds-dimension-size-3xs,12px)}}}");
-	var item_popup_module_default$8 = {
-		"popup": "e917243bda44e28a__popup _069972d5e326bada__dropdown-motion",
-		"is-width-anchor": "a9e76ec65e0ccfa3__is-width-anchor",
-		"is-width-content": "_38ba4006800e9bff__is-width-content",
-		"is-width-available": "e0197581d7333713__is-width-available",
-		"is-width-sm": "_327e8c24c899a760__is-width-sm",
-		"is-width-md": "_1abe06e09e09860c__is-width-md",
-		"is-width-lg": "_06ee41ecb2671172__is-width-lg",
-		"fixed-width-presets": "_92b785a402a0adf6__fixed-width-presets",
-		"is-align-item-with-trigger": "f3219b25eca4b1b5__is-align-item-with-trigger",
-		"list-chrome": "_5b76e82d460f52ae__list-chrome",
-		"item-icon": "_37e006ad6970ba81__item-icon",
-		"list": "_73e7d476cc3bc0b9__list _5b76e82d460f52ae__list-chrome",
-		"list-scroller": "f6b66b03322f1ee1__list-scroller",
-		"group-label": "_02107fe2758a66a4__group-label",
-		"list-scrollable-container": "_50f8c7ab241bd882__list-scrollable-container f6b66b03322f1ee1__list-scroller",
-		"list-footer": "_627648031bbfdf7b__list-footer",
-		"group": "_18afc2fa990a5f5c__group",
-		"separator": "_79bcb3c92ca6fa7d__separator",
-		"item-layout": "_2cbce1c5b5adb1e9__item-layout",
-		"item": "_1dd78cbede6e35cd__item _2cbce1c5b5adb1e9__item-layout",
-		"is-size-small": "_2daa1b8a04feffd0__is-size-small",
-		"item-indicator-icon": "ae3474ebab641a04__item-indicator-icon",
-		"item-content": "aeb976f46feda2c9__item-content",
-		"item-text": "b1b7303021a6b12b__item-text",
-		"item-label": "_48db068fa209168b__item-label",
-		"item-description": "_3896dba36e8bf6f6__item-description",
-		"loading-indicator": "d4cb1f31e4f8c202__loading-indicator _2cbce1c5b5adb1e9__item-layout",
-		"status": "c1b9c01364ebfd4d__status",
-		"empty": "fb643bfb5fbbf8f1__empty",
-		"loading-spinner": "deaa5468b0962ef5__loading-spinner"
-	};
-	function getItemPopupWidthClassName(width = "anchor") {
-		switch (width) {
-			case "available": return item_popup_module_default$8["is-width-available"];
-			case "content": return item_popup_module_default$8["is-width-content"];
-			case "lg": return item_popup_module_default$8["is-width-lg"];
-			case "md": return item_popup_module_default$8["is-width-md"];
-			case "sm": return item_popup_module_default$8["is-width-sm"];
-			case "anchor": return item_popup_module_default$8["is-width-anchor"];
-			default: return false;
-		}
-	}
-
-// packages/ui/build-module/utils/wp-compat-overlay-slot.mjs
-	const STYLE_HASH_ATTRIBUTE$16 = "data-wp-hash";
-	/**
-	* Returns the shared style runtime registry.
-	*
-	* The registry is stored on `globalThis` so separately bundled copies of this
-	* package can coordinate through the same document and style maps.
-	*
-	* @return The shared runtime registry.
-	*/
-	function getRuntime$16() {
-		const globalScope = globalThis;
-		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
-		globalScope.__wpStyleRuntime = {
-			documents: /* @__PURE__ */ new Map(),
-			styles: /* @__PURE__ */ new Map(),
-			injectedStyles: /* @__PURE__ */ new WeakMap()
-		};
-		if (typeof document !== "undefined") registerDocument$16(document);
-		return globalScope.__wpStyleRuntime;
-	}
-	/**
-	* Checks whether a document already contains a style tag for a hash.
-	*
-	* @param targetDocument Document to inspect.
-	* @param hash           Stable hash for the transformed CSS.
-	*
-	* @return Whether the style hash already exists in the document.
-	*/
-	function documentContainsStyleHash$16(targetDocument, hash) {
-		if (!targetDocument.head) return false;
-		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$16}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$16) === hash) return true;
-		return false;
-	}
-	/**
-	* Injects a registered style into a document, unless that document already
-	* contains a style tag for the same hash.
-	*
-	* @param targetDocument Document to inject the style into.
-	* @param hash           Stable hash for the transformed CSS.
-	* @param css            CSS text to inject.
-	*/
-	function injectStyle$16(targetDocument, hash, css) {
-		if (!targetDocument.head) return;
-		const runtime = getRuntime$16();
-		let injectedStyles = runtime.injectedStyles.get(targetDocument);
-		if (!injectedStyles) {
-			injectedStyles = /* @__PURE__ */ new Set();
-			runtime.injectedStyles.set(targetDocument, injectedStyles);
-		}
-		if (injectedStyles.has(hash)) return;
-		if (documentContainsStyleHash$16(targetDocument, hash)) {
-			injectedStyles.add(hash);
-			return;
-		}
-		const style = targetDocument.createElement("style");
-		style.setAttribute(STYLE_HASH_ATTRIBUTE$16, hash);
-		style.appendChild(targetDocument.createTextNode(css));
-		targetDocument.head.appendChild(style);
-		injectedStyles.add(hash);
-	}
-	/**
-	* Registers a document as a style injection target.
-	*
-	* Existing registered styles are replayed into the document immediately.
-	* Documents are reference-counted so multiple providers can safely register the
-	* same document without one cleanup removing it while another registration is
-	* still active.
-	*
-	* @param targetDocument Document to receive registered styles.
-	* @return Cleanup function that unregisters this document registration.
-	*/
-	function registerDocument$16(targetDocument) {
-		const runtime = getRuntime$16();
-		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
-		for (const [hash, css] of runtime.styles) injectStyle$16(targetDocument, hash, css);
-		return () => {
-			const count = runtime.documents.get(targetDocument);
-			if (count === void 0) return;
-			if (count <= 1) {
-				runtime.documents.delete(targetDocument);
-				return;
-			}
-			runtime.documents.set(targetDocument, count - 1);
-		};
-	}
-	/**
-	* Registers a style and injects it into all registered documents.
-	*
-	* The hash is used as the deduplication key, so calling this repeatedly with
-	* the same hash will not add duplicate style tags to a document.
-	* Registered styles are retained for the lifetime of the page so they can be
-	* replayed into documents that are registered later.
-	*
-	* @param hash Stable hash for the transformed CSS.
-	* @param css  CSS text to inject.
-	*/
-	function registerStyle$16(hash, css) {
-		const runtime = getRuntime$16();
-		runtime.styles.set(hash, css);
-		for (const targetDocument of runtime.documents.keys()) injectStyle$16(targetDocument, hash, css);
-	}
-	registerStyle$16("40df669685", "._9e7887c25dedb459__slot{inset:0;isolation:isolate;pointer-events:none;position:fixed;z-index:1000000003}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._9e7887c25dedb459__slot>*{pointer-events:auto}}}");
-	var wp_compat_overlay_slot_module_default = { "slot": "_9e7887c25dedb459__slot" };
-	/**
-	* Marker attribute on the compat overlay slot element.
-	*/
-	const WP_COMPAT_OVERLAY_SLOT_ATTRIBUTE = "data-wp-compat-overlay-slot";
-	function resolveOwnerDocument() {
-		return typeof document === "undefined" ? null : document;
-	}
-	function isInWordPressEnvironment() {
-		let topWp;
-		try {
-			topWp = window.top?.wp;
-		} catch {}
-		const wp = topWp ?? window.wp;
-		return typeof wp?.components === "object" && wp.components !== null;
-	}
-	let cachedSlot = null;
-	function ensureSlotIsAccessible(element) {
-		element.setAttribute("aria-hidden", "false");
-		return element;
-	}
-	function createSlot(ownerDocument) {
-		const element = ownerDocument.createElement("div");
-		element.setAttribute(WP_COMPAT_OVERLAY_SLOT_ATTRIBUTE, "");
-		if (wp_compat_overlay_slot_module_default.slot) element.classList.add(wp_compat_overlay_slot_module_default.slot);
-		ownerDocument.body.appendChild(element);
-		return element;
-	}
-	/**
-	* Returns the body-level compat overlay slot when the runtime opts in,
-	* lazily creating it on first call. Returns `undefined` otherwise — so the
-	* return value can be forwarded straight to a `container` prop, leaving the
-	* default portal container in effect.
-	*
-	* Two opt-in paths:
-	*
-	* - Auto-detected when `window.wp.components` is on the global — the
-	*   typical script-loader setup for WordPress plugins and admin screens.
-	* - Explicit, via `useEnableWpCompatOverlaySlot()` — for hosts that bundle
-	*   `@wordpress/components` (or only `@wordpress/ui`) directly rather than
-	*   relying on the global.
-	*
-	* The slot is a single `<div data-wp-compat-overlay-slot>` appended to the
-	* local document's body. Subsequent calls return the same element; if it's
-	* been removed it's recreated, and a slot created by another
-	* `@wordpress/ui` instance in the same document is adopted rather than
-	* duplicated.
-	*/
-	function getWpCompatOverlaySlot() {
-		if (typeof window === "undefined") return;
-		if (!isInWordPressEnvironment() && window.__wpUiCompatOverlaySlotEnabled !== true) return;
-		const ownerDocument = resolveOwnerDocument();
-		if (!ownerDocument || !ownerDocument.body) return;
-		if (cachedSlot && cachedSlot.ownerDocument === ownerDocument && cachedSlot.isConnected) return ensureSlotIsAccessible(cachedSlot);
-		const existing = ownerDocument.querySelector(`[${WP_COMPAT_OVERLAY_SLOT_ATTRIBUTE}]`);
-		if (existing instanceof HTMLDivElement) {
-			cachedSlot = ensureSlotIsAccessible(existing);
-			return cachedSlot;
-		}
-		if (cachedSlot?.isConnected) cachedSlot.remove();
-		cachedSlot = ensureSlotIsAccessible(createSlot(ownerDocument));
-		return cachedSlot;
-	}
-
-// packages/ui/build-module/form/primitives/constants.mjs
-/**
-	* Shared positioning defaults for item-list popups, e.g. Select, Combobox,
-	* or Autocomplete.
-	*/
-	const ITEM_POPUP_POSITIONER_PROPS = {
-		align: "start",
-		sideOffset: 8,
-		collisionPadding: 12
-	};
-
-// packages/ui/build-module/utils/direction-provider.mjs
-/**
-	* Provides WordPress's text direction to Base UI components.
-	*/
-	function DirectionProvider({ children }) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(DirectionProvider$1, {
-			direction: (0, _wordpress_i18n.isRTL)() ? "rtl" : "ltr",
-			children
-		});
-	}
-
-// packages/ui/build-module/stack/stack.mjs
-	const STYLE_HASH_ATTRIBUTE$15 = "data-wp-hash";
-	/**
-	* Returns the shared style runtime registry.
-	*
-	* The registry is stored on `globalThis` so separately bundled copies of this
-	* package can coordinate through the same document and style maps.
-	*
-	* @return The shared runtime registry.
-	*/
-	function getRuntime$15() {
-		const globalScope = globalThis;
-		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
-		globalScope.__wpStyleRuntime = {
-			documents: /* @__PURE__ */ new Map(),
-			styles: /* @__PURE__ */ new Map(),
-			injectedStyles: /* @__PURE__ */ new WeakMap()
-		};
-		if (typeof document !== "undefined") registerDocument$15(document);
-		return globalScope.__wpStyleRuntime;
-	}
-	/**
-	* Checks whether a document already contains a style tag for a hash.
-	*
-	* @param targetDocument Document to inspect.
-	* @param hash           Stable hash for the transformed CSS.
-	*
-	* @return Whether the style hash already exists in the document.
-	*/
-	function documentContainsStyleHash$15(targetDocument, hash) {
-		if (!targetDocument.head) return false;
-		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$15}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$15) === hash) return true;
-		return false;
-	}
-	/**
-	* Injects a registered style into a document, unless that document already
-	* contains a style tag for the same hash.
-	*
-	* @param targetDocument Document to inject the style into.
-	* @param hash           Stable hash for the transformed CSS.
-	* @param css            CSS text to inject.
-	*/
-	function injectStyle$15(targetDocument, hash, css) {
-		if (!targetDocument.head) return;
-		const runtime = getRuntime$15();
-		let injectedStyles = runtime.injectedStyles.get(targetDocument);
-		if (!injectedStyles) {
-			injectedStyles = /* @__PURE__ */ new Set();
-			runtime.injectedStyles.set(targetDocument, injectedStyles);
-		}
-		if (injectedStyles.has(hash)) return;
-		if (documentContainsStyleHash$15(targetDocument, hash)) {
-			injectedStyles.add(hash);
-			return;
-		}
-		const style = targetDocument.createElement("style");
-		style.setAttribute(STYLE_HASH_ATTRIBUTE$15, hash);
-		style.appendChild(targetDocument.createTextNode(css));
-		targetDocument.head.appendChild(style);
-		injectedStyles.add(hash);
-	}
-	/**
-	* Registers a document as a style injection target.
-	*
-	* Existing registered styles are replayed into the document immediately.
-	* Documents are reference-counted so multiple providers can safely register the
-	* same document without one cleanup removing it while another registration is
-	* still active.
-	*
-	* @param targetDocument Document to receive registered styles.
-	* @return Cleanup function that unregisters this document registration.
-	*/
-	function registerDocument$15(targetDocument) {
-		const runtime = getRuntime$15();
-		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
-		for (const [hash, css] of runtime.styles) injectStyle$15(targetDocument, hash, css);
-		return () => {
-			const count = runtime.documents.get(targetDocument);
-			if (count === void 0) return;
-			if (count <= 1) {
-				runtime.documents.delete(targetDocument);
-				return;
-			}
-			runtime.documents.set(targetDocument, count - 1);
-		};
-	}
-	/**
-	* Registers a style and injects it into all registered documents.
-	*
-	* The hash is used as the deduplication key, so calling this repeatedly with
-	* the same hash will not add duplicate style tags to a document.
-	* Registered styles are retained for the lifetime of the page so they can be
-	* replayed into documents that are registered later.
-	*
-	* @param hash Stable hash for the transformed CSS.
-	* @param css  CSS text to inject.
-	*/
-	function registerStyle$15(hash, css) {
-		const runtime = getRuntime$15();
-		runtime.styles.set(hash, css);
-		for (const targetDocument of runtime.documents.keys()) injectStyle$15(targetDocument, hash, css);
-	}
-	registerStyle$15("67591fa198", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._8e8e79c1a2eec43b__stack{display:flex}}}");
-	var style_module_default$4 = { "stack": "_8e8e79c1a2eec43b__stack" };
-	const gapTokens = {
-		xs: "var(--wpds-dimension-gap-xs, 4px)",
-		sm: "var(--wpds-dimension-gap-sm, 8px)",
-		md: "var(--wpds-dimension-gap-md, 12px)",
-		lg: "var(--wpds-dimension-gap-lg, 16px)",
-		xl: "var(--wpds-dimension-gap-xl, 24px)",
-		"2xl": "var(--wpds-dimension-gap-2xl, 32px)",
-		"3xl": "var(--wpds-dimension-gap-3xl, 40px)"
-	};
-	/**
-	* A flexible layout component using CSS Flexbox for consistent spacing and alignment.
-	* Built on design tokens for predictable spacing values.
-	*/
-	const Stack = (0, _wordpress_element.forwardRef)(function UnforwardedStack({ direction, gap, align, justify, wrap, render, ...props }, ref) {
-		const style = {
-			gap: gap && gapTokens[gap],
-			alignItems: align,
-			justifyContent: justify,
-			flexDirection: direction,
-			flexWrap: wrap
-		};
-		return useRender({
-			render,
-			ref,
-			props: mergeProps(props, {
-				style,
-				className: style_module_default$4.stack
-			})
-		});
-	});
-
-// packages/ui/build-module/form/primitives/input-layout/input-layout.mjs
-	const STYLE_HASH_ATTRIBUTE$14 = "data-wp-hash";
-	/**
-	* Returns the shared style runtime registry.
-	*
-	* The registry is stored on `globalThis` so separately bundled copies of this
-	* package can coordinate through the same document and style maps.
-	*
-	* @return The shared runtime registry.
-	*/
-	function getRuntime$14() {
-		const globalScope = globalThis;
-		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
-		globalScope.__wpStyleRuntime = {
-			documents: /* @__PURE__ */ new Map(),
-			styles: /* @__PURE__ */ new Map(),
-			injectedStyles: /* @__PURE__ */ new WeakMap()
-		};
-		if (typeof document !== "undefined") registerDocument$14(document);
-		return globalScope.__wpStyleRuntime;
-	}
-	/**
-	* Checks whether a document already contains a style tag for a hash.
-	*
-	* @param targetDocument Document to inspect.
-	* @param hash           Stable hash for the transformed CSS.
-	*
-	* @return Whether the style hash already exists in the document.
-	*/
-	function documentContainsStyleHash$14(targetDocument, hash) {
-		if (!targetDocument.head) return false;
-		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$14}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$14) === hash) return true;
-		return false;
-	}
-	/**
-	* Injects a registered style into a document, unless that document already
-	* contains a style tag for the same hash.
-	*
-	* @param targetDocument Document to inject the style into.
-	* @param hash           Stable hash for the transformed CSS.
-	* @param css            CSS text to inject.
-	*/
-	function injectStyle$14(targetDocument, hash, css) {
-		if (!targetDocument.head) return;
-		const runtime = getRuntime$14();
-		let injectedStyles = runtime.injectedStyles.get(targetDocument);
-		if (!injectedStyles) {
-			injectedStyles = /* @__PURE__ */ new Set();
-			runtime.injectedStyles.set(targetDocument, injectedStyles);
-		}
-		if (injectedStyles.has(hash)) return;
-		if (documentContainsStyleHash$14(targetDocument, hash)) {
-			injectedStyles.add(hash);
-			return;
-		}
-		const style = targetDocument.createElement("style");
-		style.setAttribute(STYLE_HASH_ATTRIBUTE$14, hash);
-		style.appendChild(targetDocument.createTextNode(css));
-		targetDocument.head.appendChild(style);
-		injectedStyles.add(hash);
-	}
-	/**
-	* Registers a document as a style injection target.
-	*
-	* Existing registered styles are replayed into the document immediately.
-	* Documents are reference-counted so multiple providers can safely register the
-	* same document without one cleanup removing it while another registration is
-	* still active.
-	*
-	* @param targetDocument Document to receive registered styles.
-	* @return Cleanup function that unregisters this document registration.
-	*/
-	function registerDocument$14(targetDocument) {
-		const runtime = getRuntime$14();
-		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
-		for (const [hash, css] of runtime.styles) injectStyle$14(targetDocument, hash, css);
-		return () => {
-			const count = runtime.documents.get(targetDocument);
-			if (count === void 0) return;
-			if (count <= 1) {
-				runtime.documents.delete(targetDocument);
-				return;
-			}
-			runtime.documents.set(targetDocument, count - 1);
-		};
-	}
-	/**
-	* Registers a style and injects it into all registered documents.
-	*
-	* The hash is used as the deduplication key, so calling this repeatedly with
-	* the same hash will not add duplicate style tags to a document.
-	* Registered styles are retained for the lifetime of the page so they can be
-	* replayed into documents that are registered later.
-	*
-	* @param hash Stable hash for the transformed CSS.
-	* @param css  CSS text to inject.
-	*/
-	function registerStyle$14(hash, css) {
-		const runtime = getRuntime$14();
-		runtime.styles.set(hash, css);
-		for (const targetDocument of runtime.documents.keys()) injectStyle$14(targetDocument, hash, css);
-	}
-	registerStyle$14("b92a7a208a", ".b09f93ca9db3975d__button{box-sizing:var(--_gcd-button-box-sizing,border-box);font-family:var(--_gcd-button-font-family,inherit);font-size:var(--_gcd-button-font-size,inherit);font-weight:var(--_gcd-button-font-weight,inherit)}._3b1f4d7ae484fd26__input{box-sizing:var(--_gcd-input-box-sizing,border-box);font-family:var(--_gcd-input-font-family,inherit);font-size:var(--_gcd-input-font-size,inherit);font-weight:var(--_gcd-input-font-weight,inherit);margin:var(--_gcd-input-margin,0);&::placeholder{color:var(--_gcd-input-placeholder-color,var(--wpds-color-foreground-interactive-neutral-weak,#6e6e6e))}&:is(textarea,[type=text],[type=password],[type=color],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){background-color:var(--_gcd-input-background-color,transparent);border:var(--_gcd-input-border,none);border-radius:var(--_gcd-input-border-radius,0);box-shadow:var(--_gcd-input-box-shadow,0 0 0 transparent);color:var(--_gcd-input-color,var(--wpds-color-foreground-interactive-neutral,#1e1e1e));&:focus{border-color:var(--_gcd-input-border-color-focus,var(--wp-admin-theme-color));box-shadow:var(--_gcd-input-box-shadow-focus,none);outline:var(--_gcd-input-outline-focus,none)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);border-color:var(--_gcd-input-border-color-disabled,transparent);box-shadow:var(--_gcd-input-box-shadow-disabled,none);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}&:is(textarea,[type=text],[type=password],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){line-height:var(--_gcd-input-line-height,inherit);min-height:var(--_gcd-input-min-height,auto);padding:var(--_gcd-input-padding,0)}&:is(input):not([type]){&[readonly]{background-color:var(--_gcd-input-background-color,transparent)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}}.fb17c95f73a15f65__textarea{box-sizing:var(--_gcd-textarea-box-sizing,border-box);overflow:var(--_gcd-textarea-overflow,auto);resize:var(--_gcd-textarea-resize,block)}@property --_gcd-div-outline{syntax:\"*\";inherits:false}@property --_gcd-a-outline{syntax:\"*\";inherits:false}._9accb800c6690ecb__div{outline:var(--_gcd-div-outline,0 solid transparent)}p._34eaa4d831dd080e__p{font-size:var(--_gcd-p-font-size,13px);line-height:var(--_gcd-p-line-height,1.5);margin:var(--_gcd-p-margin,0)}:is(h1,h2,h3,h4,h5,h6)._582c55aabf0291c9__heading{color:var(--_gcd-heading-color,var(--wpds-color-foreground-content-neutral,#1e1e1e));font-size:var(--_gcd-heading-font-size,inherit);font-weight:var(--_gcd-heading-font-weight,var(--wpds-typography-font-weight-emphasis,600));margin:var(--_gcd-heading-margin,0)}.ff54babdded157be__a,.ff54babdded157be__a:is(:hover,:focus,:active){border-radius:var(--_gcd-a-border-radius,0);box-shadow:var(--_gcd-a-box-shadow,none);color:var(--_gcd-a-color,inherit);outline:var(--_gcd-a-outline,0 solid transparent);transition:var(--_gcd-a-transition,none)}.a975f2dfdaa36915__ol{list-style:var(--_gcd-ol-list-style,none);margin:var(--_gcd-ol-margin,0);padding-block:var(--_gcd-ol-padding-block,0);padding-inline:var(--_gcd-ol-padding-inline,0)}.b653a0298d3bb01d__li{margin:var(--_gcd-li-margin,0)}[role=treeitem] span.af98d421cd1131bd__span[aria-hidden]{display:var(--_gcd-span-display,inline);font-family:var(--_gcd-span-font-family,inherit);font-size:var(--_gcd-span-font-size,inherit);line-height:var(--_gcd-span-line-height,1);pointer-events:var(--_gcd-span-pointer-events,auto);position:var(--_gcd-span-position,static)}");
-	var global_css_defense_module_default$2 = {
-		"button": "b09f93ca9db3975d__button",
-		"input": "_3b1f4d7ae484fd26__input",
-		"textarea": "fb17c95f73a15f65__textarea",
-		"div": "_9accb800c6690ecb__div",
-		"p": "_34eaa4d831dd080e__p",
-		"heading": "_582c55aabf0291c9__heading",
-		"a": "ff54babdded157be__a",
-		"ol": "a975f2dfdaa36915__ol",
-		"li": "b653a0298d3bb01d__li",
-		"span": "af98d421cd1131bd__span"
-	};
-	registerStyle$14("37477070fb", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.ccc29f9575c4c758__box-sizing{box-sizing:border-box;*,:after,:before{box-sizing:inherit}}}}");
-	var resets_module_default$3 = { "box-sizing": "ccc29f9575c4c758__box-sizing" };
-	registerStyle$14("c662235987", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._48fbc68a74243871__input-layout{--wp-ui-input-layout-padding-inline:var(--wpds-dimension-padding-md,12px);background-color:var(--wpds-color-background-interactive-neutral,var(--wpds-color-background-surface-neutral-strong,#fff));border-color:var(--wpds-color-stroke-interactive-neutral,#8b8b8b);border-radius:var(--wpds-border-radius-sm,2px);border-style:solid;border-width:var(--wpds-border-width-xs,1px);color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);height:var(--wpds-dimension-size-lg,40px);line-height:1;&._98fe6d5d229e3fc6__is-size-compact{height:var(--wpds-dimension-size-md,32px)}&._7ec63ef80f382b5f__is-size-small,&._98fe6d5d229e3fc6__is-size-compact{--wp-ui-input-layout-padding-inline:var(--wpds-dimension-padding-sm,8px)}&._7ec63ef80f382b5f__is-size-small{height:var(--wpds-dimension-size-sm,24px)}&._6c811b09944e3510__is-disabled,&:has([data-can-disable-input-layout][data-disabled]){color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b);@media (forced-colors:active){color:GrayText}&:not(._1785ce7f2f759411__is-borderless){background-color:var(--wpds-color-background-interactive-neutral-disabled,var(--wpds-color-background-surface-neutral-strong,#fff));border-color:var(--wpds-color-stroke-interactive-neutral-disabled,#dbdbdb);@media (forced-colors:active){border-bottom-color:GrayText;border-left-color:GrayText;border-right-color:GrayText;border-top-color:GrayText}}}&._1785ce7f2f759411__is-borderless{background-color:var(--wpds-color-background-interactive-neutral-weak,#0000);border-color:transparent}&:has(._1e94181ceea6b87d__input-layout-slot:focus-within){--_gcd-div-outline:none;outline:none}&:hover:not(._6c811b09944e3510__is-disabled,:has([data-can-disable-input-layout][data-disabled]),._1785ce7f2f759411__is-borderless){background-color:var(--wpds-color-background-interactive-neutral-active,var(--wpds-color-background-surface-neutral-strong,#fff));border-color:var(--wpds-color-stroke-interactive-neutral-active,#6c6c6c)}&:has(:invalid[data-validity-visible]){--focus-color:var(--wpds-color-stroke-interactive-error,#cc1818);border-color:var(--wpds-color-stroke-interactive-error,#cc1818);&:hover{border-color:var(--wpds-color-stroke-interactive-error-active,#9c0000)}}}._050e6882d425eb60__slot-wrapper{display:contents}._1e94181ceea6b87d__input-layout-slot{align-items:center;display:flex;flex-shrink:0;&._7f86ce740a2ef7aa__is-padding-minimal{--wp-ui-input-layout-prefix-padding-start:calc(var(--wp-ui-input-layout-padding-inline) - var(--wpds-dimension-padding-xs, 4px));--wp-ui-input-layout-suffix-padding-end:calc(var(--wp-ui-input-layout-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}[data-slot-type=prefix] &{padding-inline-start:var(--wp-ui-input-layout-prefix-padding-start,var(--wp-ui-input-layout-padding-inline))}[data-slot-type=suffix] &{padding-inline-end:var(--wp-ui-input-layout-suffix-padding-end,var(--wp-ui-input-layout-padding-inline))}}}}");
-	var style_module_default$3 = {
-		"input-layout": "_48fbc68a74243871__input-layout",
-		"is-size-compact": "_98fe6d5d229e3fc6__is-size-compact",
-		"is-size-small": "_7ec63ef80f382b5f__is-size-small",
-		"is-disabled": "_6c811b09944e3510__is-disabled",
-		"is-borderless": "_1785ce7f2f759411__is-borderless",
-		"input-layout-slot": "_1e94181ceea6b87d__input-layout-slot",
-		"slot-wrapper": "_050e6882d425eb60__slot-wrapper",
-		"is-padding-minimal": "_7f86ce740a2ef7aa__is-padding-minimal"
-	};
-	/**
-	* A low-level component that handles the visual layout of an input-like field,
-	* including disabled states and standard prefix/suffix slots.
-	*/
-	const InputLayout$1 = (0, _wordpress_element.forwardRef)(function UnforwardedInputLayout({ className, children, visuallyDisabled, size = "default", isBorderless, prefix, suffix, ...restProps }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)("div", {
-			ref,
-			className: clsx(global_css_defense_module_default$2.div, resets_module_default$3["box-sizing"], style_module_default$3["input-layout"], style_module_default$3[`is-size-${size}`], visuallyDisabled && style_module_default$3["is-disabled"], isBorderless && style_module_default$3["is-borderless"], className),
-			...restProps,
-			children: [
-				_wordpress_element.Children.count(prefix) > 0 && /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
-					className: style_module_default$3["slot-wrapper"],
-					"data-slot-type": "prefix",
-					children: prefix
-				}),
-				children,
-				_wordpress_element.Children.count(suffix) > 0 && /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
-					className: style_module_default$3["slot-wrapper"],
-					"data-slot-type": "suffix",
-					children: suffix
-				})
-			]
-		});
-	});
-
-// packages/ui/build-module/form/primitives/input-layout/slot.mjs
-	const STYLE_HASH_ATTRIBUTE$13 = "data-wp-hash";
-	/**
-	* Returns the shared style runtime registry.
-	*
-	* The registry is stored on `globalThis` so separately bundled copies of this
-	* package can coordinate through the same document and style maps.
-	*
-	* @return The shared runtime registry.
-	*/
-	function getRuntime$13() {
-		const globalScope = globalThis;
-		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
-		globalScope.__wpStyleRuntime = {
-			documents: /* @__PURE__ */ new Map(),
-			styles: /* @__PURE__ */ new Map(),
-			injectedStyles: /* @__PURE__ */ new WeakMap()
-		};
-		if (typeof document !== "undefined") registerDocument$13(document);
-		return globalScope.__wpStyleRuntime;
-	}
-	/**
-	* Checks whether a document already contains a style tag for a hash.
-	*
-	* @param targetDocument Document to inspect.
-	* @param hash           Stable hash for the transformed CSS.
-	*
-	* @return Whether the style hash already exists in the document.
-	*/
-	function documentContainsStyleHash$13(targetDocument, hash) {
-		if (!targetDocument.head) return false;
-		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$13}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$13) === hash) return true;
-		return false;
-	}
-	/**
-	* Injects a registered style into a document, unless that document already
-	* contains a style tag for the same hash.
-	*
-	* @param targetDocument Document to inject the style into.
-	* @param hash           Stable hash for the transformed CSS.
-	* @param css            CSS text to inject.
-	*/
-	function injectStyle$13(targetDocument, hash, css) {
-		if (!targetDocument.head) return;
-		const runtime = getRuntime$13();
-		let injectedStyles = runtime.injectedStyles.get(targetDocument);
-		if (!injectedStyles) {
-			injectedStyles = /* @__PURE__ */ new Set();
-			runtime.injectedStyles.set(targetDocument, injectedStyles);
-		}
-		if (injectedStyles.has(hash)) return;
-		if (documentContainsStyleHash$13(targetDocument, hash)) {
-			injectedStyles.add(hash);
-			return;
-		}
-		const style = targetDocument.createElement("style");
-		style.setAttribute(STYLE_HASH_ATTRIBUTE$13, hash);
-		style.appendChild(targetDocument.createTextNode(css));
-		targetDocument.head.appendChild(style);
-		injectedStyles.add(hash);
-	}
-	/**
-	* Registers a document as a style injection target.
-	*
-	* Existing registered styles are replayed into the document immediately.
-	* Documents are reference-counted so multiple providers can safely register the
-	* same document without one cleanup removing it while another registration is
-	* still active.
-	*
-	* @param targetDocument Document to receive registered styles.
-	* @return Cleanup function that unregisters this document registration.
-	*/
-	function registerDocument$13(targetDocument) {
-		const runtime = getRuntime$13();
-		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
-		for (const [hash, css] of runtime.styles) injectStyle$13(targetDocument, hash, css);
-		return () => {
-			const count = runtime.documents.get(targetDocument);
-			if (count === void 0) return;
-			if (count <= 1) {
-				runtime.documents.delete(targetDocument);
-				return;
-			}
-			runtime.documents.set(targetDocument, count - 1);
-		};
-	}
-	/**
-	* Registers a style and injects it into all registered documents.
-	*
-	* The hash is used as the deduplication key, so calling this repeatedly with
-	* the same hash will not add duplicate style tags to a document.
-	* Registered styles are retained for the lifetime of the page so they can be
-	* replayed into documents that are registered later.
-	*
-	* @param hash Stable hash for the transformed CSS.
-	* @param css  CSS text to inject.
-	*/
-	function registerStyle$13(hash, css) {
-		const runtime = getRuntime$13();
-		runtime.styles.set(hash, css);
-		for (const targetDocument of runtime.documents.keys()) injectStyle$13(targetDocument, hash, css);
-	}
-	registerStyle$13("c662235987", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._48fbc68a74243871__input-layout{--wp-ui-input-layout-padding-inline:var(--wpds-dimension-padding-md,12px);background-color:var(--wpds-color-background-interactive-neutral,var(--wpds-color-background-surface-neutral-strong,#fff));border-color:var(--wpds-color-stroke-interactive-neutral,#8b8b8b);border-radius:var(--wpds-border-radius-sm,2px);border-style:solid;border-width:var(--wpds-border-width-xs,1px);color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);height:var(--wpds-dimension-size-lg,40px);line-height:1;&._98fe6d5d229e3fc6__is-size-compact{height:var(--wpds-dimension-size-md,32px)}&._7ec63ef80f382b5f__is-size-small,&._98fe6d5d229e3fc6__is-size-compact{--wp-ui-input-layout-padding-inline:var(--wpds-dimension-padding-sm,8px)}&._7ec63ef80f382b5f__is-size-small{height:var(--wpds-dimension-size-sm,24px)}&._6c811b09944e3510__is-disabled,&:has([data-can-disable-input-layout][data-disabled]){color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b);@media (forced-colors:active){color:GrayText}&:not(._1785ce7f2f759411__is-borderless){background-color:var(--wpds-color-background-interactive-neutral-disabled,var(--wpds-color-background-surface-neutral-strong,#fff));border-color:var(--wpds-color-stroke-interactive-neutral-disabled,#dbdbdb);@media (forced-colors:active){border-bottom-color:GrayText;border-left-color:GrayText;border-right-color:GrayText;border-top-color:GrayText}}}&._1785ce7f2f759411__is-borderless{background-color:var(--wpds-color-background-interactive-neutral-weak,#0000);border-color:transparent}&:has(._1e94181ceea6b87d__input-layout-slot:focus-within){--_gcd-div-outline:none;outline:none}&:hover:not(._6c811b09944e3510__is-disabled,:has([data-can-disable-input-layout][data-disabled]),._1785ce7f2f759411__is-borderless){background-color:var(--wpds-color-background-interactive-neutral-active,var(--wpds-color-background-surface-neutral-strong,#fff));border-color:var(--wpds-color-stroke-interactive-neutral-active,#6c6c6c)}&:has(:invalid[data-validity-visible]){--focus-color:var(--wpds-color-stroke-interactive-error,#cc1818);border-color:var(--wpds-color-stroke-interactive-error,#cc1818);&:hover{border-color:var(--wpds-color-stroke-interactive-error-active,#9c0000)}}}._050e6882d425eb60__slot-wrapper{display:contents}._1e94181ceea6b87d__input-layout-slot{align-items:center;display:flex;flex-shrink:0;&._7f86ce740a2ef7aa__is-padding-minimal{--wp-ui-input-layout-prefix-padding-start:calc(var(--wp-ui-input-layout-padding-inline) - var(--wpds-dimension-padding-xs, 4px));--wp-ui-input-layout-suffix-padding-end:calc(var(--wp-ui-input-layout-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}[data-slot-type=prefix] &{padding-inline-start:var(--wp-ui-input-layout-prefix-padding-start,var(--wp-ui-input-layout-padding-inline))}[data-slot-type=suffix] &{padding-inline-end:var(--wp-ui-input-layout-suffix-padding-end,var(--wp-ui-input-layout-padding-inline))}}}}");
-	var style_module_default$2 = {
-		"input-layout": "_48fbc68a74243871__input-layout",
-		"is-size-compact": "_98fe6d5d229e3fc6__is-size-compact",
-		"is-size-small": "_7ec63ef80f382b5f__is-size-small",
-		"is-disabled": "_6c811b09944e3510__is-disabled",
-		"is-borderless": "_1785ce7f2f759411__is-borderless",
-		"input-layout-slot": "_1e94181ceea6b87d__input-layout-slot",
-		"slot-wrapper": "_050e6882d425eb60__slot-wrapper",
-		"is-padding-minimal": "_7f86ce740a2ef7aa__is-padding-minimal"
-	};
-	/**
-	* A layout helper to add paddings in a prefix or suffix.
-	*/
-	const InputLayoutSlot = (0, _wordpress_element.forwardRef)(function UnforwardedInputLayoutSlot({ padding = "default", className, ...restProps }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
-			ref,
-			className: clsx(style_module_default$2["input-layout-slot"], style_module_default$2[`is-padding-${padding}`], className),
-			...restProps
-		});
-	});
-	InputLayoutSlot.displayName = "InputLayout.Slot";
-
-// packages/ui/build-module/form/primitives/input-layout/index.mjs
-/**
-	* A low-level component that handles the visual layout of an input-like field,
-	* including disabled states and standard prefix/suffix slots.
-	*/
-	const InputLayout = Object.assign(InputLayout$1, { Slot: InputLayoutSlot });
-
-// packages/ui/build-module/form/primitives/field/root.mjs
-	const STYLE_HASH_ATTRIBUTE$12 = "data-wp-hash";
-	/**
-	* Returns the shared style runtime registry.
-	*
-	* The registry is stored on `globalThis` so separately bundled copies of this
-	* package can coordinate through the same document and style maps.
-	*
-	* @return The shared runtime registry.
-	*/
-	function getRuntime$12() {
-		const globalScope = globalThis;
-		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
-		globalScope.__wpStyleRuntime = {
-			documents: /* @__PURE__ */ new Map(),
-			styles: /* @__PURE__ */ new Map(),
-			injectedStyles: /* @__PURE__ */ new WeakMap()
-		};
-		if (typeof document !== "undefined") registerDocument$12(document);
-		return globalScope.__wpStyleRuntime;
-	}
-	/**
-	* Checks whether a document already contains a style tag for a hash.
-	*
-	* @param targetDocument Document to inspect.
-	* @param hash           Stable hash for the transformed CSS.
-	*
-	* @return Whether the style hash already exists in the document.
-	*/
-	function documentContainsStyleHash$12(targetDocument, hash) {
-		if (!targetDocument.head) return false;
-		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$12}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$12) === hash) return true;
-		return false;
-	}
-	/**
-	* Injects a registered style into a document, unless that document already
-	* contains a style tag for the same hash.
-	*
-	* @param targetDocument Document to inject the style into.
-	* @param hash           Stable hash for the transformed CSS.
-	* @param css            CSS text to inject.
-	*/
-	function injectStyle$12(targetDocument, hash, css) {
-		if (!targetDocument.head) return;
-		const runtime = getRuntime$12();
-		let injectedStyles = runtime.injectedStyles.get(targetDocument);
-		if (!injectedStyles) {
-			injectedStyles = /* @__PURE__ */ new Set();
-			runtime.injectedStyles.set(targetDocument, injectedStyles);
-		}
-		if (injectedStyles.has(hash)) return;
-		if (documentContainsStyleHash$12(targetDocument, hash)) {
-			injectedStyles.add(hash);
-			return;
-		}
-		const style = targetDocument.createElement("style");
-		style.setAttribute(STYLE_HASH_ATTRIBUTE$12, hash);
-		style.appendChild(targetDocument.createTextNode(css));
-		targetDocument.head.appendChild(style);
-		injectedStyles.add(hash);
-	}
-	/**
-	* Registers a document as a style injection target.
-	*
-	* Existing registered styles are replayed into the document immediately.
-	* Documents are reference-counted so multiple providers can safely register the
-	* same document without one cleanup removing it while another registration is
-	* still active.
-	*
-	* @param targetDocument Document to receive registered styles.
-	* @return Cleanup function that unregisters this document registration.
-	*/
-	function registerDocument$12(targetDocument) {
-		const runtime = getRuntime$12();
-		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
-		for (const [hash, css] of runtime.styles) injectStyle$12(targetDocument, hash, css);
-		return () => {
-			const count = runtime.documents.get(targetDocument);
-			if (count === void 0) return;
-			if (count <= 1) {
-				runtime.documents.delete(targetDocument);
-				return;
-			}
-			runtime.documents.set(targetDocument, count - 1);
-		};
-	}
-	/**
-	* Registers a style and injects it into all registered documents.
-	*
-	* The hash is used as the deduplication key, so calling this repeatedly with
-	* the same hash will not add duplicate style tags to a document.
-	* Registered styles are retained for the lifetime of the page so they can be
-	* replayed into documents that are registered later.
-	*
-	* @param hash Stable hash for the transformed CSS.
-	* @param css  CSS text to inject.
-	*/
-	function registerStyle$12(hash, css) {
-		const runtime = getRuntime$12();
-		runtime.styles.set(hash, css);
-		for (const targetDocument of runtime.documents.keys()) injectStyle$12(targetDocument, hash, css);
-	}
-	registerStyle$12("37477070fb", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.ccc29f9575c4c758__box-sizing{box-sizing:border-box;*,:after,:before{box-sizing:inherit}}}}");
-	var resets_module_default$2 = { "box-sizing": "ccc29f9575c4c758__box-sizing" };
-	const DEFAULT_RENDER = (props) => /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Stack, {
-		...props,
-		direction: "column",
-		gap: "sm"
-	});
-	/**
-	* A low-level component that associates an accessible label and description
-	* with a single form control element. To label a group of multiple form control
-	* elements, use the `Fieldset` component instead.
-	*
-	* Simply wrapping a control with this component does not guarantee
-	* accessible labeling. See examples for how to associate the label in different cases.
-	*/
-	const Root$1 = (0, _wordpress_element.forwardRef)(function UnforwardedRoot({ className, render = DEFAULT_RENDER, ...restProps }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(FieldRoot, {
-			ref,
-			className: clsx(resets_module_default$2["box-sizing"], className),
-			render,
-			...restProps
-		});
-	});
-
-// packages/ui/build-module/form/primitives/field/label.mjs
-	const STYLE_HASH_ATTRIBUTE$11 = "data-wp-hash";
-	/**
-	* Returns the shared style runtime registry.
-	*
-	* The registry is stored on `globalThis` so separately bundled copies of this
-	* package can coordinate through the same document and style maps.
-	*
-	* @return The shared runtime registry.
-	*/
-	function getRuntime$11() {
-		const globalScope = globalThis;
-		if (globalScope.__wpStyleRuntime) return globalScope.__wpStyleRuntime;
-		globalScope.__wpStyleRuntime = {
-			documents: /* @__PURE__ */ new Map(),
-			styles: /* @__PURE__ */ new Map(),
-			injectedStyles: /* @__PURE__ */ new WeakMap()
-		};
-		if (typeof document !== "undefined") registerDocument$11(document);
-		return globalScope.__wpStyleRuntime;
-	}
-	/**
-	* Checks whether a document already contains a style tag for a hash.
-	*
-	* @param targetDocument Document to inspect.
-	* @param hash           Stable hash for the transformed CSS.
-	*
-	* @return Whether the style hash already exists in the document.
-	*/
-	function documentContainsStyleHash$11(targetDocument, hash) {
-		if (!targetDocument.head) return false;
-		for (const style of targetDocument.head.querySelectorAll(`style[${STYLE_HASH_ATTRIBUTE$11}]`)) if (style.getAttribute(STYLE_HASH_ATTRIBUTE$11) === hash) return true;
-		return false;
-	}
-	/**
-	* Injects a registered style into a document, unless that document already
-	* contains a style tag for the same hash.
-	*
-	* @param targetDocument Document to inject the style into.
-	* @param hash           Stable hash for the transformed CSS.
-	* @param css            CSS text to inject.
-	*/
-	function injectStyle$11(targetDocument, hash, css) {
-		if (!targetDocument.head) return;
-		const runtime = getRuntime$11();
-		let injectedStyles = runtime.injectedStyles.get(targetDocument);
-		if (!injectedStyles) {
-			injectedStyles = /* @__PURE__ */ new Set();
-			runtime.injectedStyles.set(targetDocument, injectedStyles);
-		}
-		if (injectedStyles.has(hash)) return;
-		if (documentContainsStyleHash$11(targetDocument, hash)) {
-			injectedStyles.add(hash);
-			return;
-		}
-		const style = targetDocument.createElement("style");
-		style.setAttribute(STYLE_HASH_ATTRIBUTE$11, hash);
-		style.appendChild(targetDocument.createTextNode(css));
-		targetDocument.head.appendChild(style);
-		injectedStyles.add(hash);
-	}
-	/**
-	* Registers a document as a style injection target.
-	*
-	* Existing registered styles are replayed into the document immediately.
-	* Documents are reference-counted so multiple providers can safely register the
-	* same document without one cleanup removing it while another registration is
-	* still active.
-	*
-	* @param targetDocument Document to receive registered styles.
-	* @return Cleanup function that unregisters this document registration.
-	*/
-	function registerDocument$11(targetDocument) {
-		const runtime = getRuntime$11();
-		runtime.documents.set(targetDocument, (runtime.documents.get(targetDocument) ?? 0) + 1);
-		for (const [hash, css] of runtime.styles) injectStyle$11(targetDocument, hash, css);
-		return () => {
-			const count = runtime.documents.get(targetDocument);
-			if (count === void 0) return;
-			if (count <= 1) {
-				runtime.documents.delete(targetDocument);
-				return;
-			}
-			runtime.documents.set(targetDocument, count - 1);
-		};
-	}
-	/**
-	* Registers a style and injects it into all registered documents.
-	*
-	* The hash is used as the deduplication key, so calling this repeatedly with
-	* the same hash will not add duplicate style tags to a document.
-	* Registered styles are retained for the lifetime of the page so they can be
-	* replayed into documents that are registered later.
-	*
-	* @param hash Stable hash for the transformed CSS.
-	* @param css  CSS text to inject.
-	*/
-	function registerStyle$11(hash, css) {
-		const runtime = getRuntime$11();
-		runtime.styles.set(hash, css);
-		for (const targetDocument of runtime.documents.keys()) injectStyle$11(targetDocument, hash, css);
-	}
-	registerStyle$11("6e9b80b445", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._5a487fcdbc9decb7__label{--wp-ui-field-label-line-height:var(--wpds-typography-line-height-xs,16px);color:var(--wpds-color-foreground-content-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-xs,11px);font-weight:var(--wpds-typography-font-weight-emphasis,600);line-height:var(--wp-ui-field-label-line-height);text-transform:uppercase;&._6c0f378dae3a4009__is-plain{font-size:var(--wpds-typography-font-size-md,13px);font-weight:var(--wpds-typography-font-weight-default,400);text-transform:none}}._30612227700b3250__description{--_gcd-p-font-size:var(--wpds-typography-font-size-sm,12px);--_gcd-p-line-height:var(--wpds-typography-line-height-xs,16px);--_gcd-p-margin:0;text-wrap:pretty;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-sm,12px);line-height:var(--wpds-typography-line-height-xs,16px)}}}");
-	var field_module_default$2 = {
-		"label": "_5a487fcdbc9decb7__label",
-		"is-plain": "_6c0f378dae3a4009__is-plain",
-		"description": "_30612227700b3250__description"
-	};
-	const Label = (0, _wordpress_element.forwardRef)(function UnforwardedLabel({ className, hideFromVision, variant, ...restProps }, ref) {
-		const label = /* @__PURE__ */ (0, react_jsx_runtime.jsx)(FieldLabel, {
-			ref,
-			className: clsx(field_module_default$2.label, variant && field_module_default$2[`is-${variant}`], className),
-			...restProps
-		});
-		if (hideFromVision) return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(VisuallyHidden, { render: label });
-		return label;
-	});
-
-// packages/ui/build-module/form/primitives/field/description.mjs
+// packages/ui/build-module/spinner/style.module.css.mjs
 	const STYLE_HASH_ATTRIBUTE$10 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -11059,34 +9970,39 @@ react_dom = __toESM(react_dom, 1);
 		runtime.styles.set(hash, css);
 		for (const targetDocument of runtime.documents.keys()) injectStyle$10(targetDocument, hash, css);
 	}
-	registerStyle$10("b92a7a208a", ".b09f93ca9db3975d__button{box-sizing:var(--_gcd-button-box-sizing,border-box);font-family:var(--_gcd-button-font-family,inherit);font-size:var(--_gcd-button-font-size,inherit);font-weight:var(--_gcd-button-font-weight,inherit)}._3b1f4d7ae484fd26__input{box-sizing:var(--_gcd-input-box-sizing,border-box);font-family:var(--_gcd-input-font-family,inherit);font-size:var(--_gcd-input-font-size,inherit);font-weight:var(--_gcd-input-font-weight,inherit);margin:var(--_gcd-input-margin,0);&::placeholder{color:var(--_gcd-input-placeholder-color,var(--wpds-color-foreground-interactive-neutral-weak,#6e6e6e))}&:is(textarea,[type=text],[type=password],[type=color],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){background-color:var(--_gcd-input-background-color,transparent);border:var(--_gcd-input-border,none);border-radius:var(--_gcd-input-border-radius,0);box-shadow:var(--_gcd-input-box-shadow,0 0 0 transparent);color:var(--_gcd-input-color,var(--wpds-color-foreground-interactive-neutral,#1e1e1e));&:focus{border-color:var(--_gcd-input-border-color-focus,var(--wp-admin-theme-color));box-shadow:var(--_gcd-input-box-shadow-focus,none);outline:var(--_gcd-input-outline-focus,none)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);border-color:var(--_gcd-input-border-color-disabled,transparent);box-shadow:var(--_gcd-input-box-shadow-disabled,none);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}&:is(textarea,[type=text],[type=password],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){line-height:var(--_gcd-input-line-height,inherit);min-height:var(--_gcd-input-min-height,auto);padding:var(--_gcd-input-padding,0)}&:is(input):not([type]){&[readonly]{background-color:var(--_gcd-input-background-color,transparent)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}}.fb17c95f73a15f65__textarea{box-sizing:var(--_gcd-textarea-box-sizing,border-box);overflow:var(--_gcd-textarea-overflow,auto);resize:var(--_gcd-textarea-resize,block)}@property --_gcd-div-outline{syntax:\"*\";inherits:false}@property --_gcd-a-outline{syntax:\"*\";inherits:false}._9accb800c6690ecb__div{outline:var(--_gcd-div-outline,0 solid transparent)}p._34eaa4d831dd080e__p{font-size:var(--_gcd-p-font-size,13px);line-height:var(--_gcd-p-line-height,1.5);margin:var(--_gcd-p-margin,0)}:is(h1,h2,h3,h4,h5,h6)._582c55aabf0291c9__heading{color:var(--_gcd-heading-color,var(--wpds-color-foreground-content-neutral,#1e1e1e));font-size:var(--_gcd-heading-font-size,inherit);font-weight:var(--_gcd-heading-font-weight,var(--wpds-typography-font-weight-emphasis,600));margin:var(--_gcd-heading-margin,0)}.ff54babdded157be__a,.ff54babdded157be__a:is(:hover,:focus,:active){border-radius:var(--_gcd-a-border-radius,0);box-shadow:var(--_gcd-a-box-shadow,none);color:var(--_gcd-a-color,inherit);outline:var(--_gcd-a-outline,0 solid transparent);transition:var(--_gcd-a-transition,none)}.a975f2dfdaa36915__ol{list-style:var(--_gcd-ol-list-style,none);margin:var(--_gcd-ol-margin,0);padding-block:var(--_gcd-ol-padding-block,0);padding-inline:var(--_gcd-ol-padding-inline,0)}.b653a0298d3bb01d__li{margin:var(--_gcd-li-margin,0)}[role=treeitem] span.af98d421cd1131bd__span[aria-hidden]{display:var(--_gcd-span-display,inline);font-family:var(--_gcd-span-font-family,inherit);font-size:var(--_gcd-span-font-size,inherit);line-height:var(--_gcd-span-line-height,1);pointer-events:var(--_gcd-span-pointer-events,auto);position:var(--_gcd-span-position,static)}");
-	var global_css_defense_module_default$1 = {
-		"button": "b09f93ca9db3975d__button",
-		"input": "_3b1f4d7ae484fd26__input",
-		"textarea": "fb17c95f73a15f65__textarea",
-		"div": "_9accb800c6690ecb__div",
-		"p": "_34eaa4d831dd080e__p",
-		"heading": "_582c55aabf0291c9__heading",
-		"a": "ff54babdded157be__a",
-		"ol": "a975f2dfdaa36915__ol",
-		"li": "b653a0298d3bb01d__li",
-		"span": "af98d421cd1131bd__span"
+	registerStyle$10("8d3ad0fa8c", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._8bc513d8c819a6f3__spinner{background-color:transparent;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:inline-block;height:var(--wpds-dimension-size-2xs,16px);opacity:1;overflow:visible;position:relative;width:var(--wpds-dimension-size-2xs,16px)}._18b112dcf48ad1fb__indicator{fill:transparent;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;transform-origin:50% 50%;@media (forced-colors:active){stroke:CanvasText}animation:_27b4a74cc694fdcd__spinner-spin 1.4s linear infinite both}@keyframes _27b4a74cc694fdcd__spinner-spin{0%{transform:rotate(0deg)}to{transform:rotate(1turn)}}}}");
+	var style_module_default$5 = {
+		"spinner": "_8bc513d8c819a6f3__spinner",
+		"indicator": "_18b112dcf48ad1fb__indicator",
+		"spinner-spin": "_27b4a74cc694fdcd__spinner-spin"
 	};
-	registerStyle$10("6e9b80b445", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._5a487fcdbc9decb7__label{--wp-ui-field-label-line-height:var(--wpds-typography-line-height-xs,16px);color:var(--wpds-color-foreground-content-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-xs,11px);font-weight:var(--wpds-typography-font-weight-emphasis,600);line-height:var(--wp-ui-field-label-line-height);text-transform:uppercase;&._6c0f378dae3a4009__is-plain{font-size:var(--wpds-typography-font-size-md,13px);font-weight:var(--wpds-typography-font-weight-default,400);text-transform:none}}._30612227700b3250__description{--_gcd-p-font-size:var(--wpds-typography-font-size-sm,12px);--_gcd-p-line-height:var(--wpds-typography-line-height-xs,16px);--_gcd-p-margin:0;text-wrap:pretty;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-sm,12px);line-height:var(--wpds-typography-line-height-xs,16px)}}}");
-	var field_module_default$1 = {
-		"label": "_5a487fcdbc9decb7__label",
-		"is-plain": "_6c0f378dae3a4009__is-plain",
-		"description": "_30612227700b3250__description"
-	};
-	const Description = (0, _wordpress_element.forwardRef)(function UnforwardedDescription({ className, ...restProps }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(FieldDescription, {
+
+// packages/ui/build-module/spinner/spinner.mjs
+	var import__wp_global_wp$10 = require__wp_global_wp$10();
+	/**
+	* A component used to notify users that their action is being processed.
+	*/
+	const Spinner$3 = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedSpinner({ className, color, style, ...props }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("svg", {
+			className: clsx(style_module_default$5.spinner, className),
+			style: color === void 0 ? style : {
+				...style,
+				color
+			},
+			viewBox: "0 0 24 24",
+			xmlns: "http://www.w3.org/2000/svg",
+			role: "presentation",
+			focusable: "false",
+			...props,
 			ref,
-			className: clsx(global_css_defense_module_default$1.p, field_module_default$1.description, className),
-			...restProps
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("path", {
+				className: style_module_default$5.indicator,
+				d: "m 12 0 a 12 12 0 0 1 0 24"
+			})
 		});
 	});
 
-// packages/ui/build-module/form/primitives/field/details.mjs
+// packages/ui/build-module/utils/css/focus.module.scss.mjs
 	const STYLE_HASH_ATTRIBUTE$9 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -11188,36 +10104,35 @@ react_dom = __toESM(react_dom, 1);
 		runtime.styles.set(hash, css);
 		for (const targetDocument of runtime.documents.keys()) injectStyle$9(targetDocument, hash, css);
 	}
-	registerStyle$9("6e9b80b445", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._5a487fcdbc9decb7__label{--wp-ui-field-label-line-height:var(--wpds-typography-line-height-xs,16px);color:var(--wpds-color-foreground-content-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-xs,11px);font-weight:var(--wpds-typography-font-weight-emphasis,600);line-height:var(--wp-ui-field-label-line-height);text-transform:uppercase;&._6c0f378dae3a4009__is-plain{font-size:var(--wpds-typography-font-size-md,13px);font-weight:var(--wpds-typography-font-weight-default,400);text-transform:none}}._30612227700b3250__description{--_gcd-p-font-size:var(--wpds-typography-font-size-sm,12px);--_gcd-p-line-height:var(--wpds-typography-line-height-xs,16px);--_gcd-p-margin:0;text-wrap:pretty;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-sm,12px);line-height:var(--wpds-typography-line-height-xs,16px)}}}");
-	var field_module_default = {
-		"label": "_5a487fcdbc9decb7__label",
-		"is-plain": "_6c0f378dae3a4009__is-plain",
-		"description": "_30612227700b3250__description"
+	registerStyle$9("c13e206e92", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._0f52be5f1d4ce686__outset-ring--focus-within:focus-within,._8f922cee854f2408__outset-ring--focus-visible:focus-visible,.accedd6ae8fd878e__outset-ring--focus:focus{--_gcd-a-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px))}._3ad2c88c126f2bdd__outset-ring--focus-within-except-active:focus-within,.c20f61b115485a7f__outset-ring--focus-except-active:focus{outline:none}._3ad2c88c126f2bdd__outset-ring--focus-within-except-active:focus-within:not(:has(:active)),.c20f61b115485a7f__outset-ring--focus-except-active:focus:not(:active){--_gcd-a-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px))}}}");
+	var focus_module_default = {
+		"outset-ring--focus": "accedd6ae8fd878e__outset-ring--focus",
+		"outset-ring--focus-visible": "_8f922cee854f2408__outset-ring--focus-visible",
+		"outset-ring--focus-within": "_0f52be5f1d4ce686__outset-ring--focus-within",
+		"outset-ring--focus-except-active": "c20f61b115485a7f__outset-ring--focus-except-active",
+		"outset-ring--focus-within-except-active": "_3ad2c88c126f2bdd__outset-ring--focus-within-except-active"
 	};
-	/**
-	* A component for showing additional information about the field,
-	* styled similarly to a normal `Field.Description`.
-	* Unlike a normal description, it can include links and other semantic elements.
-	*
-	* Although this content is not associated with the field using direct semantics,
-	* it is made discoverable to screen reader users via a visually hidden description,
-	* alerting them to the presence of additional information below.
-	*
-	* If the content only includes plain text, use `Field.Description` instead,
-	* so the readout is not unnecessarily verbose for screen reader users.
+
+// packages/ui/build-module/icon/icon.mjs
+/**
+	* Renders an SVG icon with a 24px default size.
 	*/
-	const Details = (0, _wordpress_element.forwardRef)(function UnforwardedDetails({ className, ...restProps }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(VisuallyHidden, {
-			render: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(FieldDescription, {}),
-			children: (0, _wordpress_i18n.__)("More details follow the field.")
-		}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
+	const Icon = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedIcon({ icon, size = 24, style, ...restProps }, ref) {
+		const mergedStyle = icon.props.style || style ? {
+			...icon.props.style,
+			...style
+		} : void 0;
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$11.SVG, {
 			ref,
-			className: clsx(field_module_default.description, className),
-			...restProps
-		})] });
+			...icon.props,
+			...restProps,
+			...mergedStyle ? { style: mergedStyle } : {},
+			width: size,
+			height: size
+		});
 	});
 
-// packages/ui/build-module/form/primitives/select/group.mjs
+// packages/ui/build-module/visually-hidden/style.module.css.mjs
 	const STYLE_HASH_ATTRIBUTE$8 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -11319,53 +10234,74 @@ react_dom = __toESM(react_dom, 1);
 		runtime.styles.set(hash, css);
 		for (const targetDocument of runtime.documents.keys()) injectStyle$8(targetDocument, hash, css);
 	}
-	registerStyle$8("f626eef57a", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._069972d5e326bada__dropdown-motion,._66136bf671f00b1f__dropdown-motion--fade-only{--wp-ui-dropdown-slide-distance:4px;--wp-ui-dropdown-slide-duration:var(--wpds-motion-duration-md,200ms);--wp-ui-dropdown-slide-easing:var(--wpds-motion-easing-expressive,cubic-bezier(0.25,0,0,1));--wp-ui-dropdown-fade-duration:var(--wpds-motion-duration-sm,100ms);--wp-ui-dropdown-fade-easing:linear;@media not (prefers-reduced-motion){transition-duration:var(--wp-ui-dropdown-slide-duration),var(--wp-ui-dropdown-fade-duration);transition-property:transform,opacity;transition-timing-function:var(--wp-ui-dropdown-slide-easing),var(--wp-ui-dropdown-fade-easing);will-change:transform,opacity}opacity:1;&[data-instant]{transition:none}&[data-ending-style],&[data-starting-style]{opacity:0}}._069972d5e326bada__dropdown-motion{transform:translate(0);&[data-side=bottom][data-ending-style],&[data-side=bottom][data-starting-style]{transform:translateY(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=top][data-ending-style],&[data-side=top][data-starting-style]{transform:translateY(var(--wp-ui-dropdown-slide-distance))}&[data-side=left][data-ending-style],&[data-side=left][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=right][data-ending-style],&[data-side=right][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=inline-start][data-ending-style],&[data-side=inline-start][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=inline-end][data-ending-style],&[data-side=inline-end][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-start][data-ending-style],&:dir(rtl)[data-side=inline-start][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-end][data-ending-style],&:dir(rtl)[data-side=inline-end][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}}}}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.e917243bda44e28a__popup{--wp-ui-popup-padding:var(--wpds-dimension-padding-xs,4px);--_wp-ui-popup-item-text-line-height:var(--wpds-typography-line-height-xs,16px);background-color:var(--wpds-color-background-surface-neutral-strong,#fff);border:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb);border-radius:var(--wpds-border-radius-md,4px);box-shadow:var(--wpds-shadow-outer-md,0 2px 3px #0000000d,0 4px 5px #0000000a,0 12px 12px #00000008,0 16px 16px #00000005);display:grid;grid-template-areas:\"header\" \"status\" \"main\";grid-template-rows:auto auto minmax(0,1fr);max-height:min(var(--available-height),480px,60dvh);max-width:min(var(--available-width),var(--_wp-ui-item-popup-max-width,var(--available-width)));min-width:var(--anchor-width)}.a9e76ec65e0ccfa3__is-width-anchor{width:var(--anchor-width)}._38ba4006800e9bff__is-width-content,.a9e76ec65e0ccfa3__is-width-anchor,.e0197581d7333713__is-width-available{--_wp-ui-item-popup-max-width:var(--available-width)}._38ba4006800e9bff__is-width-content{width:auto}._327e8c24c899a760__is-width-sm{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-sm,320px)}._1abe06e09e09860c__is-width-md{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-md,400px)}._06ee41ecb2671172__is-width-lg{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-lg,560px)}._92b785a402a0adf6__fixed-width-presets._06ee41ecb2671172__is-width-lg,._92b785a402a0adf6__fixed-width-presets._1abe06e09e09860c__is-width-md,._92b785a402a0adf6__fixed-width-presets._327e8c24c899a760__is-width-sm{width:min(var(--available-width),var(--_wp-ui-item-popup-max-width))}.e0197581d7333713__is-width-available{width:var(--available-width)}.f3219b25eca4b1b5__is-align-item-with-trigger[data-side=none] .e917243bda44e28a__popup{max-height:none}._5b76e82d460f52ae__list-chrome{--_wp-ui-popup-selection-offset:0px;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px)}._5b76e82d460f52ae__list-chrome:has(._37e006ad6970ba81__item-icon){--_wp-ui-popup-selection-offset:calc(var(--wpds-dimension-size-2xs, 16px) + var(--wpds-dimension-gap-xs, 4px) - var(--wpds-dimension-padding-xs, 4px))}._73e7d476cc3bc0b9__list{display:grid;grid-template-areas:\"scrollable\" \"footer\";grid-template-rows:minmax(0,1fr) auto}.f6b66b03322f1ee1__list-scroller{overflow-block:auto;overscroll-behavior:contain;scroll-padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:not(:empty){padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:has(._02107fe2758a66a4__group-label){scroll-padding-block-start:calc(var(--wpds-dimension-size-sm, 24px) + var(--wp-ui-popup-padding, 0px))}._50f8c7ab241bd882__list-scrollable-container{grid-area:scrollable}._627648031bbfdf7b__list-footer{grid-area:footer;padding-block:var(--wp-ui-popup-padding)}._50f8c7ab241bd882__list-scrollable-container:not(:empty)+._627648031bbfdf7b__list-footer{border-block-start:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb)}._18afc2fa990a5f5c__group:not(:first-child){margin-block-start:var(--wpds-dimension-gap-sm,8px)}._02107fe2758a66a4__group-label{align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;min-height:var(--wpds-dimension-size-sm,24px);padding-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));padding-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}.f6b66b03322f1ee1__list-scroller ._02107fe2758a66a4__group-label{background-color:var(--wpds-color-background-surface-neutral-strong,#fff);inset-block-start:calc(var(--wp-ui-popup-padding, 0px)*-1);position:sticky;z-index:1}._79bcb3c92ca6fa7d__separator{background-color:var(--wpds-color-stroke-surface-neutral-weak,#f0f0f0);height:var(--wpds-border-width-xs,1px);margin-block:var(--wpds-dimension-gap-xs,4px);margin-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));margin-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}@media (forced-colors:active){._79bcb3c92ca6fa7d__separator{background-color:CanvasText}}._2cbce1c5b5adb1e9__item-layout{--wp-ui-popup-item-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:var(--wpds-dimension-padding-xs,4px);align-items:center;border-radius:var(--wpds-border-radius-sm,2px);display:flex;gap:var(--wpds-dimension-gap-xs,4px);justify-content:flex-start;line-height:var(--_wp-ui-popup-item-text-line-height);margin-inline:var(--wp-ui-popup-padding);min-height:var(--wp-ui-popup-item-height);min-width:0;overflow-wrap:anywhere;padding-block:var(--wp-ui-popup-item-padding-block);padding-inline:var(--wp-ui-popup-item-padding-inline)}._2cbce1c5b5adb1e9__item-layout:has(>._37e006ad6970ba81__item-icon){align-content:center;align-items:start;display:grid;grid-template-columns:auto minmax(0,1fr);padding-inline-start:calc(var(--wp-ui-popup-item-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}._1dd78cbede6e35cd__item{user-select:none}._1dd78cbede6e35cd__item:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}._1dd78cbede6e35cd__item._2daa1b8a04feffd0__is-size-small{--wp-ui-popup-item-height:var(--wpds-dimension-size-sm,24px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:2px}._1dd78cbede6e35cd__item:not([data-selected]) .ae3474ebab641a04__item-indicator-icon{opacity:0}._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:var(--wpds-color-background-interactive-brand-strong-active,color-mix(in oklch,var(--wp-admin-theme-color,#3858e9) 93%,#000));color:var(--wpds-color-foreground-interactive-brand-strong-active,#fff);outline:none}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:Highlight;color:HighlightText;forced-color-adjust:none}}._1dd78cbede6e35cd__item[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}._1dd78cbede6e35cd__item[data-disabled]:focus-visible{--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:0}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-disabled]{color:GrayText}}._37e006ad6970ba81__item-icon{align-items:center;display:flex;height:var(--_wp-ui-popup-item-text-line-height);justify-content:center;pointer-events:none;width:var(--wpds-dimension-size-2xs,16px)}.ae3474ebab641a04__item-indicator-icon{flex-shrink:0}.aeb976f46feda2c9__item-content{align-items:center;display:flex;gap:var(--wpds-dimension-gap-xs,4px);min-width:0}.b1b7303021a6b12b__item-text{display:flex;flex-direction:column;min-width:0;row-gap:var(--wpds-dimension-gap-xs,4px)}._48db068fa209168b__item-label{--_gcd-heading-color:currentColor;min-width:0}._3896dba36e8bf6f6__item-description{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e)}._1dd78cbede6e35cd__item[data-disabled] ._3896dba36e8bf6f6__item-description,._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]) ._3896dba36e8bf6f6__item-description{--_gcd-heading-color:currentColor;color:inherit}.d4cb1f31e4f8c202__loading-indicator{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px)}.c1b9c01364ebfd4d__status:has(.d4cb1f31e4f8c202__loading-indicator){padding-block:var(--wp-ui-popup-padding)}:where(.e917243bda44e28a__popup) ._5b76e82d460f52ae__list-chrome,:where(.e917243bda44e28a__popup) .fb643bfb5fbbf8f1__empty:not(:empty){grid-area:main}:where(.e917243bda44e28a__popup) .c1b9c01364ebfd4d__status{grid-area:status}.c1b9c01364ebfd4d__status:not(:empty):not(:has([data-visually-hidden],.d4cb1f31e4f8c202__loading-indicator)),.fb643bfb5fbbf8f1__empty:not(:empty){--wp-ui-popup-empty-min-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-empty-padding-inline:var(--wpds-dimension-padding-md,12px);align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px);min-height:var(--wp-ui-popup-empty-min-height);padding-inline:var(--wp-ui-popup-empty-padding-inline)}}@layer compositions{._3896dba36e8bf6f6__item-description,._48db068fa209168b__item-label{--_gcd-p-line-height:var(--_wp-ui-popup-item-text-line-height);line-height:var(--_wp-ui-popup-item-text-line-height)}.deaa5468b0962ef5__loading-spinner{height:var(--wpds-dimension-size-3xs,12px);width:var(--wpds-dimension-size-3xs,12px)}}}");
-	var item_popup_module_default$7 = {
-		"popup": "e917243bda44e28a__popup _069972d5e326bada__dropdown-motion",
-		"is-width-anchor": "a9e76ec65e0ccfa3__is-width-anchor",
-		"is-width-content": "_38ba4006800e9bff__is-width-content",
-		"is-width-available": "e0197581d7333713__is-width-available",
-		"is-width-sm": "_327e8c24c899a760__is-width-sm",
-		"is-width-md": "_1abe06e09e09860c__is-width-md",
-		"is-width-lg": "_06ee41ecb2671172__is-width-lg",
-		"fixed-width-presets": "_92b785a402a0adf6__fixed-width-presets",
-		"is-align-item-with-trigger": "f3219b25eca4b1b5__is-align-item-with-trigger",
-		"list-chrome": "_5b76e82d460f52ae__list-chrome",
-		"item-icon": "_37e006ad6970ba81__item-icon",
-		"list": "_73e7d476cc3bc0b9__list _5b76e82d460f52ae__list-chrome",
-		"list-scroller": "f6b66b03322f1ee1__list-scroller",
-		"group-label": "_02107fe2758a66a4__group-label",
-		"list-scrollable-container": "_50f8c7ab241bd882__list-scrollable-container f6b66b03322f1ee1__list-scroller",
-		"list-footer": "_627648031bbfdf7b__list-footer",
-		"group": "_18afc2fa990a5f5c__group",
-		"separator": "_79bcb3c92ca6fa7d__separator",
-		"item-layout": "_2cbce1c5b5adb1e9__item-layout",
-		"item": "_1dd78cbede6e35cd__item _2cbce1c5b5adb1e9__item-layout",
-		"is-size-small": "_2daa1b8a04feffd0__is-size-small",
-		"item-indicator-icon": "ae3474ebab641a04__item-indicator-icon",
-		"item-content": "aeb976f46feda2c9__item-content",
-		"item-text": "b1b7303021a6b12b__item-text",
-		"item-label": "_48db068fa209168b__item-label",
-		"item-description": "_3896dba36e8bf6f6__item-description",
-		"loading-indicator": "d4cb1f31e4f8c202__loading-indicator _2cbce1c5b5adb1e9__item-layout",
-		"status": "c1b9c01364ebfd4d__status",
-		"empty": "fb643bfb5fbbf8f1__empty",
-		"loading-spinner": "deaa5468b0962ef5__loading-spinner"
-	};
-	/**
-	* Groups related items together with an associated label rendered by
-	* `Select.GroupLabel`.
+	registerStyle$8("7caae29f9e", ".e2c3cbe6ada7d785__visually-hidden{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal;padding:0;position:absolute;width:1px;word-break:normal}");
+	var style_module_default$4 = { "visually-hidden": "e2c3cbe6ada7d785__visually-hidden" };
+
+// packages/ui/build-module/visually-hidden/visually-hidden.mjs
+/**
+	* Visually hides content while keeping it accessible to screen readers.
+	* Useful when providing context that's only meaningful to assistive technology.
+	*
+	* Renders a `<div>` by default. Use the `render` prop to swap the
+	* underlying element while preserving the visually-hidden behavior.
+	*
+	* When composing with another component that uses the `render` prop
+	* pattern, keep `VisuallyHidden` as the **host** (outer component) and
+	* pass the other component via `render`. This keeps the other
+	* component's HTML element and semantics intact, while `VisuallyHidden`
+	* only adds its hiding styles.
 	*/
-	const Group = (0, _wordpress_element.forwardRef)(function UnforwardedGroup({ className, children, ...restProps }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectGroup, {
-			className: clsx(item_popup_module_default$7.group, className),
+	const VisuallyHidden = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedVisuallyHidden({ render, ...restProps }, ref) {
+		return useRender({
+			render,
 			ref,
-			...restProps,
-			children
+			props: mergeProps({ className: style_module_default$4["visually-hidden"] }, restProps, { "data-visually-hidden": "" })
 		});
 	});
 
-// packages/ui/build-module/form/primitives/select/group-label.mjs
+// packages/ui/build-module/utils/item-popup/item-content.mjs
+	function parseItemContent(children, { Label, Description, validationMessage }) {
+		const [label, ...descriptions] = import__wp_global_wp$10.Children.toArray(children);
+		const hasLabel = (0, import__wp_global_wp$10.isValidElement)(label) && label.type === Label;
+		const descriptionElements = descriptions.filter((description) => (0, import__wp_global_wp$10.isValidElement)(description) && description.type === Description);
+		if (!hasLabel || descriptionElements.length !== descriptions.length) throw new Error(validationMessage);
+		return {
+			descriptionIds: descriptionElements.map((description) => description.props.id),
+			hasLabel,
+			labelId: hasLabel ? label.props.id : void 0
+		};
+	}
+	function useItemContent(children, components, { "aria-describedby": ariaDescribedBy, "aria-label": ariaLabel, "aria-labelledby": ariaLabelledBy } = {}) {
+		const generatedLabelId = (0, import__wp_global_wp$10.useId)();
+		const generatedDescriptionId = (0, import__wp_global_wp$10.useId)();
+		const { descriptionIds, hasLabel, labelId } = parseItemContent(children, components);
+		const resolvedLabelId = hasLabel ? labelId ?? generatedLabelId : void 0;
+		const resolvedDescriptionIds = descriptionIds.map((descriptionId, index) => descriptionId ?? `${generatedDescriptionId}-${index}`);
+		const itemDescribedBy = Array.from(/* @__PURE__ */ new Set([...ariaDescribedBy?.split(/\s+/).filter(Boolean) ?? [], ...resolvedDescriptionIds])).join(" ");
+		let descriptionIndex = 0;
+		const { Label, Description, descriptionValidationToken } = components;
+		return {
+			contentChildren: import__wp_global_wp$10.Children.map(children, (child) => {
+				if (!(0, import__wp_global_wp$10.isValidElement)(child)) return child;
+				if (child.type === Label) return child.props.id === resolvedLabelId ? child : (0, import__wp_global_wp$10.cloneElement)(child, { id: resolvedLabelId });
+				if (child.type !== Description) return child;
+				const descriptionId = resolvedDescriptionIds[descriptionIndex++];
+				if (!descriptionValidationToken && child.props.id === descriptionId) return child;
+				return (0, import__wp_global_wp$10.cloneElement)(child, {
+					id: descriptionId,
+					...descriptionValidationToken && { validationToken: descriptionValidationToken }
+				});
+			}),
+			resolvedLabelId,
+			itemAriaProps: {
+				"aria-describedby": itemDescribedBy || void 0,
+				"aria-label": ariaLabel,
+				"aria-labelledby": ariaLabelledBy ?? (ariaLabel ? void 0 : resolvedLabelId)
+			}
+		};
+	}
+
+// packages/ui/build-module/text/style.module.scss.mjs
 	const STYLE_HASH_ATTRIBUTE$7 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -11467,56 +10403,61 @@ react_dom = __toESM(react_dom, 1);
 		runtime.styles.set(hash, css);
 		for (const targetDocument of runtime.documents.keys()) injectStyle$7(targetDocument, hash, css);
 	}
-	registerStyle$7("f626eef57a", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._069972d5e326bada__dropdown-motion,._66136bf671f00b1f__dropdown-motion--fade-only{--wp-ui-dropdown-slide-distance:4px;--wp-ui-dropdown-slide-duration:var(--wpds-motion-duration-md,200ms);--wp-ui-dropdown-slide-easing:var(--wpds-motion-easing-expressive,cubic-bezier(0.25,0,0,1));--wp-ui-dropdown-fade-duration:var(--wpds-motion-duration-sm,100ms);--wp-ui-dropdown-fade-easing:linear;@media not (prefers-reduced-motion){transition-duration:var(--wp-ui-dropdown-slide-duration),var(--wp-ui-dropdown-fade-duration);transition-property:transform,opacity;transition-timing-function:var(--wp-ui-dropdown-slide-easing),var(--wp-ui-dropdown-fade-easing);will-change:transform,opacity}opacity:1;&[data-instant]{transition:none}&[data-ending-style],&[data-starting-style]{opacity:0}}._069972d5e326bada__dropdown-motion{transform:translate(0);&[data-side=bottom][data-ending-style],&[data-side=bottom][data-starting-style]{transform:translateY(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=top][data-ending-style],&[data-side=top][data-starting-style]{transform:translateY(var(--wp-ui-dropdown-slide-distance))}&[data-side=left][data-ending-style],&[data-side=left][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=right][data-ending-style],&[data-side=right][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=inline-start][data-ending-style],&[data-side=inline-start][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=inline-end][data-ending-style],&[data-side=inline-end][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-start][data-ending-style],&:dir(rtl)[data-side=inline-start][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-end][data-ending-style],&:dir(rtl)[data-side=inline-end][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}}}}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.e917243bda44e28a__popup{--wp-ui-popup-padding:var(--wpds-dimension-padding-xs,4px);--_wp-ui-popup-item-text-line-height:var(--wpds-typography-line-height-xs,16px);background-color:var(--wpds-color-background-surface-neutral-strong,#fff);border:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb);border-radius:var(--wpds-border-radius-md,4px);box-shadow:var(--wpds-shadow-outer-md,0 2px 3px #0000000d,0 4px 5px #0000000a,0 12px 12px #00000008,0 16px 16px #00000005);display:grid;grid-template-areas:\"header\" \"status\" \"main\";grid-template-rows:auto auto minmax(0,1fr);max-height:min(var(--available-height),480px,60dvh);max-width:min(var(--available-width),var(--_wp-ui-item-popup-max-width,var(--available-width)));min-width:var(--anchor-width)}.a9e76ec65e0ccfa3__is-width-anchor{width:var(--anchor-width)}._38ba4006800e9bff__is-width-content,.a9e76ec65e0ccfa3__is-width-anchor,.e0197581d7333713__is-width-available{--_wp-ui-item-popup-max-width:var(--available-width)}._38ba4006800e9bff__is-width-content{width:auto}._327e8c24c899a760__is-width-sm{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-sm,320px)}._1abe06e09e09860c__is-width-md{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-md,400px)}._06ee41ecb2671172__is-width-lg{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-lg,560px)}._92b785a402a0adf6__fixed-width-presets._06ee41ecb2671172__is-width-lg,._92b785a402a0adf6__fixed-width-presets._1abe06e09e09860c__is-width-md,._92b785a402a0adf6__fixed-width-presets._327e8c24c899a760__is-width-sm{width:min(var(--available-width),var(--_wp-ui-item-popup-max-width))}.e0197581d7333713__is-width-available{width:var(--available-width)}.f3219b25eca4b1b5__is-align-item-with-trigger[data-side=none] .e917243bda44e28a__popup{max-height:none}._5b76e82d460f52ae__list-chrome{--_wp-ui-popup-selection-offset:0px;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px)}._5b76e82d460f52ae__list-chrome:has(._37e006ad6970ba81__item-icon){--_wp-ui-popup-selection-offset:calc(var(--wpds-dimension-size-2xs, 16px) + var(--wpds-dimension-gap-xs, 4px) - var(--wpds-dimension-padding-xs, 4px))}._73e7d476cc3bc0b9__list{display:grid;grid-template-areas:\"scrollable\" \"footer\";grid-template-rows:minmax(0,1fr) auto}.f6b66b03322f1ee1__list-scroller{overflow-block:auto;overscroll-behavior:contain;scroll-padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:not(:empty){padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:has(._02107fe2758a66a4__group-label){scroll-padding-block-start:calc(var(--wpds-dimension-size-sm, 24px) + var(--wp-ui-popup-padding, 0px))}._50f8c7ab241bd882__list-scrollable-container{grid-area:scrollable}._627648031bbfdf7b__list-footer{grid-area:footer;padding-block:var(--wp-ui-popup-padding)}._50f8c7ab241bd882__list-scrollable-container:not(:empty)+._627648031bbfdf7b__list-footer{border-block-start:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb)}._18afc2fa990a5f5c__group:not(:first-child){margin-block-start:var(--wpds-dimension-gap-sm,8px)}._02107fe2758a66a4__group-label{align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;min-height:var(--wpds-dimension-size-sm,24px);padding-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));padding-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}.f6b66b03322f1ee1__list-scroller ._02107fe2758a66a4__group-label{background-color:var(--wpds-color-background-surface-neutral-strong,#fff);inset-block-start:calc(var(--wp-ui-popup-padding, 0px)*-1);position:sticky;z-index:1}._79bcb3c92ca6fa7d__separator{background-color:var(--wpds-color-stroke-surface-neutral-weak,#f0f0f0);height:var(--wpds-border-width-xs,1px);margin-block:var(--wpds-dimension-gap-xs,4px);margin-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));margin-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}@media (forced-colors:active){._79bcb3c92ca6fa7d__separator{background-color:CanvasText}}._2cbce1c5b5adb1e9__item-layout{--wp-ui-popup-item-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:var(--wpds-dimension-padding-xs,4px);align-items:center;border-radius:var(--wpds-border-radius-sm,2px);display:flex;gap:var(--wpds-dimension-gap-xs,4px);justify-content:flex-start;line-height:var(--_wp-ui-popup-item-text-line-height);margin-inline:var(--wp-ui-popup-padding);min-height:var(--wp-ui-popup-item-height);min-width:0;overflow-wrap:anywhere;padding-block:var(--wp-ui-popup-item-padding-block);padding-inline:var(--wp-ui-popup-item-padding-inline)}._2cbce1c5b5adb1e9__item-layout:has(>._37e006ad6970ba81__item-icon){align-content:center;align-items:start;display:grid;grid-template-columns:auto minmax(0,1fr);padding-inline-start:calc(var(--wp-ui-popup-item-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}._1dd78cbede6e35cd__item{user-select:none}._1dd78cbede6e35cd__item:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}._1dd78cbede6e35cd__item._2daa1b8a04feffd0__is-size-small{--wp-ui-popup-item-height:var(--wpds-dimension-size-sm,24px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:2px}._1dd78cbede6e35cd__item:not([data-selected]) .ae3474ebab641a04__item-indicator-icon{opacity:0}._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:var(--wpds-color-background-interactive-brand-strong-active,color-mix(in oklch,var(--wp-admin-theme-color,#3858e9) 93%,#000));color:var(--wpds-color-foreground-interactive-brand-strong-active,#fff);outline:none}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:Highlight;color:HighlightText;forced-color-adjust:none}}._1dd78cbede6e35cd__item[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}._1dd78cbede6e35cd__item[data-disabled]:focus-visible{--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:0}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-disabled]{color:GrayText}}._37e006ad6970ba81__item-icon{align-items:center;display:flex;height:var(--_wp-ui-popup-item-text-line-height);justify-content:center;pointer-events:none;width:var(--wpds-dimension-size-2xs,16px)}.ae3474ebab641a04__item-indicator-icon{flex-shrink:0}.aeb976f46feda2c9__item-content{align-items:center;display:flex;gap:var(--wpds-dimension-gap-xs,4px);min-width:0}.b1b7303021a6b12b__item-text{display:flex;flex-direction:column;min-width:0;row-gap:var(--wpds-dimension-gap-xs,4px)}._48db068fa209168b__item-label{--_gcd-heading-color:currentColor;min-width:0}._3896dba36e8bf6f6__item-description{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e)}._1dd78cbede6e35cd__item[data-disabled] ._3896dba36e8bf6f6__item-description,._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]) ._3896dba36e8bf6f6__item-description{--_gcd-heading-color:currentColor;color:inherit}.d4cb1f31e4f8c202__loading-indicator{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px)}.c1b9c01364ebfd4d__status:has(.d4cb1f31e4f8c202__loading-indicator){padding-block:var(--wp-ui-popup-padding)}:where(.e917243bda44e28a__popup) ._5b76e82d460f52ae__list-chrome,:where(.e917243bda44e28a__popup) .fb643bfb5fbbf8f1__empty:not(:empty){grid-area:main}:where(.e917243bda44e28a__popup) .c1b9c01364ebfd4d__status{grid-area:status}.c1b9c01364ebfd4d__status:not(:empty):not(:has([data-visually-hidden],.d4cb1f31e4f8c202__loading-indicator)),.fb643bfb5fbbf8f1__empty:not(:empty){--wp-ui-popup-empty-min-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-empty-padding-inline:var(--wpds-dimension-padding-md,12px);align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px);min-height:var(--wp-ui-popup-empty-min-height);padding-inline:var(--wp-ui-popup-empty-padding-inline)}}@layer compositions{._3896dba36e8bf6f6__item-description,._48db068fa209168b__item-label{--_gcd-p-line-height:var(--_wp-ui-popup-item-text-line-height);line-height:var(--_wp-ui-popup-item-text-line-height)}.deaa5468b0962ef5__loading-spinner{height:var(--wpds-dimension-size-3xs,12px);width:var(--wpds-dimension-size-3xs,12px)}}}");
-	var item_popup_module_default$6 = {
-		"popup": "e917243bda44e28a__popup _069972d5e326bada__dropdown-motion",
-		"is-width-anchor": "a9e76ec65e0ccfa3__is-width-anchor",
-		"is-width-content": "_38ba4006800e9bff__is-width-content",
-		"is-width-available": "e0197581d7333713__is-width-available",
-		"is-width-sm": "_327e8c24c899a760__is-width-sm",
-		"is-width-md": "_1abe06e09e09860c__is-width-md",
-		"is-width-lg": "_06ee41ecb2671172__is-width-lg",
-		"fixed-width-presets": "_92b785a402a0adf6__fixed-width-presets",
-		"is-align-item-with-trigger": "f3219b25eca4b1b5__is-align-item-with-trigger",
-		"list-chrome": "_5b76e82d460f52ae__list-chrome",
-		"item-icon": "_37e006ad6970ba81__item-icon",
-		"list": "_73e7d476cc3bc0b9__list _5b76e82d460f52ae__list-chrome",
-		"list-scroller": "f6b66b03322f1ee1__list-scroller",
-		"group-label": "_02107fe2758a66a4__group-label",
-		"list-scrollable-container": "_50f8c7ab241bd882__list-scrollable-container f6b66b03322f1ee1__list-scroller",
-		"list-footer": "_627648031bbfdf7b__list-footer",
-		"group": "_18afc2fa990a5f5c__group",
-		"separator": "_79bcb3c92ca6fa7d__separator",
-		"item-layout": "_2cbce1c5b5adb1e9__item-layout",
-		"item": "_1dd78cbede6e35cd__item _2cbce1c5b5adb1e9__item-layout",
-		"is-size-small": "_2daa1b8a04feffd0__is-size-small",
-		"item-indicator-icon": "ae3474ebab641a04__item-indicator-icon",
-		"item-content": "aeb976f46feda2c9__item-content",
-		"item-text": "b1b7303021a6b12b__item-text",
-		"item-label": "_48db068fa209168b__item-label",
-		"item-description": "_3896dba36e8bf6f6__item-description",
-		"loading-indicator": "d4cb1f31e4f8c202__loading-indicator _2cbce1c5b5adb1e9__item-layout",
-		"status": "c1b9c01364ebfd4d__status",
-		"empty": "fb643bfb5fbbf8f1__empty",
-		"loading-spinner": "deaa5468b0962ef5__loading-spinner"
+	registerStyle$7("f1111e65b4", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._071bdd99bfd7971d__text{--_gcd-heading-font-size:var(--_wp-ui-text-font-size);--_gcd-heading-font-weight:var(--_wp-ui-text-font-weight);--_gcd-p-font-size:var(--_wp-ui-text-font-size);--_gcd-p-line-height:var(--_wp-ui-text-line-height);text-wrap:pretty;font-family:var(--_wp-ui-text-font-family);font-size:var(--_wp-ui-text-font-size);font-weight:var(--_wp-ui-text-font-weight);line-height:var(--_wp-ui-text-line-height);margin:0}._044639169be0ddc8__heading-2xl{--_wp-ui-text-font-family:var(--wpds-typography-font-family-heading,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-emphasis,600);--_wp-ui-text-font-size:var(--wpds-typography-font-size-2xl,32px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-2xl,40px)}._6d09f119bc9d4082__heading-xl{--_wp-ui-text-font-family:var(--wpds-typography-font-family-heading,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-emphasis,600);--_wp-ui-text-font-size:var(--wpds-typography-font-size-xl,20px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-md,24px)}._91d66fab1e491589__heading-lg{--_wp-ui-text-font-family:var(--wpds-typography-font-family-heading,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-emphasis,600);--_wp-ui-text-font-size:var(--wpds-typography-font-size-lg,15px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-sm,20px)}.fa45095e6c448022__heading-md{--_wp-ui-text-font-family:var(--wpds-typography-font-family-heading,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-emphasis,600);--_wp-ui-text-font-size:var(--wpds-typography-font-size-md,13px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-sm,20px)}._8005563893523539__heading-sm{--_wp-ui-text-font-family:var(--wpds-typography-font-family-heading,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-emphasis,600);--_wp-ui-text-font-size:var(--wpds-typography-font-size-xs,11px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-xs,16px);text-transform:uppercase}._304c298de3ee1214__body-xl{--_wp-ui-text-font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-default,400);--_wp-ui-text-font-size:var(--wpds-typography-font-size-xl,20px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-xl,32px)}._739e6a8e329f4d6a__body-lg{--_wp-ui-text-font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-default,400);--_wp-ui-text-font-size:var(--wpds-typography-font-size-lg,15px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-md,24px)}._330441fcf3fa3e88__body-md{--_wp-ui-text-font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-default,400);--_wp-ui-text-font-size:var(--wpds-typography-font-size-md,13px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-sm,20px)}.cf8040c939c453ff__body-sm{--_wp-ui-text-font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);--_wp-ui-text-font-weight:var(--wpds-typography-font-weight-default,400);--_wp-ui-text-font-size:var(--wpds-typography-font-size-sm,12px);--_wp-ui-text-line-height:var(--wpds-typography-line-height-xs,16px)}}}");
+	var style_module_default$3 = {
+		"text": "_071bdd99bfd7971d__text",
+		"heading-2xl": "_044639169be0ddc8__heading-2xl",
+		"heading-xl": "_6d09f119bc9d4082__heading-xl",
+		"heading-lg": "_91d66fab1e491589__heading-lg",
+		"heading-md": "fa45095e6c448022__heading-md",
+		"heading-sm": "_8005563893523539__heading-sm",
+		"body-xl": "_304c298de3ee1214__body-xl",
+		"body-lg": "_739e6a8e329f4d6a__body-lg",
+		"body-md": "_330441fcf3fa3e88__body-md",
+		"body-sm": "cf8040c939c453ff__body-sm"
 	};
-	/**
-	* Renders a label for a `Select.Group`, describing the group of items
-	* it is associated with.
+
+// packages/ui/build-module/text/text.mjs
+/**
+	* A text component for rendering content with predefined typographic variants.
+	* Built on design tokens for consistent typography across the UI.
 	*/
-	const GroupLabel = (0, _wordpress_element.forwardRef)(function UnforwardedGroupLabel({ className, children, ...restProps }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Text, {
-			variant: "heading-sm",
-			className: clsx(item_popup_module_default$6["group-label"], className),
-			render: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectGroupLabel, {
-				ref,
-				...restProps
-			}),
-			children
+	const Text = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedText({ variant = "body-md", render, className, ...props }, ref) {
+		return useRender({
+			render,
+			defaultTagName: "span",
+			ref,
+			props: mergeProps(props, { className: clsx(style_module_default$3.text, global_css_defense_module_default.heading, global_css_defense_module_default.p, style_module_default$3[variant], className) })
 		});
 	});
 
-// packages/ui/build-module/form/primitives/select/item-description.mjs
+// packages/ui/build-module/utils/render-slot-with-children.mjs
+/**
+	* Fills an optional "slot" element prop with content by cloning it and
+	* injecting the given `children`. When `slot` is undefined, the provided
+	* `defaultSlot` is used in its place.
+	*
+	* Shared by overlay `Popup` components for their slot-shaped customization
+	* props (e.g. `portal`, `positioner`), so the merge behavior — defaults,
+	* children injection — stays consistent across all of them.
+	*
+	* Callers should type the slot prop as `ReactElement<Omit<Props, 'children'>>`:
+	* any subtree passed on the slot element is overwritten by `children`.
+	*
+	* @param slot        Optional element from the slot prop (e.g. `<Tooltip.Portal … />`
+	*                    or `<Tooltip.Positioner … />`). When omitted, `defaultSlot`
+	*                    is used. Injected `children` replace any subtree the caller
+	*                    may have passed on the slot element.
+	* @param defaultSlot Unpopulated default element used when `slot` is omitted
+	*                    (e.g. `<Tooltip.Portal />`).
+	* @param children    Content to inject as the slot's children (backdrop,
+	*                    positioner, popup subtree, etc.).
+	*/
+	function renderSlotWithChildren(slot, defaultSlot, children) {
+		return (0, import__wp_global_wp$10.cloneElement)(slot ?? defaultSlot, { children });
+	}
+
+// packages/ui/build-module/utils/css/item-popup.module.scss.mjs
 	const STYLE_HASH_ATTRIBUTE$6 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -11619,7 +10560,7 @@ react_dom = __toESM(react_dom, 1);
 		for (const targetDocument of runtime.documents.keys()) injectStyle$6(targetDocument, hash, css);
 	}
 	registerStyle$6("f626eef57a", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._069972d5e326bada__dropdown-motion,._66136bf671f00b1f__dropdown-motion--fade-only{--wp-ui-dropdown-slide-distance:4px;--wp-ui-dropdown-slide-duration:var(--wpds-motion-duration-md,200ms);--wp-ui-dropdown-slide-easing:var(--wpds-motion-easing-expressive,cubic-bezier(0.25,0,0,1));--wp-ui-dropdown-fade-duration:var(--wpds-motion-duration-sm,100ms);--wp-ui-dropdown-fade-easing:linear;@media not (prefers-reduced-motion){transition-duration:var(--wp-ui-dropdown-slide-duration),var(--wp-ui-dropdown-fade-duration);transition-property:transform,opacity;transition-timing-function:var(--wp-ui-dropdown-slide-easing),var(--wp-ui-dropdown-fade-easing);will-change:transform,opacity}opacity:1;&[data-instant]{transition:none}&[data-ending-style],&[data-starting-style]{opacity:0}}._069972d5e326bada__dropdown-motion{transform:translate(0);&[data-side=bottom][data-ending-style],&[data-side=bottom][data-starting-style]{transform:translateY(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=top][data-ending-style],&[data-side=top][data-starting-style]{transform:translateY(var(--wp-ui-dropdown-slide-distance))}&[data-side=left][data-ending-style],&[data-side=left][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=right][data-ending-style],&[data-side=right][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=inline-start][data-ending-style],&[data-side=inline-start][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=inline-end][data-ending-style],&[data-side=inline-end][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-start][data-ending-style],&:dir(rtl)[data-side=inline-start][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-end][data-ending-style],&:dir(rtl)[data-side=inline-end][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}}}}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.e917243bda44e28a__popup{--wp-ui-popup-padding:var(--wpds-dimension-padding-xs,4px);--_wp-ui-popup-item-text-line-height:var(--wpds-typography-line-height-xs,16px);background-color:var(--wpds-color-background-surface-neutral-strong,#fff);border:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb);border-radius:var(--wpds-border-radius-md,4px);box-shadow:var(--wpds-shadow-outer-md,0 2px 3px #0000000d,0 4px 5px #0000000a,0 12px 12px #00000008,0 16px 16px #00000005);display:grid;grid-template-areas:\"header\" \"status\" \"main\";grid-template-rows:auto auto minmax(0,1fr);max-height:min(var(--available-height),480px,60dvh);max-width:min(var(--available-width),var(--_wp-ui-item-popup-max-width,var(--available-width)));min-width:var(--anchor-width)}.a9e76ec65e0ccfa3__is-width-anchor{width:var(--anchor-width)}._38ba4006800e9bff__is-width-content,.a9e76ec65e0ccfa3__is-width-anchor,.e0197581d7333713__is-width-available{--_wp-ui-item-popup-max-width:var(--available-width)}._38ba4006800e9bff__is-width-content{width:auto}._327e8c24c899a760__is-width-sm{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-sm,320px)}._1abe06e09e09860c__is-width-md{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-md,400px)}._06ee41ecb2671172__is-width-lg{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-lg,560px)}._92b785a402a0adf6__fixed-width-presets._06ee41ecb2671172__is-width-lg,._92b785a402a0adf6__fixed-width-presets._1abe06e09e09860c__is-width-md,._92b785a402a0adf6__fixed-width-presets._327e8c24c899a760__is-width-sm{width:min(var(--available-width),var(--_wp-ui-item-popup-max-width))}.e0197581d7333713__is-width-available{width:var(--available-width)}.f3219b25eca4b1b5__is-align-item-with-trigger[data-side=none] .e917243bda44e28a__popup{max-height:none}._5b76e82d460f52ae__list-chrome{--_wp-ui-popup-selection-offset:0px;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px)}._5b76e82d460f52ae__list-chrome:has(._37e006ad6970ba81__item-icon){--_wp-ui-popup-selection-offset:calc(var(--wpds-dimension-size-2xs, 16px) + var(--wpds-dimension-gap-xs, 4px) - var(--wpds-dimension-padding-xs, 4px))}._73e7d476cc3bc0b9__list{display:grid;grid-template-areas:\"scrollable\" \"footer\";grid-template-rows:minmax(0,1fr) auto}.f6b66b03322f1ee1__list-scroller{overflow-block:auto;overscroll-behavior:contain;scroll-padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:not(:empty){padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:has(._02107fe2758a66a4__group-label){scroll-padding-block-start:calc(var(--wpds-dimension-size-sm, 24px) + var(--wp-ui-popup-padding, 0px))}._50f8c7ab241bd882__list-scrollable-container{grid-area:scrollable}._627648031bbfdf7b__list-footer{grid-area:footer;padding-block:var(--wp-ui-popup-padding)}._50f8c7ab241bd882__list-scrollable-container:not(:empty)+._627648031bbfdf7b__list-footer{border-block-start:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb)}._18afc2fa990a5f5c__group:not(:first-child){margin-block-start:var(--wpds-dimension-gap-sm,8px)}._02107fe2758a66a4__group-label{align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;min-height:var(--wpds-dimension-size-sm,24px);padding-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));padding-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}.f6b66b03322f1ee1__list-scroller ._02107fe2758a66a4__group-label{background-color:var(--wpds-color-background-surface-neutral-strong,#fff);inset-block-start:calc(var(--wp-ui-popup-padding, 0px)*-1);position:sticky;z-index:1}._79bcb3c92ca6fa7d__separator{background-color:var(--wpds-color-stroke-surface-neutral-weak,#f0f0f0);height:var(--wpds-border-width-xs,1px);margin-block:var(--wpds-dimension-gap-xs,4px);margin-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));margin-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}@media (forced-colors:active){._79bcb3c92ca6fa7d__separator{background-color:CanvasText}}._2cbce1c5b5adb1e9__item-layout{--wp-ui-popup-item-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:var(--wpds-dimension-padding-xs,4px);align-items:center;border-radius:var(--wpds-border-radius-sm,2px);display:flex;gap:var(--wpds-dimension-gap-xs,4px);justify-content:flex-start;line-height:var(--_wp-ui-popup-item-text-line-height);margin-inline:var(--wp-ui-popup-padding);min-height:var(--wp-ui-popup-item-height);min-width:0;overflow-wrap:anywhere;padding-block:var(--wp-ui-popup-item-padding-block);padding-inline:var(--wp-ui-popup-item-padding-inline)}._2cbce1c5b5adb1e9__item-layout:has(>._37e006ad6970ba81__item-icon){align-content:center;align-items:start;display:grid;grid-template-columns:auto minmax(0,1fr);padding-inline-start:calc(var(--wp-ui-popup-item-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}._1dd78cbede6e35cd__item{user-select:none}._1dd78cbede6e35cd__item:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}._1dd78cbede6e35cd__item._2daa1b8a04feffd0__is-size-small{--wp-ui-popup-item-height:var(--wpds-dimension-size-sm,24px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:2px}._1dd78cbede6e35cd__item:not([data-selected]) .ae3474ebab641a04__item-indicator-icon{opacity:0}._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:var(--wpds-color-background-interactive-brand-strong-active,color-mix(in oklch,var(--wp-admin-theme-color,#3858e9) 93%,#000));color:var(--wpds-color-foreground-interactive-brand-strong-active,#fff);outline:none}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:Highlight;color:HighlightText;forced-color-adjust:none}}._1dd78cbede6e35cd__item[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}._1dd78cbede6e35cd__item[data-disabled]:focus-visible{--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:0}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-disabled]{color:GrayText}}._37e006ad6970ba81__item-icon{align-items:center;display:flex;height:var(--_wp-ui-popup-item-text-line-height);justify-content:center;pointer-events:none;width:var(--wpds-dimension-size-2xs,16px)}.ae3474ebab641a04__item-indicator-icon{flex-shrink:0}.aeb976f46feda2c9__item-content{align-items:center;display:flex;gap:var(--wpds-dimension-gap-xs,4px);min-width:0}.b1b7303021a6b12b__item-text{display:flex;flex-direction:column;min-width:0;row-gap:var(--wpds-dimension-gap-xs,4px)}._48db068fa209168b__item-label{--_gcd-heading-color:currentColor;min-width:0}._3896dba36e8bf6f6__item-description{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e)}._1dd78cbede6e35cd__item[data-disabled] ._3896dba36e8bf6f6__item-description,._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]) ._3896dba36e8bf6f6__item-description{--_gcd-heading-color:currentColor;color:inherit}.d4cb1f31e4f8c202__loading-indicator{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px)}.c1b9c01364ebfd4d__status:has(.d4cb1f31e4f8c202__loading-indicator){padding-block:var(--wp-ui-popup-padding)}:where(.e917243bda44e28a__popup) ._5b76e82d460f52ae__list-chrome,:where(.e917243bda44e28a__popup) .fb643bfb5fbbf8f1__empty:not(:empty){grid-area:main}:where(.e917243bda44e28a__popup) .c1b9c01364ebfd4d__status{grid-area:status}.c1b9c01364ebfd4d__status:not(:empty):not(:has([data-visually-hidden],.d4cb1f31e4f8c202__loading-indicator)),.fb643bfb5fbbf8f1__empty:not(:empty){--wp-ui-popup-empty-min-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-empty-padding-inline:var(--wpds-dimension-padding-md,12px);align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px);min-height:var(--wp-ui-popup-empty-min-height);padding-inline:var(--wp-ui-popup-empty-padding-inline)}}@layer compositions{._3896dba36e8bf6f6__item-description,._48db068fa209168b__item-label{--_gcd-p-line-height:var(--_wp-ui-popup-item-text-line-height);line-height:var(--_wp-ui-popup-item-text-line-height)}.deaa5468b0962ef5__loading-spinner{height:var(--wpds-dimension-size-3xs,12px);width:var(--wpds-dimension-size-3xs,12px)}}}");
-	var item_popup_module_default$5 = {
+	var item_popup_module_default = {
 		"popup": "e917243bda44e28a__popup _069972d5e326bada__dropdown-motion",
 		"is-width-anchor": "a9e76ec65e0ccfa3__is-width-anchor",
 		"is-width-content": "_38ba4006800e9bff__is-width-content",
@@ -11651,24 +10592,21 @@ react_dom = __toESM(react_dom, 1);
 		"empty": "fb643bfb5fbbf8f1__empty",
 		"loading-spinner": "deaa5468b0962ef5__loading-spinner"
 	};
-	const ITEM_DESCRIPTION_DIRECT_CHILD = Symbol();
-	/**
-	* Supplementary content for a select item. Its text contributes to the item's
-	* accessible description. Use it as a direct child after `Select.ItemLabel`.
-	* Content should be text or non-interactive inline markup.
-	*/
-	const ItemDescription = (0, _wordpress_element.forwardRef)(function UnforwardedItemDescription(props, ref) {
-		const { className, validationToken, ...restProps } = props;
-		if (validationToken !== ITEM_DESCRIPTION_DIRECT_CHILD) throw new Error("Select.ItemDescription: Missing direct select item parent. Render <Select.ItemDescription> as a direct child of <Select.Item>.");
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Text, {
-			ref,
-			variant: "body-sm",
-			className: clsx(item_popup_module_default$5["item-description"], className),
-			...restProps
-		});
-	});
 
-// packages/ui/build-module/form/primitives/select/item-label.mjs
+// packages/ui/build-module/utils/css/item-popup.mjs
+	function getItemPopupWidthClassName(width = "anchor") {
+		switch (width) {
+			case "available": return item_popup_module_default["is-width-available"];
+			case "content": return item_popup_module_default["is-width-content"];
+			case "lg": return item_popup_module_default["is-width-lg"];
+			case "md": return item_popup_module_default["is-width-md"];
+			case "sm": return item_popup_module_default["is-width-sm"];
+			case "anchor": return item_popup_module_default["is-width-anchor"];
+			default: return false;
+		}
+	}
+
+// packages/ui/build-module/utils/css/wp-compat-overlay-slot.module.css.mjs
 	const STYLE_HASH_ATTRIBUTE$5 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -11770,57 +10708,133 @@ react_dom = __toESM(react_dom, 1);
 		runtime.styles.set(hash, css);
 		for (const targetDocument of runtime.documents.keys()) injectStyle$5(targetDocument, hash, css);
 	}
-	registerStyle$5("f626eef57a", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._069972d5e326bada__dropdown-motion,._66136bf671f00b1f__dropdown-motion--fade-only{--wp-ui-dropdown-slide-distance:4px;--wp-ui-dropdown-slide-duration:var(--wpds-motion-duration-md,200ms);--wp-ui-dropdown-slide-easing:var(--wpds-motion-easing-expressive,cubic-bezier(0.25,0,0,1));--wp-ui-dropdown-fade-duration:var(--wpds-motion-duration-sm,100ms);--wp-ui-dropdown-fade-easing:linear;@media not (prefers-reduced-motion){transition-duration:var(--wp-ui-dropdown-slide-duration),var(--wp-ui-dropdown-fade-duration);transition-property:transform,opacity;transition-timing-function:var(--wp-ui-dropdown-slide-easing),var(--wp-ui-dropdown-fade-easing);will-change:transform,opacity}opacity:1;&[data-instant]{transition:none}&[data-ending-style],&[data-starting-style]{opacity:0}}._069972d5e326bada__dropdown-motion{transform:translate(0);&[data-side=bottom][data-ending-style],&[data-side=bottom][data-starting-style]{transform:translateY(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=top][data-ending-style],&[data-side=top][data-starting-style]{transform:translateY(var(--wp-ui-dropdown-slide-distance))}&[data-side=left][data-ending-style],&[data-side=left][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=right][data-ending-style],&[data-side=right][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=inline-start][data-ending-style],&[data-side=inline-start][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=inline-end][data-ending-style],&[data-side=inline-end][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-start][data-ending-style],&:dir(rtl)[data-side=inline-start][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-end][data-ending-style],&:dir(rtl)[data-side=inline-end][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}}}}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.e917243bda44e28a__popup{--wp-ui-popup-padding:var(--wpds-dimension-padding-xs,4px);--_wp-ui-popup-item-text-line-height:var(--wpds-typography-line-height-xs,16px);background-color:var(--wpds-color-background-surface-neutral-strong,#fff);border:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb);border-radius:var(--wpds-border-radius-md,4px);box-shadow:var(--wpds-shadow-outer-md,0 2px 3px #0000000d,0 4px 5px #0000000a,0 12px 12px #00000008,0 16px 16px #00000005);display:grid;grid-template-areas:\"header\" \"status\" \"main\";grid-template-rows:auto auto minmax(0,1fr);max-height:min(var(--available-height),480px,60dvh);max-width:min(var(--available-width),var(--_wp-ui-item-popup-max-width,var(--available-width)));min-width:var(--anchor-width)}.a9e76ec65e0ccfa3__is-width-anchor{width:var(--anchor-width)}._38ba4006800e9bff__is-width-content,.a9e76ec65e0ccfa3__is-width-anchor,.e0197581d7333713__is-width-available{--_wp-ui-item-popup-max-width:var(--available-width)}._38ba4006800e9bff__is-width-content{width:auto}._327e8c24c899a760__is-width-sm{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-sm,320px)}._1abe06e09e09860c__is-width-md{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-md,400px)}._06ee41ecb2671172__is-width-lg{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-lg,560px)}._92b785a402a0adf6__fixed-width-presets._06ee41ecb2671172__is-width-lg,._92b785a402a0adf6__fixed-width-presets._1abe06e09e09860c__is-width-md,._92b785a402a0adf6__fixed-width-presets._327e8c24c899a760__is-width-sm{width:min(var(--available-width),var(--_wp-ui-item-popup-max-width))}.e0197581d7333713__is-width-available{width:var(--available-width)}.f3219b25eca4b1b5__is-align-item-with-trigger[data-side=none] .e917243bda44e28a__popup{max-height:none}._5b76e82d460f52ae__list-chrome{--_wp-ui-popup-selection-offset:0px;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px)}._5b76e82d460f52ae__list-chrome:has(._37e006ad6970ba81__item-icon){--_wp-ui-popup-selection-offset:calc(var(--wpds-dimension-size-2xs, 16px) + var(--wpds-dimension-gap-xs, 4px) - var(--wpds-dimension-padding-xs, 4px))}._73e7d476cc3bc0b9__list{display:grid;grid-template-areas:\"scrollable\" \"footer\";grid-template-rows:minmax(0,1fr) auto}.f6b66b03322f1ee1__list-scroller{overflow-block:auto;overscroll-behavior:contain;scroll-padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:not(:empty){padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:has(._02107fe2758a66a4__group-label){scroll-padding-block-start:calc(var(--wpds-dimension-size-sm, 24px) + var(--wp-ui-popup-padding, 0px))}._50f8c7ab241bd882__list-scrollable-container{grid-area:scrollable}._627648031bbfdf7b__list-footer{grid-area:footer;padding-block:var(--wp-ui-popup-padding)}._50f8c7ab241bd882__list-scrollable-container:not(:empty)+._627648031bbfdf7b__list-footer{border-block-start:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb)}._18afc2fa990a5f5c__group:not(:first-child){margin-block-start:var(--wpds-dimension-gap-sm,8px)}._02107fe2758a66a4__group-label{align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;min-height:var(--wpds-dimension-size-sm,24px);padding-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));padding-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}.f6b66b03322f1ee1__list-scroller ._02107fe2758a66a4__group-label{background-color:var(--wpds-color-background-surface-neutral-strong,#fff);inset-block-start:calc(var(--wp-ui-popup-padding, 0px)*-1);position:sticky;z-index:1}._79bcb3c92ca6fa7d__separator{background-color:var(--wpds-color-stroke-surface-neutral-weak,#f0f0f0);height:var(--wpds-border-width-xs,1px);margin-block:var(--wpds-dimension-gap-xs,4px);margin-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));margin-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}@media (forced-colors:active){._79bcb3c92ca6fa7d__separator{background-color:CanvasText}}._2cbce1c5b5adb1e9__item-layout{--wp-ui-popup-item-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:var(--wpds-dimension-padding-xs,4px);align-items:center;border-radius:var(--wpds-border-radius-sm,2px);display:flex;gap:var(--wpds-dimension-gap-xs,4px);justify-content:flex-start;line-height:var(--_wp-ui-popup-item-text-line-height);margin-inline:var(--wp-ui-popup-padding);min-height:var(--wp-ui-popup-item-height);min-width:0;overflow-wrap:anywhere;padding-block:var(--wp-ui-popup-item-padding-block);padding-inline:var(--wp-ui-popup-item-padding-inline)}._2cbce1c5b5adb1e9__item-layout:has(>._37e006ad6970ba81__item-icon){align-content:center;align-items:start;display:grid;grid-template-columns:auto minmax(0,1fr);padding-inline-start:calc(var(--wp-ui-popup-item-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}._1dd78cbede6e35cd__item{user-select:none}._1dd78cbede6e35cd__item:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}._1dd78cbede6e35cd__item._2daa1b8a04feffd0__is-size-small{--wp-ui-popup-item-height:var(--wpds-dimension-size-sm,24px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:2px}._1dd78cbede6e35cd__item:not([data-selected]) .ae3474ebab641a04__item-indicator-icon{opacity:0}._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:var(--wpds-color-background-interactive-brand-strong-active,color-mix(in oklch,var(--wp-admin-theme-color,#3858e9) 93%,#000));color:var(--wpds-color-foreground-interactive-brand-strong-active,#fff);outline:none}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:Highlight;color:HighlightText;forced-color-adjust:none}}._1dd78cbede6e35cd__item[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}._1dd78cbede6e35cd__item[data-disabled]:focus-visible{--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:0}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-disabled]{color:GrayText}}._37e006ad6970ba81__item-icon{align-items:center;display:flex;height:var(--_wp-ui-popup-item-text-line-height);justify-content:center;pointer-events:none;width:var(--wpds-dimension-size-2xs,16px)}.ae3474ebab641a04__item-indicator-icon{flex-shrink:0}.aeb976f46feda2c9__item-content{align-items:center;display:flex;gap:var(--wpds-dimension-gap-xs,4px);min-width:0}.b1b7303021a6b12b__item-text{display:flex;flex-direction:column;min-width:0;row-gap:var(--wpds-dimension-gap-xs,4px)}._48db068fa209168b__item-label{--_gcd-heading-color:currentColor;min-width:0}._3896dba36e8bf6f6__item-description{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e)}._1dd78cbede6e35cd__item[data-disabled] ._3896dba36e8bf6f6__item-description,._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]) ._3896dba36e8bf6f6__item-description{--_gcd-heading-color:currentColor;color:inherit}.d4cb1f31e4f8c202__loading-indicator{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px)}.c1b9c01364ebfd4d__status:has(.d4cb1f31e4f8c202__loading-indicator){padding-block:var(--wp-ui-popup-padding)}:where(.e917243bda44e28a__popup) ._5b76e82d460f52ae__list-chrome,:where(.e917243bda44e28a__popup) .fb643bfb5fbbf8f1__empty:not(:empty){grid-area:main}:where(.e917243bda44e28a__popup) .c1b9c01364ebfd4d__status{grid-area:status}.c1b9c01364ebfd4d__status:not(:empty):not(:has([data-visually-hidden],.d4cb1f31e4f8c202__loading-indicator)),.fb643bfb5fbbf8f1__empty:not(:empty){--wp-ui-popup-empty-min-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-empty-padding-inline:var(--wpds-dimension-padding-md,12px);align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px);min-height:var(--wp-ui-popup-empty-min-height);padding-inline:var(--wp-ui-popup-empty-padding-inline)}}@layer compositions{._3896dba36e8bf6f6__item-description,._48db068fa209168b__item-label{--_gcd-p-line-height:var(--_wp-ui-popup-item-text-line-height);line-height:var(--_wp-ui-popup-item-text-line-height)}.deaa5468b0962ef5__loading-spinner{height:var(--wpds-dimension-size-3xs,12px);width:var(--wpds-dimension-size-3xs,12px)}}}");
-	var item_popup_module_default$4 = {
-		"popup": "e917243bda44e28a__popup _069972d5e326bada__dropdown-motion",
-		"is-width-anchor": "a9e76ec65e0ccfa3__is-width-anchor",
-		"is-width-content": "_38ba4006800e9bff__is-width-content",
-		"is-width-available": "e0197581d7333713__is-width-available",
-		"is-width-sm": "_327e8c24c899a760__is-width-sm",
-		"is-width-md": "_1abe06e09e09860c__is-width-md",
-		"is-width-lg": "_06ee41ecb2671172__is-width-lg",
-		"fixed-width-presets": "_92b785a402a0adf6__fixed-width-presets",
-		"is-align-item-with-trigger": "f3219b25eca4b1b5__is-align-item-with-trigger",
-		"list-chrome": "_5b76e82d460f52ae__list-chrome",
-		"item-icon": "_37e006ad6970ba81__item-icon",
-		"list": "_73e7d476cc3bc0b9__list _5b76e82d460f52ae__list-chrome",
-		"list-scroller": "f6b66b03322f1ee1__list-scroller",
-		"group-label": "_02107fe2758a66a4__group-label",
-		"list-scrollable-container": "_50f8c7ab241bd882__list-scrollable-container f6b66b03322f1ee1__list-scroller",
-		"list-footer": "_627648031bbfdf7b__list-footer",
-		"group": "_18afc2fa990a5f5c__group",
-		"separator": "_79bcb3c92ca6fa7d__separator",
-		"item-layout": "_2cbce1c5b5adb1e9__item-layout",
-		"item": "_1dd78cbede6e35cd__item _2cbce1c5b5adb1e9__item-layout",
-		"is-size-small": "_2daa1b8a04feffd0__is-size-small",
-		"item-indicator-icon": "ae3474ebab641a04__item-indicator-icon",
-		"item-content": "aeb976f46feda2c9__item-content",
-		"item-text": "b1b7303021a6b12b__item-text",
-		"item-label": "_48db068fa209168b__item-label",
-		"item-description": "_3896dba36e8bf6f6__item-description",
-		"loading-indicator": "d4cb1f31e4f8c202__loading-indicator _2cbce1c5b5adb1e9__item-layout",
-		"status": "c1b9c01364ebfd4d__status",
-		"empty": "fb643bfb5fbbf8f1__empty",
-		"loading-spinner": "deaa5468b0962ef5__loading-spinner"
-	};
-	/**
-	* The primary label of a select item. Use it as the first direct child of
-	* every item. Its content is the item's accessible name. The trigger label
-	* still comes from the selected item's `label` (via `items` or an object
-	* value) or from `Select.Trigger` children.
+	registerStyle$5("40df669685", "._9e7887c25dedb459__slot{inset:0;isolation:isolate;pointer-events:none;position:fixed;z-index:1000000003}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._9e7887c25dedb459__slot>*{pointer-events:auto}}}");
+	var wp_compat_overlay_slot_module_default = { "slot": "_9e7887c25dedb459__slot" };
+
+// packages/ui/build-module/utils/wp-compat-overlay-slot.mjs
+/**
+	* Marker attribute on the compat overlay slot element.
 	*/
-	const ItemLabel = (0, _wordpress_element.forwardRef)(function UnforwardedItemLabel({ children, className, render, ...restProps }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Text, {
-			ref,
-			variant: "body-md",
-			render: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectItemText, { render }),
-			className: clsx(item_popup_module_default$4["item-label"], className),
-			...restProps,
+	const WP_COMPAT_OVERLAY_SLOT_ATTRIBUTE = "data-wp-compat-overlay-slot";
+	function resolveOwnerDocument() {
+		return typeof document === "undefined" ? null : document;
+	}
+	function isInWordPressEnvironment() {
+		let topWp;
+		try {
+			topWp = window.top?.wp;
+		} catch {}
+		const wp = topWp ?? window.wp;
+		return typeof wp?.components === "object" && wp.components !== null;
+	}
+	let cachedSlot = null;
+	function ensureSlotIsAccessible(element) {
+		element.setAttribute("aria-hidden", "false");
+		return element;
+	}
+	function createSlot(ownerDocument) {
+		const element = ownerDocument.createElement("div");
+		element.setAttribute(WP_COMPAT_OVERLAY_SLOT_ATTRIBUTE, "");
+		if (wp_compat_overlay_slot_module_default.slot) element.classList.add(wp_compat_overlay_slot_module_default.slot);
+		ownerDocument.body.appendChild(element);
+		return element;
+	}
+	/**
+	* Returns the body-level compat overlay slot when the runtime opts in,
+	* lazily creating it on first call. Returns `undefined` otherwise — so the
+	* return value can be forwarded straight to a `container` prop, leaving the
+	* default portal container in effect.
+	*
+	* Two opt-in paths:
+	*
+	* - Auto-detected when `window.wp.components` is on the global — the
+	*   typical script-loader setup for WordPress plugins and admin screens.
+	* - Explicit, via `useEnableWpCompatOverlaySlot()` — for hosts that bundle
+	*   `@wordpress/components` (or only `@wordpress/ui`) directly rather than
+	*   relying on the global.
+	*
+	* The slot is a single `<div data-wp-compat-overlay-slot>` appended to the
+	* local document's body. Subsequent calls return the same element; if it's
+	* been removed it's recreated, and a slot created by another
+	* `@wordpress/ui` instance in the same document is adopted rather than
+	* duplicated.
+	*/
+	function getWpCompatOverlaySlot() {
+		if (typeof window === "undefined") return;
+		if (!isInWordPressEnvironment() && window.__wpUiCompatOverlaySlotEnabled !== true) return;
+		const ownerDocument = resolveOwnerDocument();
+		if (!ownerDocument || !ownerDocument.body) return;
+		if (cachedSlot && cachedSlot.ownerDocument === ownerDocument && cachedSlot.isConnected) return ensureSlotIsAccessible(cachedSlot);
+		const existing = ownerDocument.querySelector(`[${WP_COMPAT_OVERLAY_SLOT_ATTRIBUTE}]`);
+		if (existing instanceof HTMLDivElement) {
+			cachedSlot = ensureSlotIsAccessible(existing);
+			return cachedSlot;
+		}
+		if (cachedSlot?.isConnected) cachedSlot.remove();
+		cachedSlot = ensureSlotIsAccessible(createSlot(ownerDocument));
+		return cachedSlot;
+	}
+
+// packages/ui/build-module/form/primitives/constants.mjs
+/**
+	* Shared positioning defaults for item-list popups, e.g. Select, Combobox,
+	* or Autocomplete.
+	*/
+	const ITEM_POPUP_POSITIONER_PROPS = {
+		align: "start",
+		sideOffset: 8,
+		collisionPadding: 12
+	};
+
+// packages/ui/build-module/utils/direction-provider.mjs
+	var import__wp_global_wp$9 = require__wp_global_wp$6();
+	/**
+	* Provides WordPress's text direction to Base UI components.
+	*/
+	function DirectionProvider({ children }) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(DirectionProvider$1, {
+			direction: (0, import__wp_global_wp$9.isRTL)() ? "rtl" : "ltr",
 			children
 		});
-	});
+	}
 
-// packages/ui/build-module/form/primitives/select/item.mjs
+// packages/ui/build-module/utils/use-close-on-frame-focus.mjs
+/**
+	* Closes an open popup when focus moves into an iframe, such as the editor
+	* canvas. Presses inside an iframe never reach Base UI's outside press
+	* listeners: https://github.com/mui/base-ui/issues/5410.
+	*
+	* Spread the returned props onto the Base UI root.
+	*
+	* @param props              Root props.
+	* @param props.actionsRef   Consumer actions ref, if any.
+	* @param props.defaultOpen  Initial open state when uncontrolled.
+	* @param props.onOpenChange Consumer open change handler.
+	* @param props.open         Open state when controlled.
+	*/
+	function useCloseOnFrameFocus({ actionsRef, defaultOpen, onOpenChange, open }) {
+		const ownActionsRef = (0, import__wp_global_wp$10.useRef)(null);
+		const resolvedActionsRef = actionsRef ?? ownActionsRef;
+		const [uncontrolledOpen, setUncontrolledOpen] = (0, import__wp_global_wp$10.useState)(defaultOpen ?? false);
+		const isOpen = open ?? uncontrolledOpen;
+		(0, import__wp_global_wp$10.useEffect)(() => {
+			if (!isOpen) return;
+			function closeOnFrameFocus() {
+				if (document.hasFocus()) resolvedActionsRef.current?.close();
+			}
+			window.addEventListener("blur", closeOnFrameFocus);
+			return () => window.removeEventListener("blur", closeOnFrameFocus);
+		}, [isOpen, resolvedActionsRef]);
+		return {
+			actionsRef: resolvedActionsRef,
+			onOpenChange(nextOpen, eventDetails) {
+				onOpenChange?.(nextOpen, eventDetails);
+				if (!eventDetails.isCanceled) setUncontrolledOpen(nextOpen);
+			}
+		};
+	}
+
+// packages/ui/build-module/stack/style.module.css.mjs
 	const STYLE_HASH_ATTRIBUTE$4 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -11922,100 +10936,42 @@ react_dom = __toESM(react_dom, 1);
 		runtime.styles.set(hash, css);
 		for (const targetDocument of runtime.documents.keys()) injectStyle$4(targetDocument, hash, css);
 	}
-	registerStyle$4("b92a7a208a", ".b09f93ca9db3975d__button{box-sizing:var(--_gcd-button-box-sizing,border-box);font-family:var(--_gcd-button-font-family,inherit);font-size:var(--_gcd-button-font-size,inherit);font-weight:var(--_gcd-button-font-weight,inherit)}._3b1f4d7ae484fd26__input{box-sizing:var(--_gcd-input-box-sizing,border-box);font-family:var(--_gcd-input-font-family,inherit);font-size:var(--_gcd-input-font-size,inherit);font-weight:var(--_gcd-input-font-weight,inherit);margin:var(--_gcd-input-margin,0);&::placeholder{color:var(--_gcd-input-placeholder-color,var(--wpds-color-foreground-interactive-neutral-weak,#6e6e6e))}&:is(textarea,[type=text],[type=password],[type=color],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){background-color:var(--_gcd-input-background-color,transparent);border:var(--_gcd-input-border,none);border-radius:var(--_gcd-input-border-radius,0);box-shadow:var(--_gcd-input-box-shadow,0 0 0 transparent);color:var(--_gcd-input-color,var(--wpds-color-foreground-interactive-neutral,#1e1e1e));&:focus{border-color:var(--_gcd-input-border-color-focus,var(--wp-admin-theme-color));box-shadow:var(--_gcd-input-box-shadow-focus,none);outline:var(--_gcd-input-outline-focus,none)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);border-color:var(--_gcd-input-border-color-disabled,transparent);box-shadow:var(--_gcd-input-box-shadow-disabled,none);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}&:is(textarea,[type=text],[type=password],[type=date],[type=datetime],[type=datetime-local],[type=email],[type=month],[type=number],[type=search],[type=tel],[type=time],[type=url],[type=week]){line-height:var(--_gcd-input-line-height,inherit);min-height:var(--_gcd-input-min-height,auto);padding:var(--_gcd-input-padding,0)}&:is(input):not([type]){&[readonly]{background-color:var(--_gcd-input-background-color,transparent)}&:disabled{background:var(--_gcd-input-background-disabled,transparent);color:var(--_gcd-input-color-disabled,var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b))}}}.fb17c95f73a15f65__textarea{box-sizing:var(--_gcd-textarea-box-sizing,border-box);overflow:var(--_gcd-textarea-overflow,auto);resize:var(--_gcd-textarea-resize,block)}@property --_gcd-div-outline{syntax:\"*\";inherits:false}@property --_gcd-a-outline{syntax:\"*\";inherits:false}._9accb800c6690ecb__div{outline:var(--_gcd-div-outline,0 solid transparent)}p._34eaa4d831dd080e__p{font-size:var(--_gcd-p-font-size,13px);line-height:var(--_gcd-p-line-height,1.5);margin:var(--_gcd-p-margin,0)}:is(h1,h2,h3,h4,h5,h6)._582c55aabf0291c9__heading{color:var(--_gcd-heading-color,var(--wpds-color-foreground-content-neutral,#1e1e1e));font-size:var(--_gcd-heading-font-size,inherit);font-weight:var(--_gcd-heading-font-weight,var(--wpds-typography-font-weight-emphasis,600));margin:var(--_gcd-heading-margin,0)}.ff54babdded157be__a,.ff54babdded157be__a:is(:hover,:focus,:active){border-radius:var(--_gcd-a-border-radius,0);box-shadow:var(--_gcd-a-box-shadow,none);color:var(--_gcd-a-color,inherit);outline:var(--_gcd-a-outline,0 solid transparent);transition:var(--_gcd-a-transition,none)}.a975f2dfdaa36915__ol{list-style:var(--_gcd-ol-list-style,none);margin:var(--_gcd-ol-margin,0);padding-block:var(--_gcd-ol-padding-block,0);padding-inline:var(--_gcd-ol-padding-inline,0)}.b653a0298d3bb01d__li{margin:var(--_gcd-li-margin,0)}[role=treeitem] span.af98d421cd1131bd__span[aria-hidden]{display:var(--_gcd-span-display,inline);font-family:var(--_gcd-span-font-family,inherit);font-size:var(--_gcd-span-font-size,inherit);line-height:var(--_gcd-span-line-height,1);pointer-events:var(--_gcd-span-pointer-events,auto);position:var(--_gcd-span-position,static)}");
-	var global_css_defense_module_default = {
-		"button": "b09f93ca9db3975d__button",
-		"input": "_3b1f4d7ae484fd26__input",
-		"textarea": "fb17c95f73a15f65__textarea",
-		"div": "_9accb800c6690ecb__div",
-		"p": "_34eaa4d831dd080e__p",
-		"heading": "_582c55aabf0291c9__heading",
-		"a": "ff54babdded157be__a",
-		"ol": "a975f2dfdaa36915__ol",
-		"li": "b653a0298d3bb01d__li",
-		"span": "af98d421cd1131bd__span"
-	};
-	registerStyle$4("f626eef57a", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._069972d5e326bada__dropdown-motion,._66136bf671f00b1f__dropdown-motion--fade-only{--wp-ui-dropdown-slide-distance:4px;--wp-ui-dropdown-slide-duration:var(--wpds-motion-duration-md,200ms);--wp-ui-dropdown-slide-easing:var(--wpds-motion-easing-expressive,cubic-bezier(0.25,0,0,1));--wp-ui-dropdown-fade-duration:var(--wpds-motion-duration-sm,100ms);--wp-ui-dropdown-fade-easing:linear;@media not (prefers-reduced-motion){transition-duration:var(--wp-ui-dropdown-slide-duration),var(--wp-ui-dropdown-fade-duration);transition-property:transform,opacity;transition-timing-function:var(--wp-ui-dropdown-slide-easing),var(--wp-ui-dropdown-fade-easing);will-change:transform,opacity}opacity:1;&[data-instant]{transition:none}&[data-ending-style],&[data-starting-style]{opacity:0}}._069972d5e326bada__dropdown-motion{transform:translate(0);&[data-side=bottom][data-ending-style],&[data-side=bottom][data-starting-style]{transform:translateY(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=top][data-ending-style],&[data-side=top][data-starting-style]{transform:translateY(var(--wp-ui-dropdown-slide-distance))}&[data-side=left][data-ending-style],&[data-side=left][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=right][data-ending-style],&[data-side=right][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=inline-start][data-ending-style],&[data-side=inline-start][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=inline-end][data-ending-style],&[data-side=inline-end][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-start][data-ending-style],&:dir(rtl)[data-side=inline-start][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-end][data-ending-style],&:dir(rtl)[data-side=inline-end][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}}}}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.e917243bda44e28a__popup{--wp-ui-popup-padding:var(--wpds-dimension-padding-xs,4px);--_wp-ui-popup-item-text-line-height:var(--wpds-typography-line-height-xs,16px);background-color:var(--wpds-color-background-surface-neutral-strong,#fff);border:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb);border-radius:var(--wpds-border-radius-md,4px);box-shadow:var(--wpds-shadow-outer-md,0 2px 3px #0000000d,0 4px 5px #0000000a,0 12px 12px #00000008,0 16px 16px #00000005);display:grid;grid-template-areas:\"header\" \"status\" \"main\";grid-template-rows:auto auto minmax(0,1fr);max-height:min(var(--available-height),480px,60dvh);max-width:min(var(--available-width),var(--_wp-ui-item-popup-max-width,var(--available-width)));min-width:var(--anchor-width)}.a9e76ec65e0ccfa3__is-width-anchor{width:var(--anchor-width)}._38ba4006800e9bff__is-width-content,.a9e76ec65e0ccfa3__is-width-anchor,.e0197581d7333713__is-width-available{--_wp-ui-item-popup-max-width:var(--available-width)}._38ba4006800e9bff__is-width-content{width:auto}._327e8c24c899a760__is-width-sm{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-sm,320px)}._1abe06e09e09860c__is-width-md{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-md,400px)}._06ee41ecb2671172__is-width-lg{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-lg,560px)}._92b785a402a0adf6__fixed-width-presets._06ee41ecb2671172__is-width-lg,._92b785a402a0adf6__fixed-width-presets._1abe06e09e09860c__is-width-md,._92b785a402a0adf6__fixed-width-presets._327e8c24c899a760__is-width-sm{width:min(var(--available-width),var(--_wp-ui-item-popup-max-width))}.e0197581d7333713__is-width-available{width:var(--available-width)}.f3219b25eca4b1b5__is-align-item-with-trigger[data-side=none] .e917243bda44e28a__popup{max-height:none}._5b76e82d460f52ae__list-chrome{--_wp-ui-popup-selection-offset:0px;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px)}._5b76e82d460f52ae__list-chrome:has(._37e006ad6970ba81__item-icon){--_wp-ui-popup-selection-offset:calc(var(--wpds-dimension-size-2xs, 16px) + var(--wpds-dimension-gap-xs, 4px) - var(--wpds-dimension-padding-xs, 4px))}._73e7d476cc3bc0b9__list{display:grid;grid-template-areas:\"scrollable\" \"footer\";grid-template-rows:minmax(0,1fr) auto}.f6b66b03322f1ee1__list-scroller{overflow-block:auto;overscroll-behavior:contain;scroll-padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:not(:empty){padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:has(._02107fe2758a66a4__group-label){scroll-padding-block-start:calc(var(--wpds-dimension-size-sm, 24px) + var(--wp-ui-popup-padding, 0px))}._50f8c7ab241bd882__list-scrollable-container{grid-area:scrollable}._627648031bbfdf7b__list-footer{grid-area:footer;padding-block:var(--wp-ui-popup-padding)}._50f8c7ab241bd882__list-scrollable-container:not(:empty)+._627648031bbfdf7b__list-footer{border-block-start:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb)}._18afc2fa990a5f5c__group:not(:first-child){margin-block-start:var(--wpds-dimension-gap-sm,8px)}._02107fe2758a66a4__group-label{align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;min-height:var(--wpds-dimension-size-sm,24px);padding-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));padding-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}.f6b66b03322f1ee1__list-scroller ._02107fe2758a66a4__group-label{background-color:var(--wpds-color-background-surface-neutral-strong,#fff);inset-block-start:calc(var(--wp-ui-popup-padding, 0px)*-1);position:sticky;z-index:1}._79bcb3c92ca6fa7d__separator{background-color:var(--wpds-color-stroke-surface-neutral-weak,#f0f0f0);height:var(--wpds-border-width-xs,1px);margin-block:var(--wpds-dimension-gap-xs,4px);margin-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));margin-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}@media (forced-colors:active){._79bcb3c92ca6fa7d__separator{background-color:CanvasText}}._2cbce1c5b5adb1e9__item-layout{--wp-ui-popup-item-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:var(--wpds-dimension-padding-xs,4px);align-items:center;border-radius:var(--wpds-border-radius-sm,2px);display:flex;gap:var(--wpds-dimension-gap-xs,4px);justify-content:flex-start;line-height:var(--_wp-ui-popup-item-text-line-height);margin-inline:var(--wp-ui-popup-padding);min-height:var(--wp-ui-popup-item-height);min-width:0;overflow-wrap:anywhere;padding-block:var(--wp-ui-popup-item-padding-block);padding-inline:var(--wp-ui-popup-item-padding-inline)}._2cbce1c5b5adb1e9__item-layout:has(>._37e006ad6970ba81__item-icon){align-content:center;align-items:start;display:grid;grid-template-columns:auto minmax(0,1fr);padding-inline-start:calc(var(--wp-ui-popup-item-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}._1dd78cbede6e35cd__item{user-select:none}._1dd78cbede6e35cd__item:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}._1dd78cbede6e35cd__item._2daa1b8a04feffd0__is-size-small{--wp-ui-popup-item-height:var(--wpds-dimension-size-sm,24px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:2px}._1dd78cbede6e35cd__item:not([data-selected]) .ae3474ebab641a04__item-indicator-icon{opacity:0}._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:var(--wpds-color-background-interactive-brand-strong-active,color-mix(in oklch,var(--wp-admin-theme-color,#3858e9) 93%,#000));color:var(--wpds-color-foreground-interactive-brand-strong-active,#fff);outline:none}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:Highlight;color:HighlightText;forced-color-adjust:none}}._1dd78cbede6e35cd__item[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}._1dd78cbede6e35cd__item[data-disabled]:focus-visible{--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:0}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-disabled]{color:GrayText}}._37e006ad6970ba81__item-icon{align-items:center;display:flex;height:var(--_wp-ui-popup-item-text-line-height);justify-content:center;pointer-events:none;width:var(--wpds-dimension-size-2xs,16px)}.ae3474ebab641a04__item-indicator-icon{flex-shrink:0}.aeb976f46feda2c9__item-content{align-items:center;display:flex;gap:var(--wpds-dimension-gap-xs,4px);min-width:0}.b1b7303021a6b12b__item-text{display:flex;flex-direction:column;min-width:0;row-gap:var(--wpds-dimension-gap-xs,4px)}._48db068fa209168b__item-label{--_gcd-heading-color:currentColor;min-width:0}._3896dba36e8bf6f6__item-description{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e)}._1dd78cbede6e35cd__item[data-disabled] ._3896dba36e8bf6f6__item-description,._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]) ._3896dba36e8bf6f6__item-description{--_gcd-heading-color:currentColor;color:inherit}.d4cb1f31e4f8c202__loading-indicator{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px)}.c1b9c01364ebfd4d__status:has(.d4cb1f31e4f8c202__loading-indicator){padding-block:var(--wp-ui-popup-padding)}:where(.e917243bda44e28a__popup) ._5b76e82d460f52ae__list-chrome,:where(.e917243bda44e28a__popup) .fb643bfb5fbbf8f1__empty:not(:empty){grid-area:main}:where(.e917243bda44e28a__popup) .c1b9c01364ebfd4d__status{grid-area:status}.c1b9c01364ebfd4d__status:not(:empty):not(:has([data-visually-hidden],.d4cb1f31e4f8c202__loading-indicator)),.fb643bfb5fbbf8f1__empty:not(:empty){--wp-ui-popup-empty-min-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-empty-padding-inline:var(--wpds-dimension-padding-md,12px);align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px);min-height:var(--wp-ui-popup-empty-min-height);padding-inline:var(--wp-ui-popup-empty-padding-inline)}}@layer compositions{._3896dba36e8bf6f6__item-description,._48db068fa209168b__item-label{--_gcd-p-line-height:var(--_wp-ui-popup-item-text-line-height);line-height:var(--_wp-ui-popup-item-text-line-height)}.deaa5468b0962ef5__loading-spinner{height:var(--wpds-dimension-size-3xs,12px);width:var(--wpds-dimension-size-3xs,12px)}}}");
-	var item_popup_module_default$3 = {
-		"popup": "e917243bda44e28a__popup _069972d5e326bada__dropdown-motion",
-		"is-width-anchor": "a9e76ec65e0ccfa3__is-width-anchor",
-		"is-width-content": "_38ba4006800e9bff__is-width-content",
-		"is-width-available": "e0197581d7333713__is-width-available",
-		"is-width-sm": "_327e8c24c899a760__is-width-sm",
-		"is-width-md": "_1abe06e09e09860c__is-width-md",
-		"is-width-lg": "_06ee41ecb2671172__is-width-lg",
-		"fixed-width-presets": "_92b785a402a0adf6__fixed-width-presets",
-		"is-align-item-with-trigger": "f3219b25eca4b1b5__is-align-item-with-trigger",
-		"list-chrome": "_5b76e82d460f52ae__list-chrome",
-		"item-icon": "_37e006ad6970ba81__item-icon",
-		"list": "_73e7d476cc3bc0b9__list _5b76e82d460f52ae__list-chrome",
-		"list-scroller": "f6b66b03322f1ee1__list-scroller",
-		"group-label": "_02107fe2758a66a4__group-label",
-		"list-scrollable-container": "_50f8c7ab241bd882__list-scrollable-container f6b66b03322f1ee1__list-scroller",
-		"list-footer": "_627648031bbfdf7b__list-footer",
-		"group": "_18afc2fa990a5f5c__group",
-		"separator": "_79bcb3c92ca6fa7d__separator",
-		"item-layout": "_2cbce1c5b5adb1e9__item-layout",
-		"item": "_1dd78cbede6e35cd__item _2cbce1c5b5adb1e9__item-layout",
-		"is-size-small": "_2daa1b8a04feffd0__is-size-small",
-		"item-indicator-icon": "ae3474ebab641a04__item-indicator-icon",
-		"item-content": "aeb976f46feda2c9__item-content",
-		"item-text": "b1b7303021a6b12b__item-text",
-		"item-label": "_48db068fa209168b__item-label",
-		"item-description": "_3896dba36e8bf6f6__item-description",
-		"loading-indicator": "d4cb1f31e4f8c202__loading-indicator _2cbce1c5b5adb1e9__item-layout",
-		"status": "c1b9c01364ebfd4d__status",
-		"empty": "fb643bfb5fbbf8f1__empty",
-		"loading-spinner": "deaa5468b0962ef5__loading-spinner"
-	};
-	registerStyle$4("37477070fb", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.ccc29f9575c4c758__box-sizing{box-sizing:border-box;*,:after,:before{box-sizing:inherit}}}}");
-	var resets_module_default$1 = { "box-sizing": "ccc29f9575c4c758__box-sizing" };
-	const ITEM_CONTENT_COMPONENTS = {
-		Label: ItemLabel,
-		Description: ItemDescription,
-		descriptionValidationToken: ITEM_DESCRIPTION_DIRECT_CHILD,
-		validationMessage: "Select.ItemLabel must be the first direct child of every select item, followed only by Select.ItemDescription components."
-	};
-	const Item$1 = (0, _wordpress_element.forwardRef)(function UnforwardedItem({ className, value, size = "default", children, "aria-describedby": ariaDescribedBy, "aria-label": ariaLabel, "aria-labelledby": ariaLabelledBy, ...restProps }, ref) {
-		const { contentChildren, itemAriaProps } = useItemContent(children, ITEM_CONTENT_COMPONENTS, {
-			"aria-describedby": ariaDescribedBy,
-			"aria-label": ariaLabel,
-			"aria-labelledby": ariaLabelledBy
-		});
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(SelectItem, {
-			className: clsx(global_css_defense_module_default.div, resets_module_default$1["box-sizing"], item_popup_module_default$3.item, size === "small" && item_popup_module_default$3["is-size-small"], className),
-			value,
-			ref,
-			...itemAriaProps,
-			...restProps,
-			children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)("span", {
-				className: item_popup_module_default$3["item-icon"],
-				children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Icon, {
-					icon: check_default,
-					className: item_popup_module_default$3["item-indicator-icon"],
-					size: 20
-				})
-			}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
-				className: item_popup_module_default$3["item-text"],
-				children: contentChildren
-			})]
-		});
-	});
+	registerStyle$4("67591fa198", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._8e8e79c1a2eec43b__stack{display:flex}}}");
+	var style_module_default$2 = { "stack": "_8e8e79c1a2eec43b__stack" };
 
-// packages/ui/build-module/form/primitives/select/portal.mjs
-/**
-	* Used to apply custom portal behavior to `Select`'s listbox content.
-	* `container` defaults to the `@wordpress/ui` compat overlay slot.
+// packages/ui/build-module/stack/stack.mjs
+	const gapTokens = {
+		xs: "var(--wpds-dimension-gap-xs, 4px)",
+		sm: "var(--wpds-dimension-gap-sm, 8px)",
+		md: "var(--wpds-dimension-gap-md, 12px)",
+		lg: "var(--wpds-dimension-gap-lg, 16px)",
+		xl: "var(--wpds-dimension-gap-xl, 24px)",
+		"2xl": "var(--wpds-dimension-gap-2xl, 32px)",
+		"3xl": "var(--wpds-dimension-gap-3xl, 40px)"
+	};
+	/**
+	* A flexible layout component using CSS Flexbox for consistent spacing and alignment.
+	* Built on design tokens for predictable spacing values.
 	*/
-	const Portal = (0, _wordpress_element.forwardRef)(function SelectPortal$1({ container, ...restProps }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectPortal, {
-			container: container === void 0 ? getWpCompatOverlaySlot() : container,
-			...restProps,
-			ref
+	const Stack = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedStack({ direction, gap, align, justify, wrap, render, ...props }, ref) {
+		const style = {
+			gap: gap && gapTokens[gap],
+			alignItems: align,
+			justifyContent: justify,
+			flexDirection: direction,
+			flexWrap: wrap
+		};
+		return useRender({
+			render,
+			ref,
+			props: mergeProps(props, {
+				style,
+				className: style_module_default$2.stack
+			})
 		});
 	});
 
-// packages/ui/build-module/form/primitives/select/positioner.mjs
+// packages/ui/build-module/form/primitives/input-layout/style.module.css.mjs
 	const STYLE_HASH_ATTRIBUTE$3 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -12117,60 +11073,65 @@ react_dom = __toESM(react_dom, 1);
 		runtime.styles.set(hash, css);
 		for (const targetDocument of runtime.documents.keys()) injectStyle$3(targetDocument, hash, css);
 	}
-	registerStyle$3("37477070fb", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.ccc29f9575c4c758__box-sizing{box-sizing:border-box;*,:after,:before{box-sizing:inherit}}}}");
-	var resets_module_default = { "box-sizing": "ccc29f9575c4c758__box-sizing" };
-	registerStyle$3("f626eef57a", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._069972d5e326bada__dropdown-motion,._66136bf671f00b1f__dropdown-motion--fade-only{--wp-ui-dropdown-slide-distance:4px;--wp-ui-dropdown-slide-duration:var(--wpds-motion-duration-md,200ms);--wp-ui-dropdown-slide-easing:var(--wpds-motion-easing-expressive,cubic-bezier(0.25,0,0,1));--wp-ui-dropdown-fade-duration:var(--wpds-motion-duration-sm,100ms);--wp-ui-dropdown-fade-easing:linear;@media not (prefers-reduced-motion){transition-duration:var(--wp-ui-dropdown-slide-duration),var(--wp-ui-dropdown-fade-duration);transition-property:transform,opacity;transition-timing-function:var(--wp-ui-dropdown-slide-easing),var(--wp-ui-dropdown-fade-easing);will-change:transform,opacity}opacity:1;&[data-instant]{transition:none}&[data-ending-style],&[data-starting-style]{opacity:0}}._069972d5e326bada__dropdown-motion{transform:translate(0);&[data-side=bottom][data-ending-style],&[data-side=bottom][data-starting-style]{transform:translateY(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=top][data-ending-style],&[data-side=top][data-starting-style]{transform:translateY(var(--wp-ui-dropdown-slide-distance))}&[data-side=left][data-ending-style],&[data-side=left][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=right][data-ending-style],&[data-side=right][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=inline-start][data-ending-style],&[data-side=inline-start][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=inline-end][data-ending-style],&[data-side=inline-end][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-start][data-ending-style],&:dir(rtl)[data-side=inline-start][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-end][data-ending-style],&:dir(rtl)[data-side=inline-end][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}}}}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.e917243bda44e28a__popup{--wp-ui-popup-padding:var(--wpds-dimension-padding-xs,4px);--_wp-ui-popup-item-text-line-height:var(--wpds-typography-line-height-xs,16px);background-color:var(--wpds-color-background-surface-neutral-strong,#fff);border:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb);border-radius:var(--wpds-border-radius-md,4px);box-shadow:var(--wpds-shadow-outer-md,0 2px 3px #0000000d,0 4px 5px #0000000a,0 12px 12px #00000008,0 16px 16px #00000005);display:grid;grid-template-areas:\"header\" \"status\" \"main\";grid-template-rows:auto auto minmax(0,1fr);max-height:min(var(--available-height),480px,60dvh);max-width:min(var(--available-width),var(--_wp-ui-item-popup-max-width,var(--available-width)));min-width:var(--anchor-width)}.a9e76ec65e0ccfa3__is-width-anchor{width:var(--anchor-width)}._38ba4006800e9bff__is-width-content,.a9e76ec65e0ccfa3__is-width-anchor,.e0197581d7333713__is-width-available{--_wp-ui-item-popup-max-width:var(--available-width)}._38ba4006800e9bff__is-width-content{width:auto}._327e8c24c899a760__is-width-sm{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-sm,320px)}._1abe06e09e09860c__is-width-md{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-md,400px)}._06ee41ecb2671172__is-width-lg{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-lg,560px)}._92b785a402a0adf6__fixed-width-presets._06ee41ecb2671172__is-width-lg,._92b785a402a0adf6__fixed-width-presets._1abe06e09e09860c__is-width-md,._92b785a402a0adf6__fixed-width-presets._327e8c24c899a760__is-width-sm{width:min(var(--available-width),var(--_wp-ui-item-popup-max-width))}.e0197581d7333713__is-width-available{width:var(--available-width)}.f3219b25eca4b1b5__is-align-item-with-trigger[data-side=none] .e917243bda44e28a__popup{max-height:none}._5b76e82d460f52ae__list-chrome{--_wp-ui-popup-selection-offset:0px;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px)}._5b76e82d460f52ae__list-chrome:has(._37e006ad6970ba81__item-icon){--_wp-ui-popup-selection-offset:calc(var(--wpds-dimension-size-2xs, 16px) + var(--wpds-dimension-gap-xs, 4px) - var(--wpds-dimension-padding-xs, 4px))}._73e7d476cc3bc0b9__list{display:grid;grid-template-areas:\"scrollable\" \"footer\";grid-template-rows:minmax(0,1fr) auto}.f6b66b03322f1ee1__list-scroller{overflow-block:auto;overscroll-behavior:contain;scroll-padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:not(:empty){padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:has(._02107fe2758a66a4__group-label){scroll-padding-block-start:calc(var(--wpds-dimension-size-sm, 24px) + var(--wp-ui-popup-padding, 0px))}._50f8c7ab241bd882__list-scrollable-container{grid-area:scrollable}._627648031bbfdf7b__list-footer{grid-area:footer;padding-block:var(--wp-ui-popup-padding)}._50f8c7ab241bd882__list-scrollable-container:not(:empty)+._627648031bbfdf7b__list-footer{border-block-start:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb)}._18afc2fa990a5f5c__group:not(:first-child){margin-block-start:var(--wpds-dimension-gap-sm,8px)}._02107fe2758a66a4__group-label{align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;min-height:var(--wpds-dimension-size-sm,24px);padding-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));padding-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}.f6b66b03322f1ee1__list-scroller ._02107fe2758a66a4__group-label{background-color:var(--wpds-color-background-surface-neutral-strong,#fff);inset-block-start:calc(var(--wp-ui-popup-padding, 0px)*-1);position:sticky;z-index:1}._79bcb3c92ca6fa7d__separator{background-color:var(--wpds-color-stroke-surface-neutral-weak,#f0f0f0);height:var(--wpds-border-width-xs,1px);margin-block:var(--wpds-dimension-gap-xs,4px);margin-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));margin-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}@media (forced-colors:active){._79bcb3c92ca6fa7d__separator{background-color:CanvasText}}._2cbce1c5b5adb1e9__item-layout{--wp-ui-popup-item-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:var(--wpds-dimension-padding-xs,4px);align-items:center;border-radius:var(--wpds-border-radius-sm,2px);display:flex;gap:var(--wpds-dimension-gap-xs,4px);justify-content:flex-start;line-height:var(--_wp-ui-popup-item-text-line-height);margin-inline:var(--wp-ui-popup-padding);min-height:var(--wp-ui-popup-item-height);min-width:0;overflow-wrap:anywhere;padding-block:var(--wp-ui-popup-item-padding-block);padding-inline:var(--wp-ui-popup-item-padding-inline)}._2cbce1c5b5adb1e9__item-layout:has(>._37e006ad6970ba81__item-icon){align-content:center;align-items:start;display:grid;grid-template-columns:auto minmax(0,1fr);padding-inline-start:calc(var(--wp-ui-popup-item-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}._1dd78cbede6e35cd__item{user-select:none}._1dd78cbede6e35cd__item:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}._1dd78cbede6e35cd__item._2daa1b8a04feffd0__is-size-small{--wp-ui-popup-item-height:var(--wpds-dimension-size-sm,24px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:2px}._1dd78cbede6e35cd__item:not([data-selected]) .ae3474ebab641a04__item-indicator-icon{opacity:0}._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:var(--wpds-color-background-interactive-brand-strong-active,color-mix(in oklch,var(--wp-admin-theme-color,#3858e9) 93%,#000));color:var(--wpds-color-foreground-interactive-brand-strong-active,#fff);outline:none}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:Highlight;color:HighlightText;forced-color-adjust:none}}._1dd78cbede6e35cd__item[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}._1dd78cbede6e35cd__item[data-disabled]:focus-visible{--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:0}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-disabled]{color:GrayText}}._37e006ad6970ba81__item-icon{align-items:center;display:flex;height:var(--_wp-ui-popup-item-text-line-height);justify-content:center;pointer-events:none;width:var(--wpds-dimension-size-2xs,16px)}.ae3474ebab641a04__item-indicator-icon{flex-shrink:0}.aeb976f46feda2c9__item-content{align-items:center;display:flex;gap:var(--wpds-dimension-gap-xs,4px);min-width:0}.b1b7303021a6b12b__item-text{display:flex;flex-direction:column;min-width:0;row-gap:var(--wpds-dimension-gap-xs,4px)}._48db068fa209168b__item-label{--_gcd-heading-color:currentColor;min-width:0}._3896dba36e8bf6f6__item-description{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e)}._1dd78cbede6e35cd__item[data-disabled] ._3896dba36e8bf6f6__item-description,._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]) ._3896dba36e8bf6f6__item-description{--_gcd-heading-color:currentColor;color:inherit}.d4cb1f31e4f8c202__loading-indicator{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px)}.c1b9c01364ebfd4d__status:has(.d4cb1f31e4f8c202__loading-indicator){padding-block:var(--wp-ui-popup-padding)}:where(.e917243bda44e28a__popup) ._5b76e82d460f52ae__list-chrome,:where(.e917243bda44e28a__popup) .fb643bfb5fbbf8f1__empty:not(:empty){grid-area:main}:where(.e917243bda44e28a__popup) .c1b9c01364ebfd4d__status{grid-area:status}.c1b9c01364ebfd4d__status:not(:empty):not(:has([data-visually-hidden],.d4cb1f31e4f8c202__loading-indicator)),.fb643bfb5fbbf8f1__empty:not(:empty){--wp-ui-popup-empty-min-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-empty-padding-inline:var(--wpds-dimension-padding-md,12px);align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px);min-height:var(--wp-ui-popup-empty-min-height);padding-inline:var(--wp-ui-popup-empty-padding-inline)}}@layer compositions{._3896dba36e8bf6f6__item-description,._48db068fa209168b__item-label{--_gcd-p-line-height:var(--_wp-ui-popup-item-text-line-height);line-height:var(--_wp-ui-popup-item-text-line-height)}.deaa5468b0962ef5__loading-spinner{height:var(--wpds-dimension-size-3xs,12px);width:var(--wpds-dimension-size-3xs,12px)}}}");
-	var item_popup_module_default$2 = {
-		"popup": "e917243bda44e28a__popup _069972d5e326bada__dropdown-motion",
-		"is-width-anchor": "a9e76ec65e0ccfa3__is-width-anchor",
-		"is-width-content": "_38ba4006800e9bff__is-width-content",
-		"is-width-available": "e0197581d7333713__is-width-available",
-		"is-width-sm": "_327e8c24c899a760__is-width-sm",
-		"is-width-md": "_1abe06e09e09860c__is-width-md",
-		"is-width-lg": "_06ee41ecb2671172__is-width-lg",
-		"fixed-width-presets": "_92b785a402a0adf6__fixed-width-presets",
-		"is-align-item-with-trigger": "f3219b25eca4b1b5__is-align-item-with-trigger",
-		"list-chrome": "_5b76e82d460f52ae__list-chrome",
-		"item-icon": "_37e006ad6970ba81__item-icon",
-		"list": "_73e7d476cc3bc0b9__list _5b76e82d460f52ae__list-chrome",
-		"list-scroller": "f6b66b03322f1ee1__list-scroller",
-		"group-label": "_02107fe2758a66a4__group-label",
-		"list-scrollable-container": "_50f8c7ab241bd882__list-scrollable-container f6b66b03322f1ee1__list-scroller",
-		"list-footer": "_627648031bbfdf7b__list-footer",
-		"group": "_18afc2fa990a5f5c__group",
-		"separator": "_79bcb3c92ca6fa7d__separator",
-		"item-layout": "_2cbce1c5b5adb1e9__item-layout",
-		"item": "_1dd78cbede6e35cd__item _2cbce1c5b5adb1e9__item-layout",
-		"is-size-small": "_2daa1b8a04feffd0__is-size-small",
-		"item-indicator-icon": "ae3474ebab641a04__item-indicator-icon",
-		"item-content": "aeb976f46feda2c9__item-content",
-		"item-text": "b1b7303021a6b12b__item-text",
-		"item-label": "_48db068fa209168b__item-label",
-		"item-description": "_3896dba36e8bf6f6__item-description",
-		"loading-indicator": "d4cb1f31e4f8c202__loading-indicator _2cbce1c5b5adb1e9__item-layout",
-		"status": "c1b9c01364ebfd4d__status",
-		"empty": "fb643bfb5fbbf8f1__empty",
-		"loading-spinner": "deaa5468b0962ef5__loading-spinner"
-	};
-	registerStyle$3("1b6a0ed068", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._193ea295eedbbc60__positioner{z-index:var(--wp-ui-select-z-index,initial)}._3bd1a95f5d12b0ea__list{display:block;min-block-size:0}}}");
+	registerStyle$3("c662235987", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._48fbc68a74243871__input-layout{--wp-ui-input-layout-padding-inline:var(--wpds-dimension-padding-md,12px);background-color:var(--wpds-color-background-interactive-neutral,var(--wpds-color-background-surface-neutral-strong,#fff));border-color:var(--wpds-color-stroke-interactive-neutral,#8b8b8b);border-radius:var(--wpds-border-radius-sm,2px);border-style:solid;border-width:var(--wpds-border-width-xs,1px);color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);height:var(--wpds-dimension-size-lg,40px);line-height:1;&._98fe6d5d229e3fc6__is-size-compact{height:var(--wpds-dimension-size-md,32px)}&._7ec63ef80f382b5f__is-size-small,&._98fe6d5d229e3fc6__is-size-compact{--wp-ui-input-layout-padding-inline:var(--wpds-dimension-padding-sm,8px)}&._7ec63ef80f382b5f__is-size-small{height:var(--wpds-dimension-size-sm,24px)}&._6c811b09944e3510__is-disabled,&:has([data-can-disable-input-layout][data-disabled]){color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b);@media (forced-colors:active){color:GrayText}&:not(._1785ce7f2f759411__is-borderless){background-color:var(--wpds-color-background-interactive-neutral-disabled,var(--wpds-color-background-surface-neutral-strong,#fff));border-color:var(--wpds-color-stroke-interactive-neutral-disabled,#dbdbdb);@media (forced-colors:active){border-bottom-color:GrayText;border-left-color:GrayText;border-right-color:GrayText;border-top-color:GrayText}}}&._1785ce7f2f759411__is-borderless{background-color:var(--wpds-color-background-interactive-neutral-weak,#0000);border-color:transparent}&:has(._1e94181ceea6b87d__input-layout-slot:focus-within){--_gcd-div-outline:none;outline:none}&:hover:not(._6c811b09944e3510__is-disabled,:has([data-can-disable-input-layout][data-disabled]),._1785ce7f2f759411__is-borderless){background-color:var(--wpds-color-background-interactive-neutral-active,var(--wpds-color-background-surface-neutral-strong,#fff));border-color:var(--wpds-color-stroke-interactive-neutral-active,#6c6c6c)}&:has(:invalid[data-validity-visible]){--focus-color:var(--wpds-color-stroke-interactive-error,#cc1818);border-color:var(--wpds-color-stroke-interactive-error,#cc1818);&:hover{border-color:var(--wpds-color-stroke-interactive-error-active,#9c0000)}}}._050e6882d425eb60__slot-wrapper{display:contents}._1e94181ceea6b87d__input-layout-slot{align-items:center;display:flex;flex-shrink:0;&._7f86ce740a2ef7aa__is-padding-minimal{--wp-ui-input-layout-prefix-padding-start:calc(var(--wp-ui-input-layout-padding-inline) - var(--wpds-dimension-padding-xs, 4px));--wp-ui-input-layout-suffix-padding-end:calc(var(--wp-ui-input-layout-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}[data-slot-type=prefix] &{padding-inline-start:var(--wp-ui-input-layout-prefix-padding-start,var(--wp-ui-input-layout-padding-inline))}[data-slot-type=suffix] &{padding-inline-end:var(--wp-ui-input-layout-suffix-padding-end,var(--wp-ui-input-layout-padding-inline))}}}}");
 	var style_module_default$1 = {
-		"positioner": "_193ea295eedbbc60__positioner",
-		"list": "_3bd1a95f5d12b0ea__list"
+		"input-layout": "_48fbc68a74243871__input-layout",
+		"is-size-compact": "_98fe6d5d229e3fc6__is-size-compact",
+		"is-size-small": "_7ec63ef80f382b5f__is-size-small",
+		"is-disabled": "_6c811b09944e3510__is-disabled",
+		"is-borderless": "_1785ce7f2f759411__is-borderless",
+		"input-layout-slot": "_1e94181ceea6b87d__input-layout-slot",
+		"slot-wrapper": "_050e6882d425eb60__slot-wrapper",
+		"is-padding-minimal": "_7f86ce740a2ef7aa__is-padding-minimal"
 	};
-	/**
-	* Used to apply custom positioning to `Select`'s listbox content.
+
+// packages/ui/build-module/form/primitives/input-layout/input-layout.mjs
+/**
+	* A low-level component that handles the visual layout of an input-like field,
+	* including disabled states and standard prefix/suffix slots.
 	*/
-	const Positioner = (0, _wordpress_element.forwardRef)(function SelectPositioner$1({ className, alignItemWithTrigger = true, ...props }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectPositioner, {
-			...ITEM_POPUP_POSITIONER_PROPS,
-			...props,
-			alignItemWithTrigger,
+	const InputLayout$1 = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedInputLayout({ className, children, visuallyDisabled, size = "default", isBorderless, prefix, suffix, ...restProps }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)("div", {
 			ref,
-			className: clsx(resets_module_default["box-sizing"], style_module_default$1.positioner, alignItemWithTrigger && item_popup_module_default$2["is-align-item-with-trigger"], className)
+			className: clsx(global_css_defense_module_default.div, resets_module_default["box-sizing"], style_module_default$1["input-layout"], style_module_default$1[`is-size-${size}`], visuallyDisabled && style_module_default$1["is-disabled"], isBorderless && style_module_default$1["is-borderless"], className),
+			...restProps,
+			children: [
+				import__wp_global_wp$10.Children.count(prefix) > 0 && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
+					className: style_module_default$1["slot-wrapper"],
+					"data-slot-type": "prefix",
+					children: prefix
+				}),
+				children,
+				import__wp_global_wp$10.Children.count(suffix) > 0 && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
+					className: style_module_default$1["slot-wrapper"],
+					"data-slot-type": "suffix",
+					children: suffix
+				})
+			]
 		});
 	});
 
-// packages/ui/build-module/form/primitives/select/popup.mjs
+// packages/ui/build-module/form/primitives/input-layout/slot.mjs
+/**
+	* A layout helper to add paddings in a prefix or suffix.
+	*/
+	const InputLayoutSlot = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedInputLayoutSlot({ padding = "default", className, ...restProps }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
+			ref,
+			className: clsx(style_module_default$1["input-layout-slot"], style_module_default$1[`is-padding-${padding}`], className),
+			...restProps
+		});
+	});
+	InputLayoutSlot.displayName = "InputLayout.Slot";
+
+// packages/ui/build-module/form/primitives/input-layout/index.mjs
+/**
+	* A low-level component that handles the visual layout of an input-like field,
+	* including disabled states and standard prefix/suffix slots.
+	*/
+	const InputLayout = Object.assign(InputLayout$1, { Slot: InputLayoutSlot });
+
+// packages/ui/build-module/utils/css/select-trigger.module.css.mjs
 	const STYLE_HASH_ATTRIBUTE$2 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -12272,76 +11233,39 @@ react_dom = __toESM(react_dom, 1);
 		runtime.styles.set(hash, css);
 		for (const targetDocument of runtime.documents.keys()) injectStyle$2(targetDocument, hash, css);
 	}
-	registerStyle$2("f626eef57a", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._069972d5e326bada__dropdown-motion,._66136bf671f00b1f__dropdown-motion--fade-only{--wp-ui-dropdown-slide-distance:4px;--wp-ui-dropdown-slide-duration:var(--wpds-motion-duration-md,200ms);--wp-ui-dropdown-slide-easing:var(--wpds-motion-easing-expressive,cubic-bezier(0.25,0,0,1));--wp-ui-dropdown-fade-duration:var(--wpds-motion-duration-sm,100ms);--wp-ui-dropdown-fade-easing:linear;@media not (prefers-reduced-motion){transition-duration:var(--wp-ui-dropdown-slide-duration),var(--wp-ui-dropdown-fade-duration);transition-property:transform,opacity;transition-timing-function:var(--wp-ui-dropdown-slide-easing),var(--wp-ui-dropdown-fade-easing);will-change:transform,opacity}opacity:1;&[data-instant]{transition:none}&[data-ending-style],&[data-starting-style]{opacity:0}}._069972d5e326bada__dropdown-motion{transform:translate(0);&[data-side=bottom][data-ending-style],&[data-side=bottom][data-starting-style]{transform:translateY(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=top][data-ending-style],&[data-side=top][data-starting-style]{transform:translateY(var(--wp-ui-dropdown-slide-distance))}&[data-side=left][data-ending-style],&[data-side=left][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=right][data-ending-style],&[data-side=right][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=inline-start][data-ending-style],&[data-side=inline-start][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=inline-end][data-ending-style],&[data-side=inline-end][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-start][data-ending-style],&:dir(rtl)[data-side=inline-start][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-end][data-ending-style],&:dir(rtl)[data-side=inline-end][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}}}}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.e917243bda44e28a__popup{--wp-ui-popup-padding:var(--wpds-dimension-padding-xs,4px);--_wp-ui-popup-item-text-line-height:var(--wpds-typography-line-height-xs,16px);background-color:var(--wpds-color-background-surface-neutral-strong,#fff);border:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb);border-radius:var(--wpds-border-radius-md,4px);box-shadow:var(--wpds-shadow-outer-md,0 2px 3px #0000000d,0 4px 5px #0000000a,0 12px 12px #00000008,0 16px 16px #00000005);display:grid;grid-template-areas:\"header\" \"status\" \"main\";grid-template-rows:auto auto minmax(0,1fr);max-height:min(var(--available-height),480px,60dvh);max-width:min(var(--available-width),var(--_wp-ui-item-popup-max-width,var(--available-width)));min-width:var(--anchor-width)}.a9e76ec65e0ccfa3__is-width-anchor{width:var(--anchor-width)}._38ba4006800e9bff__is-width-content,.a9e76ec65e0ccfa3__is-width-anchor,.e0197581d7333713__is-width-available{--_wp-ui-item-popup-max-width:var(--available-width)}._38ba4006800e9bff__is-width-content{width:auto}._327e8c24c899a760__is-width-sm{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-sm,320px)}._1abe06e09e09860c__is-width-md{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-md,400px)}._06ee41ecb2671172__is-width-lg{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-lg,560px)}._92b785a402a0adf6__fixed-width-presets._06ee41ecb2671172__is-width-lg,._92b785a402a0adf6__fixed-width-presets._1abe06e09e09860c__is-width-md,._92b785a402a0adf6__fixed-width-presets._327e8c24c899a760__is-width-sm{width:min(var(--available-width),var(--_wp-ui-item-popup-max-width))}.e0197581d7333713__is-width-available{width:var(--available-width)}.f3219b25eca4b1b5__is-align-item-with-trigger[data-side=none] .e917243bda44e28a__popup{max-height:none}._5b76e82d460f52ae__list-chrome{--_wp-ui-popup-selection-offset:0px;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px)}._5b76e82d460f52ae__list-chrome:has(._37e006ad6970ba81__item-icon){--_wp-ui-popup-selection-offset:calc(var(--wpds-dimension-size-2xs, 16px) + var(--wpds-dimension-gap-xs, 4px) - var(--wpds-dimension-padding-xs, 4px))}._73e7d476cc3bc0b9__list{display:grid;grid-template-areas:\"scrollable\" \"footer\";grid-template-rows:minmax(0,1fr) auto}.f6b66b03322f1ee1__list-scroller{overflow-block:auto;overscroll-behavior:contain;scroll-padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:not(:empty){padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:has(._02107fe2758a66a4__group-label){scroll-padding-block-start:calc(var(--wpds-dimension-size-sm, 24px) + var(--wp-ui-popup-padding, 0px))}._50f8c7ab241bd882__list-scrollable-container{grid-area:scrollable}._627648031bbfdf7b__list-footer{grid-area:footer;padding-block:var(--wp-ui-popup-padding)}._50f8c7ab241bd882__list-scrollable-container:not(:empty)+._627648031bbfdf7b__list-footer{border-block-start:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb)}._18afc2fa990a5f5c__group:not(:first-child){margin-block-start:var(--wpds-dimension-gap-sm,8px)}._02107fe2758a66a4__group-label{align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;min-height:var(--wpds-dimension-size-sm,24px);padding-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));padding-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}.f6b66b03322f1ee1__list-scroller ._02107fe2758a66a4__group-label{background-color:var(--wpds-color-background-surface-neutral-strong,#fff);inset-block-start:calc(var(--wp-ui-popup-padding, 0px)*-1);position:sticky;z-index:1}._79bcb3c92ca6fa7d__separator{background-color:var(--wpds-color-stroke-surface-neutral-weak,#f0f0f0);height:var(--wpds-border-width-xs,1px);margin-block:var(--wpds-dimension-gap-xs,4px);margin-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));margin-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}@media (forced-colors:active){._79bcb3c92ca6fa7d__separator{background-color:CanvasText}}._2cbce1c5b5adb1e9__item-layout{--wp-ui-popup-item-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:var(--wpds-dimension-padding-xs,4px);align-items:center;border-radius:var(--wpds-border-radius-sm,2px);display:flex;gap:var(--wpds-dimension-gap-xs,4px);justify-content:flex-start;line-height:var(--_wp-ui-popup-item-text-line-height);margin-inline:var(--wp-ui-popup-padding);min-height:var(--wp-ui-popup-item-height);min-width:0;overflow-wrap:anywhere;padding-block:var(--wp-ui-popup-item-padding-block);padding-inline:var(--wp-ui-popup-item-padding-inline)}._2cbce1c5b5adb1e9__item-layout:has(>._37e006ad6970ba81__item-icon){align-content:center;align-items:start;display:grid;grid-template-columns:auto minmax(0,1fr);padding-inline-start:calc(var(--wp-ui-popup-item-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}._1dd78cbede6e35cd__item{user-select:none}._1dd78cbede6e35cd__item:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}._1dd78cbede6e35cd__item._2daa1b8a04feffd0__is-size-small{--wp-ui-popup-item-height:var(--wpds-dimension-size-sm,24px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:2px}._1dd78cbede6e35cd__item:not([data-selected]) .ae3474ebab641a04__item-indicator-icon{opacity:0}._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:var(--wpds-color-background-interactive-brand-strong-active,color-mix(in oklch,var(--wp-admin-theme-color,#3858e9) 93%,#000));color:var(--wpds-color-foreground-interactive-brand-strong-active,#fff);outline:none}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:Highlight;color:HighlightText;forced-color-adjust:none}}._1dd78cbede6e35cd__item[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}._1dd78cbede6e35cd__item[data-disabled]:focus-visible{--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:0}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-disabled]{color:GrayText}}._37e006ad6970ba81__item-icon{align-items:center;display:flex;height:var(--_wp-ui-popup-item-text-line-height);justify-content:center;pointer-events:none;width:var(--wpds-dimension-size-2xs,16px)}.ae3474ebab641a04__item-indicator-icon{flex-shrink:0}.aeb976f46feda2c9__item-content{align-items:center;display:flex;gap:var(--wpds-dimension-gap-xs,4px);min-width:0}.b1b7303021a6b12b__item-text{display:flex;flex-direction:column;min-width:0;row-gap:var(--wpds-dimension-gap-xs,4px)}._48db068fa209168b__item-label{--_gcd-heading-color:currentColor;min-width:0}._3896dba36e8bf6f6__item-description{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e)}._1dd78cbede6e35cd__item[data-disabled] ._3896dba36e8bf6f6__item-description,._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]) ._3896dba36e8bf6f6__item-description{--_gcd-heading-color:currentColor;color:inherit}.d4cb1f31e4f8c202__loading-indicator{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px)}.c1b9c01364ebfd4d__status:has(.d4cb1f31e4f8c202__loading-indicator){padding-block:var(--wp-ui-popup-padding)}:where(.e917243bda44e28a__popup) ._5b76e82d460f52ae__list-chrome,:where(.e917243bda44e28a__popup) .fb643bfb5fbbf8f1__empty:not(:empty){grid-area:main}:where(.e917243bda44e28a__popup) .c1b9c01364ebfd4d__status{grid-area:status}.c1b9c01364ebfd4d__status:not(:empty):not(:has([data-visually-hidden],.d4cb1f31e4f8c202__loading-indicator)),.fb643bfb5fbbf8f1__empty:not(:empty){--wp-ui-popup-empty-min-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-empty-padding-inline:var(--wpds-dimension-padding-md,12px);align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px);min-height:var(--wp-ui-popup-empty-min-height);padding-inline:var(--wp-ui-popup-empty-padding-inline)}}@layer compositions{._3896dba36e8bf6f6__item-description,._48db068fa209168b__item-label{--_gcd-p-line-height:var(--_wp-ui-popup-item-text-line-height);line-height:var(--_wp-ui-popup-item-text-line-height)}.deaa5468b0962ef5__loading-spinner{height:var(--wpds-dimension-size-3xs,12px);width:var(--wpds-dimension-size-3xs,12px)}}}");
-	var item_popup_module_default$1 = {
-		"popup": "e917243bda44e28a__popup _069972d5e326bada__dropdown-motion",
-		"is-width-anchor": "a9e76ec65e0ccfa3__is-width-anchor",
-		"is-width-content": "_38ba4006800e9bff__is-width-content",
-		"is-width-available": "e0197581d7333713__is-width-available",
-		"is-width-sm": "_327e8c24c899a760__is-width-sm",
-		"is-width-md": "_1abe06e09e09860c__is-width-md",
-		"is-width-lg": "_06ee41ecb2671172__is-width-lg",
-		"fixed-width-presets": "_92b785a402a0adf6__fixed-width-presets",
-		"is-align-item-with-trigger": "f3219b25eca4b1b5__is-align-item-with-trigger",
-		"list-chrome": "_5b76e82d460f52ae__list-chrome",
-		"item-icon": "_37e006ad6970ba81__item-icon",
-		"list": "_73e7d476cc3bc0b9__list _5b76e82d460f52ae__list-chrome",
-		"list-scroller": "f6b66b03322f1ee1__list-scroller",
-		"group-label": "_02107fe2758a66a4__group-label",
-		"list-scrollable-container": "_50f8c7ab241bd882__list-scrollable-container f6b66b03322f1ee1__list-scroller",
-		"list-footer": "_627648031bbfdf7b__list-footer",
-		"group": "_18afc2fa990a5f5c__group",
-		"separator": "_79bcb3c92ca6fa7d__separator",
-		"item-layout": "_2cbce1c5b5adb1e9__item-layout",
-		"item": "_1dd78cbede6e35cd__item _2cbce1c5b5adb1e9__item-layout",
-		"is-size-small": "_2daa1b8a04feffd0__is-size-small",
-		"item-indicator-icon": "ae3474ebab641a04__item-indicator-icon",
-		"item-content": "aeb976f46feda2c9__item-content",
-		"item-text": "b1b7303021a6b12b__item-text",
-		"item-label": "_48db068fa209168b__item-label",
-		"item-description": "_3896dba36e8bf6f6__item-description",
-		"loading-indicator": "d4cb1f31e4f8c202__loading-indicator _2cbce1c5b5adb1e9__item-layout",
-		"status": "c1b9c01364ebfd4d__status",
-		"empty": "fb643bfb5fbbf8f1__empty",
-		"loading-spinner": "deaa5468b0962ef5__loading-spinner"
+	registerStyle$2("d87932a2db", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._9e6c3dd96f9cbb6a__trigger-wrapper{&.a955b72058496ce8__is-minimal{width:fit-content}}._4c0465f40de3655c__trigger{align-items:center;background-color:transparent;border:none;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);display:flex;font-family:inherit;font-size:inherit;gap:var(--wpds-dimension-gap-xs,4px);justify-content:space-between;line-height:1.4;padding-block:4px;padding-inline-end:calc(var(--wp-ui-input-layout-padding-inline) - 4px);padding-inline-start:var(--wp-ui-input-layout-padding-inline);text-align:start;user-select:none;width:100%;&:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}&.a955b72058496ce8__is-minimal{width:auto}&:focus{outline:none}&[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}}._1a9cc79b24de3b75__trigger-value{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;._4c0465f40de3655c__trigger[data-placeholder]:not([data-disabled]) &{color:var(--wpds-color-foreground-interactive-neutral-weak,#6e6e6e)}}.dff00b8544a7a509__trigger-caret{flex:0 0 auto}}}");
+	var select_trigger_module_default = {
+		"trigger-wrapper": "_9e6c3dd96f9cbb6a__trigger-wrapper",
+		"is-minimal": "a955b72058496ce8__is-minimal",
+		"trigger": "_4c0465f40de3655c__trigger",
+		"trigger-value": "_1a9cc79b24de3b75__trigger-value",
+		"trigger-caret": "dff00b8544a7a509__trigger-caret"
 	};
-	registerStyle$2("1b6a0ed068", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._193ea295eedbbc60__positioner{z-index:var(--wp-ui-select-z-index,initial)}._3bd1a95f5d12b0ea__list{display:block;min-block-size:0}}}");
-	var style_module_default = {
-		"positioner": "_193ea295eedbbc60__positioner",
-		"list": "_3bd1a95f5d12b0ea__list"
-	};
-	const Popup = (0, _wordpress_element.forwardRef)(function UnforwardedPopup({ className, portal, positioner, width, children, ...restProps }, ref) {
-		const popupContent = /* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectPopup, {
+
+// packages/ui/build-module/form/primitives/field/root.mjs
+	const DEFAULT_RENDER = (props) => /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Stack, {
+		...props,
+		direction: "column",
+		gap: "sm"
+	});
+	/**
+	* A low-level component that associates an accessible label and description
+	* with a single form control element. To label a group of multiple form control
+	* elements, use the `Fieldset` component instead.
+	*
+	* Simply wrapping a control with this component does not guarantee
+	* accessible labeling. See examples for how to associate the label in different cases.
+	*/
+	const Root$1 = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedRoot({ className, render = DEFAULT_RENDER, ...restProps }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(FieldRoot, {
 			ref,
-			className: clsx(item_popup_module_default$1.popup, getItemPopupWidthClassName(width), className),
-			...restProps,
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectList, {
-				className: clsx(item_popup_module_default$1["list-chrome"], item_popup_module_default$1["list-scroller"], style_module_default.list),
-				children
-			})
+			className: clsx(resets_module_default["box-sizing"], className),
+			render,
+			...restProps
 		});
-		const positionedPopup = renderSlotWithChildren(positioner, /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Positioner, {}), popupContent);
-		return renderSlotWithChildren(portal, /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Portal, {}), positionedPopup);
 	});
 
-// packages/ui/build-module/form/primitives/select/root.mjs
-/**
-	* A component that lets users choose one option from a list. Prefer
-	* `SelectControl` when using with a standard label and description.
-	*
-	* When using object values, pass an `items` array so `Select.Trigger` can
-	* auto-resolve the selected item's label. By default, items should use a
-	* `{ value, label }` shape, or provide `itemToStringLabel` for a custom shape.
-	*
-	* Object values are compared with `Object.is` by default, so use the same
-	* object references for `value` / `defaultValue` and `Select.Item` values, or
-	* provide `isItemEqualToValue`.
-	*/
-	function Root(props) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(DirectionProvider, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectRoot, { ...props }) });
-	}
-
-// packages/ui/build-module/form/primitives/select/separator.mjs
+// packages/ui/build-module/utils/css/field.module.css.mjs
 	const STYLE_HASH_ATTRIBUTE$1 = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -12443,51 +11367,171 @@ react_dom = __toESM(react_dom, 1);
 		runtime.styles.set(hash, css);
 		for (const targetDocument of runtime.documents.keys()) injectStyle$1(targetDocument, hash, css);
 	}
-	registerStyle$1("f626eef57a", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._069972d5e326bada__dropdown-motion,._66136bf671f00b1f__dropdown-motion--fade-only{--wp-ui-dropdown-slide-distance:4px;--wp-ui-dropdown-slide-duration:var(--wpds-motion-duration-md,200ms);--wp-ui-dropdown-slide-easing:var(--wpds-motion-easing-expressive,cubic-bezier(0.25,0,0,1));--wp-ui-dropdown-fade-duration:var(--wpds-motion-duration-sm,100ms);--wp-ui-dropdown-fade-easing:linear;@media not (prefers-reduced-motion){transition-duration:var(--wp-ui-dropdown-slide-duration),var(--wp-ui-dropdown-fade-duration);transition-property:transform,opacity;transition-timing-function:var(--wp-ui-dropdown-slide-easing),var(--wp-ui-dropdown-fade-easing);will-change:transform,opacity}opacity:1;&[data-instant]{transition:none}&[data-ending-style],&[data-starting-style]{opacity:0}}._069972d5e326bada__dropdown-motion{transform:translate(0);&[data-side=bottom][data-ending-style],&[data-side=bottom][data-starting-style]{transform:translateY(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=top][data-ending-style],&[data-side=top][data-starting-style]{transform:translateY(var(--wp-ui-dropdown-slide-distance))}&[data-side=left][data-ending-style],&[data-side=left][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=right][data-ending-style],&[data-side=right][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&[data-side=inline-start][data-ending-style],&[data-side=inline-start][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}&[data-side=inline-end][data-ending-style],&[data-side=inline-end][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-start][data-ending-style],&:dir(rtl)[data-side=inline-start][data-starting-style]{transform:translateX(calc(var(--wp-ui-dropdown-slide-distance)*-1))}&:dir(rtl)[data-side=inline-end][data-ending-style],&:dir(rtl)[data-side=inline-end][data-starting-style]{transform:translateX(var(--wp-ui-dropdown-slide-distance))}}}}@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{.e917243bda44e28a__popup{--wp-ui-popup-padding:var(--wpds-dimension-padding-xs,4px);--_wp-ui-popup-item-text-line-height:var(--wpds-typography-line-height-xs,16px);background-color:var(--wpds-color-background-surface-neutral-strong,#fff);border:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb);border-radius:var(--wpds-border-radius-md,4px);box-shadow:var(--wpds-shadow-outer-md,0 2px 3px #0000000d,0 4px 5px #0000000a,0 12px 12px #00000008,0 16px 16px #00000005);display:grid;grid-template-areas:\"header\" \"status\" \"main\";grid-template-rows:auto auto minmax(0,1fr);max-height:min(var(--available-height),480px,60dvh);max-width:min(var(--available-width),var(--_wp-ui-item-popup-max-width,var(--available-width)));min-width:var(--anchor-width)}.a9e76ec65e0ccfa3__is-width-anchor{width:var(--anchor-width)}._38ba4006800e9bff__is-width-content,.a9e76ec65e0ccfa3__is-width-anchor,.e0197581d7333713__is-width-available{--_wp-ui-item-popup-max-width:var(--available-width)}._38ba4006800e9bff__is-width-content{width:auto}._327e8c24c899a760__is-width-sm{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-sm,320px)}._1abe06e09e09860c__is-width-md{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-md,400px)}._06ee41ecb2671172__is-width-lg{--_wp-ui-item-popup-max-width:var(--wpds-dimension-surface-width-lg,560px)}._92b785a402a0adf6__fixed-width-presets._06ee41ecb2671172__is-width-lg,._92b785a402a0adf6__fixed-width-presets._1abe06e09e09860c__is-width-md,._92b785a402a0adf6__fixed-width-presets._327e8c24c899a760__is-width-sm{width:min(var(--available-width),var(--_wp-ui-item-popup-max-width))}.e0197581d7333713__is-width-available{width:var(--available-width)}.f3219b25eca4b1b5__is-align-item-with-trigger[data-side=none] .e917243bda44e28a__popup{max-height:none}._5b76e82d460f52ae__list-chrome{--_wp-ui-popup-selection-offset:0px;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px)}._5b76e82d460f52ae__list-chrome:has(._37e006ad6970ba81__item-icon){--_wp-ui-popup-selection-offset:calc(var(--wpds-dimension-size-2xs, 16px) + var(--wpds-dimension-gap-xs, 4px) - var(--wpds-dimension-padding-xs, 4px))}._73e7d476cc3bc0b9__list{display:grid;grid-template-areas:\"scrollable\" \"footer\";grid-template-rows:minmax(0,1fr) auto}.f6b66b03322f1ee1__list-scroller{overflow-block:auto;overscroll-behavior:contain;scroll-padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:not(:empty){padding-block:var(--wp-ui-popup-padding)}.f6b66b03322f1ee1__list-scroller:has(._02107fe2758a66a4__group-label){scroll-padding-block-start:calc(var(--wpds-dimension-size-sm, 24px) + var(--wp-ui-popup-padding, 0px))}._50f8c7ab241bd882__list-scrollable-container{grid-area:scrollable}._627648031bbfdf7b__list-footer{grid-area:footer;padding-block:var(--wp-ui-popup-padding)}._50f8c7ab241bd882__list-scrollable-container:not(:empty)+._627648031bbfdf7b__list-footer{border-block-start:var(--wpds-border-width-xs,1px) solid var(--wpds-color-stroke-surface-neutral,#dbdbdb)}._18afc2fa990a5f5c__group:not(:first-child){margin-block-start:var(--wpds-dimension-gap-sm,8px)}._02107fe2758a66a4__group-label{align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;min-height:var(--wpds-dimension-size-sm,24px);padding-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));padding-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}.f6b66b03322f1ee1__list-scroller ._02107fe2758a66a4__group-label{background-color:var(--wpds-color-background-surface-neutral-strong,#fff);inset-block-start:calc(var(--wp-ui-popup-padding, 0px)*-1);position:sticky;z-index:1}._79bcb3c92ca6fa7d__separator{background-color:var(--wpds-color-stroke-surface-neutral-weak,#f0f0f0);height:var(--wpds-border-width-xs,1px);margin-block:var(--wpds-dimension-gap-xs,4px);margin-inline-end:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px));margin-inline-start:calc(var(--wp-ui-popup-padding) + var(--wpds-dimension-padding-sm, 8px) + var(--_wp-ui-popup-selection-offset))}@media (forced-colors:active){._79bcb3c92ca6fa7d__separator{background-color:CanvasText}}._2cbce1c5b5adb1e9__item-layout{--wp-ui-popup-item-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:var(--wpds-dimension-padding-xs,4px);align-items:center;border-radius:var(--wpds-border-radius-sm,2px);display:flex;gap:var(--wpds-dimension-gap-xs,4px);justify-content:flex-start;line-height:var(--_wp-ui-popup-item-text-line-height);margin-inline:var(--wp-ui-popup-padding);min-height:var(--wp-ui-popup-item-height);min-width:0;overflow-wrap:anywhere;padding-block:var(--wp-ui-popup-item-padding-block);padding-inline:var(--wp-ui-popup-item-padding-inline)}._2cbce1c5b5adb1e9__item-layout:has(>._37e006ad6970ba81__item-icon){align-content:center;align-items:start;display:grid;grid-template-columns:auto minmax(0,1fr);padding-inline-start:calc(var(--wp-ui-popup-item-padding-inline) - var(--wpds-dimension-padding-xs, 4px))}._1dd78cbede6e35cd__item{user-select:none}._1dd78cbede6e35cd__item:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}._1dd78cbede6e35cd__item._2daa1b8a04feffd0__is-size-small{--wp-ui-popup-item-height:var(--wpds-dimension-size-sm,24px);--wp-ui-popup-item-padding-inline:var(--wpds-dimension-padding-sm,8px);--wp-ui-popup-item-padding-block:2px}._1dd78cbede6e35cd__item:not([data-selected]) .ae3474ebab641a04__item-indicator-icon{opacity:0}._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:var(--wpds-color-background-interactive-brand-strong-active,color-mix(in oklch,var(--wp-admin-theme-color,#3858e9) 93%,#000));color:var(--wpds-color-foreground-interactive-brand-strong-active,#fff);outline:none}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]){background-color:Highlight;color:HighlightText;forced-color-adjust:none}}._1dd78cbede6e35cd__item[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}._1dd78cbede6e35cd__item[data-disabled]:focus-visible{--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:0}@media (forced-colors:active){._1dd78cbede6e35cd__item[data-disabled]{color:GrayText}}._37e006ad6970ba81__item-icon{align-items:center;display:flex;height:var(--_wp-ui-popup-item-text-line-height);justify-content:center;pointer-events:none;width:var(--wpds-dimension-size-2xs,16px)}.ae3474ebab641a04__item-indicator-icon{flex-shrink:0}.aeb976f46feda2c9__item-content{align-items:center;display:flex;gap:var(--wpds-dimension-gap-xs,4px);min-width:0}.b1b7303021a6b12b__item-text{display:flex;flex-direction:column;min-width:0;row-gap:var(--wpds-dimension-gap-xs,4px)}._48db068fa209168b__item-label{--_gcd-heading-color:currentColor;min-width:0}._3896dba36e8bf6f6__item-description{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e)}._1dd78cbede6e35cd__item[data-disabled] ._3896dba36e8bf6f6__item-description,._1dd78cbede6e35cd__item[data-highlighted]:not([data-disabled]) ._3896dba36e8bf6f6__item-description{--_gcd-heading-color:currentColor;color:inherit}.d4cb1f31e4f8c202__loading-indicator{color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px)}.c1b9c01364ebfd4d__status:has(.d4cb1f31e4f8c202__loading-indicator){padding-block:var(--wp-ui-popup-padding)}:where(.e917243bda44e28a__popup) ._5b76e82d460f52ae__list-chrome,:where(.e917243bda44e28a__popup) .fb643bfb5fbbf8f1__empty:not(:empty){grid-area:main}:where(.e917243bda44e28a__popup) .c1b9c01364ebfd4d__status{grid-area:status}.c1b9c01364ebfd4d__status:not(:empty):not(:has([data-visually-hidden],.d4cb1f31e4f8c202__loading-indicator)),.fb643bfb5fbbf8f1__empty:not(:empty){--wp-ui-popup-empty-min-height:var(--wpds-dimension-size-md,32px);--wp-ui-popup-empty-padding-inline:var(--wpds-dimension-padding-md,12px);align-items:center;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);display:flex;font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-md,13px);line-height:var(--wpds-typography-line-height-sm,20px);min-height:var(--wp-ui-popup-empty-min-height);padding-inline:var(--wp-ui-popup-empty-padding-inline)}}@layer compositions{._3896dba36e8bf6f6__item-description,._48db068fa209168b__item-label{--_gcd-p-line-height:var(--_wp-ui-popup-item-text-line-height);line-height:var(--_wp-ui-popup-item-text-line-height)}.deaa5468b0962ef5__loading-spinner{height:var(--wpds-dimension-size-3xs,12px);width:var(--wpds-dimension-size-3xs,12px)}}}");
-	var item_popup_module_default = {
-		"popup": "e917243bda44e28a__popup _069972d5e326bada__dropdown-motion",
-		"is-width-anchor": "a9e76ec65e0ccfa3__is-width-anchor",
-		"is-width-content": "_38ba4006800e9bff__is-width-content",
-		"is-width-available": "e0197581d7333713__is-width-available",
-		"is-width-sm": "_327e8c24c899a760__is-width-sm",
-		"is-width-md": "_1abe06e09e09860c__is-width-md",
-		"is-width-lg": "_06ee41ecb2671172__is-width-lg",
-		"fixed-width-presets": "_92b785a402a0adf6__fixed-width-presets",
-		"is-align-item-with-trigger": "f3219b25eca4b1b5__is-align-item-with-trigger",
-		"list-chrome": "_5b76e82d460f52ae__list-chrome",
-		"item-icon": "_37e006ad6970ba81__item-icon",
-		"list": "_73e7d476cc3bc0b9__list _5b76e82d460f52ae__list-chrome",
-		"list-scroller": "f6b66b03322f1ee1__list-scroller",
-		"group-label": "_02107fe2758a66a4__group-label",
-		"list-scrollable-container": "_50f8c7ab241bd882__list-scrollable-container f6b66b03322f1ee1__list-scroller",
-		"list-footer": "_627648031bbfdf7b__list-footer",
-		"group": "_18afc2fa990a5f5c__group",
-		"separator": "_79bcb3c92ca6fa7d__separator",
-		"item-layout": "_2cbce1c5b5adb1e9__item-layout",
-		"item": "_1dd78cbede6e35cd__item _2cbce1c5b5adb1e9__item-layout",
-		"is-size-small": "_2daa1b8a04feffd0__is-size-small",
-		"item-indicator-icon": "ae3474ebab641a04__item-indicator-icon",
-		"item-content": "aeb976f46feda2c9__item-content",
-		"item-text": "b1b7303021a6b12b__item-text",
-		"item-label": "_48db068fa209168b__item-label",
-		"item-description": "_3896dba36e8bf6f6__item-description",
-		"loading-indicator": "d4cb1f31e4f8c202__loading-indicator _2cbce1c5b5adb1e9__item-layout",
-		"status": "c1b9c01364ebfd4d__status",
-		"empty": "fb643bfb5fbbf8f1__empty",
-		"loading-spinner": "deaa5468b0962ef5__loading-spinner"
+	registerStyle$1("6e9b80b445", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._5a487fcdbc9decb7__label{--wp-ui-field-label-line-height:var(--wpds-typography-line-height-xs,16px);color:var(--wpds-color-foreground-content-neutral,#1e1e1e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-xs,11px);font-weight:var(--wpds-typography-font-weight-emphasis,600);line-height:var(--wp-ui-field-label-line-height);text-transform:uppercase;&._6c0f378dae3a4009__is-plain{font-size:var(--wpds-typography-font-size-md,13px);font-weight:var(--wpds-typography-font-weight-default,400);text-transform:none}}._30612227700b3250__description{--_gcd-p-font-size:var(--wpds-typography-font-size-sm,12px);--_gcd-p-line-height:var(--wpds-typography-line-height-xs,16px);--_gcd-p-margin:0;text-wrap:pretty;color:var(--wpds-color-foreground-content-neutral-weak,#6e6e6e);font-family:var(--wpds-typography-font-family-body,-apple-system,system-ui,\"Segoe UI\",\"Roboto\",\"Oxygen-Sans\",\"Ubuntu\",\"Cantarell\",\"Helvetica Neue\",sans-serif);font-size:var(--wpds-typography-font-size-sm,12px);line-height:var(--wpds-typography-line-height-xs,16px)}}}");
+	var field_module_default = {
+		"label": "_5a487fcdbc9decb7__label",
+		"is-plain": "_6c0f378dae3a4009__is-plain",
+		"description": "_30612227700b3250__description"
 	};
-	/**
-	* Renders a visual separator between select items or groups.
-	*/
-	const Separator = (0, _wordpress_element.forwardRef)(function SelectSeparator$1({ className, orientation: _orientation, ...props }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectSeparator, {
+
+// packages/ui/build-module/form/primitives/field/label.mjs
+	const Label = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedLabel({ className, hideFromVision, variant, ...restProps }, ref) {
+		const label = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(FieldLabel, {
 			ref,
-			className: clsx(item_popup_module_default.separator, className),
-			...props
+			className: clsx(field_module_default.label, variant && field_module_default[`is-${variant}`], className),
+			...restProps
+		});
+		if (hideFromVision) return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(VisuallyHidden, { render: label });
+		return label;
+	});
+
+// packages/ui/build-module/form/primitives/field/description.mjs
+	const Description = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedDescription({ className, ...restProps }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(FieldDescription, {
+			ref,
+			className: clsx(global_css_defense_module_default.p, field_module_default.description, className),
+			...restProps
 		});
 	});
 
-// packages/ui/build-module/form/primitives/select/trigger.mjs
+// packages/ui/build-module/form/primitives/field/details.mjs
+/**
+	* A component for showing additional information about the field,
+	* styled similarly to a normal `Field.Description`.
+	* Unlike a normal description, it can include links and other semantic elements.
+	*
+	* Although this content is not associated with the field using direct semantics,
+	* it is made discoverable to screen reader users via a visually hidden description,
+	* alerting them to the presence of additional information below.
+	*
+	* If the content only includes plain text, use `Field.Description` instead,
+	* so the readout is not unnecessarily verbose for screen reader users.
+	*/
+	const Details = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedDetails({ className, ...restProps }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(VisuallyHidden, {
+			render: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(FieldDescription, {}),
+			children: (0, import__wp_global_wp$9.__)("More details follow the field.")
+		}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
+			ref,
+			className: clsx(field_module_default.description, className),
+			...restProps
+		})] });
+	});
+
+// packages/ui/build-module/form/primitives/select/group.mjs
+/**
+	* Groups related items together with an associated label rendered by
+	* `Select.GroupLabel`.
+	*/
+	const Group = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedGroup({ className, children, ...restProps }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectGroup, {
+			className: clsx(item_popup_module_default.group, className),
+			ref,
+			...restProps,
+			children
+		});
+	});
+
+// packages/ui/build-module/form/primitives/select/group-label.mjs
+/**
+	* Renders a label for a `Select.Group`, describing the group of items
+	* it is associated with.
+	*/
+	const GroupLabel = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedGroupLabel({ className, children, ...restProps }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Text, {
+			variant: "heading-sm",
+			className: clsx(item_popup_module_default["group-label"], className),
+			render: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectGroupLabel, {
+				ref,
+				...restProps
+			}),
+			children
+		});
+	});
+
+// packages/ui/build-module/form/primitives/select/item-description.mjs
+	const ITEM_DESCRIPTION_DIRECT_CHILD = Symbol();
+	/**
+	* Supplementary content for a select item. Its text contributes to the item's
+	* accessible description. Use it as a direct child after `Select.ItemLabel`.
+	* Content should be text or non-interactive inline markup.
+	*/
+	const ItemDescription = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedItemDescription(props, ref) {
+		const { className, validationToken, ...restProps } = props;
+		if (validationToken !== ITEM_DESCRIPTION_DIRECT_CHILD) throw new Error("Select.ItemDescription: Missing direct select item parent. Render <Select.ItemDescription> as a direct child of <Select.Item>.");
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Text, {
+			ref,
+			variant: "body-sm",
+			className: clsx(item_popup_module_default["item-description"], className),
+			...restProps
+		});
+	});
+
+// packages/ui/build-module/form/primitives/select/item-label.mjs
+/**
+	* The primary label of a select item. Use it as the first direct child of
+	* every item. Its content is the item's accessible name. The trigger label
+	* still comes from the selected item's `label` (via `items` or an object
+	* value) or from `Select.Trigger` children.
+	*/
+	const ItemLabel = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedItemLabel({ children, className, render, ...restProps }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Text, {
+			ref,
+			variant: "body-md",
+			render: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectItemText, { render }),
+			className: clsx(item_popup_module_default["item-label"], className),
+			...restProps,
+			children
+		});
+	});
+
+// packages/ui/build-module/form/primitives/select/item.mjs
+	const ITEM_CONTENT_COMPONENTS = {
+		Label: ItemLabel,
+		Description: ItemDescription,
+		descriptionValidationToken: ITEM_DESCRIPTION_DIRECT_CHILD,
+		validationMessage: "Select.ItemLabel must be the first direct child of every select item, followed only by Select.ItemDescription components."
+	};
+	const Item$1 = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedItem({ className, value, size = "default", children, "aria-describedby": ariaDescribedBy, "aria-label": ariaLabel, "aria-labelledby": ariaLabelledBy, ...restProps }, ref) {
+		const { contentChildren, itemAriaProps } = useItemContent(children, ITEM_CONTENT_COMPONENTS, {
+			"aria-describedby": ariaDescribedBy,
+			"aria-label": ariaLabel,
+			"aria-labelledby": ariaLabelledBy
+		});
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(SelectItem, {
+			className: clsx(global_css_defense_module_default.div, resets_module_default["box-sizing"], item_popup_module_default.item, size === "small" && item_popup_module_default["is-size-small"], className),
+			value,
+			ref,
+			...itemAriaProps,
+			...restProps,
+			children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("span", {
+				className: item_popup_module_default["item-icon"],
+				children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Icon, {
+					icon: check_default,
+					className: item_popup_module_default["item-indicator-icon"],
+					size: 20
+				})
+			}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
+				className: item_popup_module_default["item-text"],
+				children: contentChildren
+			})]
+		});
+	});
+
+// packages/ui/build-module/form/primitives/select/portal.mjs
+/**
+	* Used to apply custom portal behavior to `Select`'s listbox content.
+	* `container` defaults to the `@wordpress/ui` compat overlay slot.
+	*/
+	const Portal = (0, import__wp_global_wp$10.forwardRef)(function SelectPortal$1({ container, ...restProps }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectPortal, {
+			container: container === void 0 ? getWpCompatOverlaySlot() : container,
+			...restProps,
+			ref
+		});
+	});
+
+// packages/ui/build-module/form/primitives/select/style.module.css.mjs
 	const STYLE_HASH_ATTRIBUTE = "data-wp-hash";
 	/**
 	* Returns the shared style runtime registry.
@@ -12589,37 +11633,90 @@ react_dom = __toESM(react_dom, 1);
 		runtime.styles.set(hash, css);
 		for (const targetDocument of runtime.documents.keys()) injectStyle(targetDocument, hash, css);
 	}
-	registerStyle("c13e206e92", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._0f52be5f1d4ce686__outset-ring--focus-within:focus-within,._8f922cee854f2408__outset-ring--focus-visible:focus-visible,.accedd6ae8fd878e__outset-ring--focus:focus{--_gcd-a-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px))}._3ad2c88c126f2bdd__outset-ring--focus-within-except-active:focus-within,.c20f61b115485a7f__outset-ring--focus-except-active:focus{outline:none}._3ad2c88c126f2bdd__outset-ring--focus-within-except-active:focus-within:not(:has(:active)),.c20f61b115485a7f__outset-ring--focus-except-active:focus:not(:active){--_gcd-a-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));--_gcd-div-outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px)) solid var(--focus-color,var(--wpds-color-stroke-focus,var(--wp-admin-theme-color,#3858e9)));outline-offset:var(--wpds-border-width-focus,var(--wp-admin-border-width-focus,2px))}}}");
-	var focus_module_default = {
-		"outset-ring--focus": "accedd6ae8fd878e__outset-ring--focus",
-		"outset-ring--focus-visible": "_8f922cee854f2408__outset-ring--focus-visible",
-		"outset-ring--focus-within": "_0f52be5f1d4ce686__outset-ring--focus-within",
-		"outset-ring--focus-except-active": "c20f61b115485a7f__outset-ring--focus-except-active",
-		"outset-ring--focus-within-except-active": "_3ad2c88c126f2bdd__outset-ring--focus-within-except-active"
+	registerStyle("1b6a0ed068", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer components{._193ea295eedbbc60__positioner{z-index:var(--wp-ui-select-z-index,initial)}._3bd1a95f5d12b0ea__list{display:block;min-block-size:0}}}");
+	var style_module_default = {
+		"positioner": "_193ea295eedbbc60__positioner",
+		"list": "_3bd1a95f5d12b0ea__list"
 	};
-	registerStyle("d87932a2db", "@layer wp-ui{@layer utilities, components, compositions, overrides;@layer utilities{._9e6c3dd96f9cbb6a__trigger-wrapper{&.a955b72058496ce8__is-minimal{width:fit-content}}._4c0465f40de3655c__trigger{align-items:center;background-color:transparent;border:none;color:var(--wpds-color-foreground-interactive-neutral,#1e1e1e);display:flex;font-family:inherit;font-size:inherit;gap:var(--wpds-dimension-gap-xs,4px);justify-content:space-between;line-height:1.4;padding-block:4px;padding-inline-end:calc(var(--wp-ui-input-layout-padding-inline) - 4px);padding-inline-start:var(--wp-ui-input-layout-padding-inline);text-align:start;user-select:none;width:100%;&:not([data-disabled]){cursor:var(--wpds-cursor-control,pointer)}&.a955b72058496ce8__is-minimal{width:auto}&:focus{outline:none}&[data-disabled]{background-color:var(--wpds-color-background-interactive-neutral-weak-disabled,#0000);color:var(--wpds-color-foreground-interactive-neutral-disabled,#8b8b8b)}}._1a9cc79b24de3b75__trigger-value{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;._4c0465f40de3655c__trigger[data-placeholder]:not([data-disabled]) &{color:var(--wpds-color-foreground-interactive-neutral-weak,#6e6e6e)}}.dff00b8544a7a509__trigger-caret{flex:0 0 auto}}}");
-	var select_trigger_module_default = {
-		"trigger-wrapper": "_9e6c3dd96f9cbb6a__trigger-wrapper",
-		"is-minimal": "a955b72058496ce8__is-minimal",
-		"trigger": "_4c0465f40de3655c__trigger",
-		"trigger-value": "_1a9cc79b24de3b75__trigger-value",
-		"trigger-caret": "dff00b8544a7a509__trigger-caret"
-	};
-	const Trigger$1 = (0, _wordpress_element.forwardRef)(function UnforwardedTrigger({ className, size, variant, children, placeholder = (0, _wordpress_i18n.__)("Select"), ...restProps }, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(InputLayout, {
+
+// packages/ui/build-module/form/primitives/select/positioner.mjs
+/**
+	* Used to apply custom positioning to `Select`'s listbox content.
+	*/
+	const Positioner = (0, import__wp_global_wp$10.forwardRef)(function SelectPositioner$1({ className, alignItemWithTrigger = true, ...props }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectPositioner, {
+			...ITEM_POPUP_POSITIONER_PROPS,
+			...props,
+			alignItemWithTrigger,
+			ref,
+			className: clsx(resets_module_default["box-sizing"], style_module_default.positioner, alignItemWithTrigger && item_popup_module_default["is-align-item-with-trigger"], className)
+		});
+	});
+
+// packages/ui/build-module/form/primitives/select/popup.mjs
+	const Popup = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedPopup({ className, portal, positioner, width, children, ...restProps }, ref) {
+		const popupContent = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectPopup, {
+			ref,
+			className: clsx(item_popup_module_default.popup, getItemPopupWidthClassName(width), className),
+			...restProps,
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectList, {
+				className: clsx(item_popup_module_default["list-chrome"], item_popup_module_default["list-scroller"], style_module_default.list),
+				children
+			})
+		});
+		const positionedPopup = renderSlotWithChildren(positioner, /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Positioner, {}), popupContent);
+		return renderSlotWithChildren(portal, /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Portal, {}), positionedPopup);
+	});
+
+// packages/ui/build-module/form/primitives/select/root.mjs
+/**
+	* A component that lets users choose one option from a list. Prefer
+	* `SelectControl` when using with a standard label and description.
+	*
+	* When using object values, pass an `items` array so `Select.Trigger` can
+	* auto-resolve the selected item's label. By default, items should use a
+	* `{ value, label }` shape, or provide `itemToStringLabel` for a custom shape.
+	*
+	* Object values are compared with `Object.is` by default, so use the same
+	* object references for `value` / `defaultValue` and `Select.Item` values, or
+	* provide `isItemEqualToValue`.
+	*/
+	function Root(props) {
+		const frameFocusProps = useCloseOnFrameFocus(props);
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(DirectionProvider, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectRoot, {
+			...props,
+			...frameFocusProps
+		}) });
+	}
+
+// packages/ui/build-module/form/primitives/select/separator.mjs
+/**
+	* Renders a visual separator between select items or groups.
+	*/
+	const Separator = (0, import__wp_global_wp$10.forwardRef)(function SelectSeparator$1({ className, orientation: _orientation, ...props }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectSeparator, {
+			ref,
+			className: clsx(item_popup_module_default.separator, className),
+			...props
+		});
+	});
+
+// packages/ui/build-module/form/primitives/select/trigger.mjs
+	const Trigger$1 = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedTrigger({ className, size, variant, children, placeholder = (0, import__wp_global_wp$9.__)("Select"), ...restProps }, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(InputLayout, {
 			className: clsx(focus_module_default["outset-ring--focus-within-except-active"], select_trigger_module_default["trigger-wrapper"], variant === "minimal" && select_trigger_module_default["is-minimal"], className),
 			size,
 			isBorderless: variant === "minimal",
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(SelectTrigger, {
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(SelectTrigger, {
 				...restProps,
 				className: clsx(select_trigger_module_default.trigger, variant === "minimal" && select_trigger_module_default["is-minimal"]),
 				"data-can-disable-input-layout": true,
 				ref,
-				children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectValue, {
+				children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectValue, {
 					placeholder,
 					className: select_trigger_module_default["trigger-value"],
 					children
-				}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Icon, {
+				}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Icon, {
 					className: select_trigger_module_default["trigger-caret"],
 					icon: chevron_down_default,
 					size: 18
@@ -12629,13 +11726,14 @@ react_dom = __toESM(react_dom, 1);
 	});
 
 // packages/ui/build-module/form/select-control/dev-warnings.mjs
+	var import__wp_global_wp$8 = /* @__PURE__ */ __toESM(require__wp_global_wp$4(), 1);
 	function warnSelectControlProps(items, itemToStringValue) {
-		if (!itemToStringValue && items?.some((item) => item.value === "")) (0, _wordpress_warning.default)("SelectControl: empty string item values are treated as empty selections by default. Use a non-empty item value or return a non-empty string from `itemToStringValue`. Use `null` for an option that clears the selection.");
+		if (!itemToStringValue && items?.some((item) => item.value === "")) (0, import__wp_global_wp$8.default)("SelectControl: empty string item values are treated as empty selections by default. Use a non-empty item value or return a non-empty string from `itemToStringValue`. Use `null` for an option that clears the selection.");
 	}
 
 // packages/ui/build-module/form/select-control/item.mjs
-	const Item = (0, _wordpress_element.forwardRef)(function UnforwardedItem(props, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Item$1, {
+	const Item = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedItem(props, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Item$1, {
 			ref,
 			...props
 		});
@@ -12645,19 +11743,19 @@ react_dom = __toESM(react_dom, 1);
 /**
 	* The trigger button for a `SelectControl`.
 	*/
-	const Trigger = (0, _wordpress_element.forwardRef)(function UnforwardedTrigger(props, ref) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Trigger$1, {
+	const Trigger = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedTrigger(props, ref) {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Trigger$1, {
 			ref,
 			...props
 		});
 	});
 
 // packages/ui/build-module/form/select-control/select-control.mjs
-	const DEFAULT_TRIGGER = /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Trigger, {});
+	const DEFAULT_TRIGGER = /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Trigger, {});
 	/**
 	* A complete select field with integrated label and description.
 	*/
-	const SelectControl$1 = (0, _wordpress_element.forwardRef)(function UnforwardedSelectControl({ className, children, items, label, description, details, hideLabelFromVision, placeholder, popupWidth = "content", size = "default", trigger, ...restProps }, ref) {
+	const SelectControl$1 = (0, import__wp_global_wp$10.forwardRef)(function UnforwardedSelectControl({ className, children, items, label, description, details, hideLabelFromVision, placeholder, popupWidth = "content", size = "default", trigger, ...restProps }, ref) {
 		warnSelectControlProps(items, restProps.itemToStringValue);
 		const triggerElement = useRender({
 			render: trigger ?? DEFAULT_TRIGGER,
@@ -12667,28 +11765,28 @@ react_dom = __toESM(react_dom, 1);
 				size
 			}
 		});
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Root$1, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Root$1, {
 			className,
 			children: [
-				/* @__PURE__ */ (0, react_jsx_runtime.jsx)(Label, {
+				/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Label, {
 					hideFromVision: hideLabelFromVision,
 					children: label
 				}),
-				/* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Root, {
+				/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Root, {
 					items,
 					...restProps,
-					children: [triggerElement, /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Popup, {
+					children: [triggerElement, /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Popup, {
 						width: popupWidth,
-						children: children !== void 0 ? children : items?.map((item) => /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(Item, {
+						children: children !== void 0 ? children : items?.map((item) => /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Item, {
 							value: item,
 							label: item.label,
 							disabled: item.disabled,
-							children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(ItemLabel, { children: item.label }), item.description ? /* @__PURE__ */ (0, react_jsx_runtime.jsx)(ItemDescription, { children: item.description }) : null]
+							children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(ItemLabel, { children: item.label }), item.description ? /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(ItemDescription, { children: item.description }) : null]
 						}, item.value ?? "null"))
 					})]
 				}),
-				description && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Description, { children: description }),
-				details && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Details, { children: details })
+				description && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Description, { children: description }),
+				details && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Details, { children: details })
 			]
 		});
 	});
@@ -12737,23 +11835,32 @@ react_dom = __toESM(react_dom, 1);
 		Separator
 	});
 
+// \0wp-global:wp.data
+	var require__wp_global_wp$2 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.data;
+	}));
+
 // packages/widgets/build-module/blocks/legacy-widget/edit/widget-type-selector.mjs
+	var import__wp_global_wp$4 = require__wp_global_wp$7();
+	var import__wp_global_wp$5 = require__wp_global_wp$2();
+	var import__wp_global_wp$6 = require__wp_global_wp$5();
+	var import__wp_global_wp$7 = require__wp_global_wp$8();
 	function WidgetTypeSelector({ selectedId, onSelect }) {
-		const widgetTypes = (0, _wordpress_data.useSelect)((select) => {
-			const hiddenIds = select(_wordpress_block_editor.store).getSettings()?.widgetTypesToHideFromLegacyWidgetBlock ?? [];
-			return select(_wordpress_core_data.store).getWidgetTypes({ per_page: -1 })?.filter((widgetType) => !hiddenIds.includes(widgetType.id));
+		const widgetTypes = (0, import__wp_global_wp$5.useSelect)((select) => {
+			const hiddenIds = select(import__wp_global_wp$7.store).getSettings()?.widgetTypesToHideFromLegacyWidgetBlock ?? [];
+			return select(import__wp_global_wp$6.store).getWidgetTypes({ per_page: -1 })?.filter((widgetType) => !hiddenIds.includes(widgetType.id));
 		}, []);
-		if (!widgetTypes) return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Spinner, {});
-		if (widgetTypes.length === 0) return (0, _wordpress_i18n.__)("There are no widgets available.");
+		if (!widgetTypes) return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Spinner, {});
+		if (widgetTypes.length === 0) return (0, import__wp_global_wp$9.__)("There are no widgets available.");
 		const items = [{
 			value: null,
-			label: (0, _wordpress_i18n.__)("Select widget")
+			label: (0, import__wp_global_wp$9.__)("Select widget")
 		}, ...widgetTypes.map((widgetType) => ({
 			value: widgetType.id,
 			label: widgetType.name
 		}))];
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(SelectControl, {
-			label: (0, _wordpress_i18n.__)("Legacy widget"),
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(SelectControl, {
+			label: (0, import__wp_global_wp$9.__)("Legacy widget"),
 			value: items.find((item) => item.value === (selectedId ?? null)) ?? items[0],
 			items,
 			onValueChange: (item) => {
@@ -12771,17 +11878,30 @@ react_dom = __toESM(react_dom, 1);
 
 // packages/widgets/build-module/blocks/legacy-widget/edit/inspector-card.mjs
 	function InspectorCard({ name, description }) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)("div", {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)("div", {
 			className: "wp-block-legacy-widget-inspector-card",
-			children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)("h3", {
+			children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("h3", {
 				className: "wp-block-legacy-widget-inspector-card__name",
 				children: name
-			}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)("span", { children: description })]
+			}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("span", { children: description })]
 		});
 	}
 
+// \0wp-global:wp.notices
+	var require__wp_global_wp$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.notices;
+	}));
+
+// \0wp-global:wp.apiFetch
+	var require__wp_global_wp = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+		module.exports = window.wp.apiFetch;
+	}));
+
 // packages/widgets/build-module/blocks/legacy-widget/edit/control.mjs
-/**
+	var import__wp_global_wp$1 = require__wp_global_wp$1();
+	var import__wp_global_wp$2 = /* @__PURE__ */ __toESM(require__wp_global_wp(), 1);
+	var import__wp_global_wp$3 = require__wp_global_wp$3();
+	/**
 	* An API for creating and loading a widget control (a <div class="widget">
 	* element) that is compatible with most third party widget scripts. By not
 	* using React for this, we ensure that we have complete control over the DOM
@@ -12822,7 +11942,7 @@ react_dom = __toESM(react_dom, 1);
 			this.onChangeHasPreview = onChangeHasPreview;
 			this.onError = onError;
 			this.number = ++lastNumber;
-			this.handleFormChange = (0, _wordpress_compose.debounce)(this.handleFormChange.bind(this), 200);
+			this.handleFormChange = (0, import__wp_global_wp$3.debounce)(this.handleFormChange.bind(this), 200);
 			this.handleFormSubmit = this.handleFormSubmit.bind(this);
 			this.initDOM();
 			this.bindEvents();
@@ -12877,7 +11997,7 @@ react_dom = __toESM(react_dom, 1);
 				this.id ? el("button", {
 					class: "button is-primary",
 					type: "submit"
-				}, (0, _wordpress_i18n.__)("Save")) : null
+				}, (0, import__wp_global_wp$9.__)("Save")) : null
 			])])]);
 		}
 		/**
@@ -13031,19 +12151,19 @@ react_dom = __toESM(react_dom, 1);
 	}
 	async function saveWidget(id, formData = null) {
 		let widget;
-		if (formData) widget = await (0, _wordpress_api_fetch.default)({
+		if (formData) widget = await (0, import__wp_global_wp$2.default)({
 			path: `/wp/v2/widgets/${id}?context=edit`,
 			method: "PUT",
 			data: { form_data: formData }
 		});
-		else widget = await (0, _wordpress_api_fetch.default)({
+		else widget = await (0, import__wp_global_wp$2.default)({
 			path: `/wp/v2/widgets/${id}?context=edit`,
 			method: "GET"
 		});
 		return { form: widget.rendered_form };
 	}
 	async function encodeWidget({ idBase, instance, number, formData = null }) {
-		const response = await (0, _wordpress_api_fetch.default)({
+		const response = await (0, import__wp_global_wp$2.default)({
 			path: `/wp/v2/widget-types/${idBase}/encode`,
 			method: "POST",
 			data: {
@@ -13091,12 +12211,12 @@ react_dom = __toESM(react_dom, 1);
 
 // packages/widgets/build-module/blocks/legacy-widget/edit/form.mjs
 	function Form({ title, isVisible, id, idBase, instance, isWide, onChangeInstance, onChangeHasPreview }) {
-		const ref = (0, _wordpress_element.useRef)(null);
-		const isMediumLargeViewport = (0, _wordpress_compose.useViewportMatch)("small");
-		const outgoingInstances = (0, _wordpress_element.useRef)(/* @__PURE__ */ new Set());
-		const incomingInstances = (0, _wordpress_element.useRef)(/* @__PURE__ */ new Set());
-		const { createNotice } = (0, _wordpress_data.useDispatch)(_wordpress_notices.store);
-		(0, _wordpress_element.useEffect)(() => {
+		const ref = (0, import__wp_global_wp$10.useRef)(null);
+		const isMediumLargeViewport = (0, import__wp_global_wp$3.useViewportMatch)("small");
+		const outgoingInstances = (0, import__wp_global_wp$10.useRef)(/* @__PURE__ */ new Set());
+		const incomingInstances = (0, import__wp_global_wp$10.useRef)(/* @__PURE__ */ new Set());
+		const { createNotice } = (0, import__wp_global_wp$5.useDispatch)(import__wp_global_wp$1.store);
+		(0, import__wp_global_wp$10.useEffect)(() => {
 			if (incomingInstances.current.has(instance)) {
 				incomingInstances.current.delete(instance);
 				return;
@@ -13113,9 +12233,9 @@ react_dom = __toESM(react_dom, 1);
 				onChangeHasPreview,
 				onError(error) {
 					window.console.error(error);
-					createNotice("error", (0, _wordpress_i18n.sprintf)(
+					createNotice("error", (0, import__wp_global_wp$9.sprintf)(
 						/** translators: %s: the name of the affected block. */
-						(0, _wordpress_i18n.__)("The \"%s\" block was affected by errors and may not function properly. Check the developer tools for more details."),
+						(0, import__wp_global_wp$9.__)("The \"%s\" block was affected by errors and may not function properly. Check the developer tools for more details."),
 						idBase || id
 					));
 				}
@@ -13136,30 +12256,30 @@ react_dom = __toESM(react_dom, 1);
 			onChangeHasPreview,
 			isMediumLargeViewport
 		]);
-		if (isWide && isMediumLargeViewport) return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)("div", {
+		if (isWide && isMediumLargeViewport) return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)("div", {
 			className: clsx({ "wp-block-legacy-widget__container": isVisible }),
-			children: [isVisible && /* @__PURE__ */ (0, react_jsx_runtime.jsx)("h3", {
+			children: [isVisible && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("h3", {
 				className: "wp-block-legacy-widget__edit-form-title",
 				children: title
-			}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Popover, {
+			}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Popover, {
 				focusOnMount: false,
 				placement: "right",
 				offset: 32,
 				resize: false,
 				flip: false,
 				shift: true,
-				children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
+				children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
 					ref,
 					className: "wp-block-legacy-widget__edit-form",
 					hidden: !isVisible
 				})
 			})]
 		});
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
 			ref,
 			className: "wp-block-legacy-widget__edit-form",
 			hidden: !isVisible,
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)("h3", {
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("h3", {
 				className: "wp-block-legacy-widget__edit-form-title",
 				children: title
 			})
@@ -13168,13 +12288,13 @@ react_dom = __toESM(react_dom, 1);
 
 // packages/widgets/build-module/blocks/legacy-widget/edit/preview.mjs
 	function Preview({ idBase, instance, isVisible }) {
-		const [isLoaded, setIsLoaded] = (0, _wordpress_element.useState)(false);
-		const [srcDoc, setSrcDoc] = (0, _wordpress_element.useState)("");
-		(0, _wordpress_element.useEffect)(() => {
+		const [isLoaded, setIsLoaded] = (0, import__wp_global_wp$10.useState)(false);
+		const [srcDoc, setSrcDoc] = (0, import__wp_global_wp$10.useState)("");
+		(0, import__wp_global_wp$10.useEffect)(() => {
 			const abortController = typeof window.AbortController === "undefined" ? void 0 : new window.AbortController();
 			async function fetchPreviewHTML() {
 				const restRoute = `/wp/v2/widget-types/${idBase}/render`;
-				return await (0, _wordpress_api_fetch.default)({
+				return await (0, import__wp_global_wp$2.default)({
 					path: restRoute,
 					method: "POST",
 					signal: abortController?.signal,
@@ -13189,7 +12309,7 @@ react_dom = __toESM(react_dom, 1);
 			});
 			return () => abortController?.abort();
 		}, [idBase, instance]);
-		const ref = (0, _wordpress_compose.useRefEffect)((iframe) => {
+		const ref = (0, import__wp_global_wp$3.useRefEffect)((iframe) => {
 			if (!isLoaded) return;
 			function setHeight() {
 				const height = Math.max(iframe.contentDocument.documentElement?.offsetHeight ?? 0, iframe.contentDocument.body?.offsetHeight ?? 0);
@@ -13206,13 +12326,13 @@ react_dom = __toESM(react_dom, 1);
 				iframe.removeEventListener("load", setHeight);
 			};
 		}, [isLoaded]);
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [isVisible && !isLoaded && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Placeholder, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Spinner, {}) }), /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [isVisible && !isLoaded && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Placeholder, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Spinner, {}) }), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
 			className: clsx("wp-block-legacy-widget__edit-preview", { "is-offscreen": !isVisible || !isLoaded }),
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Disabled, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)("iframe", {
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Disabled, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("iframe", {
 				ref,
 				className: "wp-block-legacy-widget__edit-preview-iframe",
 				tabIndex: -1,
-				title: (0, _wordpress_i18n.__)("Legacy Widget Preview"),
+				title: (0, import__wp_global_wp$9.__)("Legacy Widget Preview"),
 				srcDoc,
 				onLoad: (event) => {
 					event.currentTarget.contentDocument.body.style.overflow = "hidden";
@@ -13225,21 +12345,21 @@ react_dom = __toESM(react_dom, 1);
 
 // packages/widgets/build-module/blocks/legacy-widget/edit/no-preview.mjs
 	function NoPreview({ name }) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)("div", {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)("div", {
 			className: "wp-block-legacy-widget__edit-no-preview",
-			children: [name && /* @__PURE__ */ (0, react_jsx_runtime.jsx)("h3", { children: name }), /* @__PURE__ */ (0, react_jsx_runtime.jsx)("p", { children: (0, _wordpress_i18n.__)("No preview available.") })]
+			children: [name && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("h3", { children: name }), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("p", { children: (0, import__wp_global_wp$9.__)("No preview available.") })]
 		});
 	}
 
 // packages/widgets/build-module/blocks/legacy-widget/edit/convert-to-blocks-button.mjs
 	function ConvertToBlocksButton({ clientId, rawInstance }) {
-		const { replaceBlocks } = (0, _wordpress_data.useDispatch)(_wordpress_block_editor.store);
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.ToolbarButton, {
+		const { replaceBlocks } = (0, import__wp_global_wp$5.useDispatch)(import__wp_global_wp$7.store);
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.ToolbarButton, {
 			onClick: () => {
-				if (rawInstance.title) replaceBlocks(clientId, [(0, _wordpress_blocks.createBlock)("core/heading", { content: rawInstance.title }), ...(0, _wordpress_blocks.rawHandler)({ HTML: rawInstance.text })]);
-				else replaceBlocks(clientId, (0, _wordpress_blocks.rawHandler)({ HTML: rawInstance.text }));
+				if (rawInstance.title) replaceBlocks(clientId, [(0, import__wp_global_wp.createBlock)("core/heading", { content: rawInstance.title }), ...(0, import__wp_global_wp.rawHandler)({ HTML: rawInstance.text })]);
+				else replaceBlocks(clientId, (0, import__wp_global_wp.rawHandler)({ HTML: rawInstance.text }));
 			},
-			children: (0, _wordpress_i18n.__)("Convert to blocks")
+			children: (0, import__wp_global_wp$9.__)("Convert to blocks")
 		});
 	}
 
@@ -13247,17 +12367,17 @@ react_dom = __toESM(react_dom, 1);
 	function Edit$1(props) {
 		const { id, idBase } = props.attributes;
 		const { isWide = false } = props;
-		const blockProps = (0, _wordpress_block_editor.useBlockProps)({ className: clsx({ "is-wide-widget": isWide }) });
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
+		const blockProps = (0, import__wp_global_wp$7.useBlockProps)({ className: clsx({ "is-wide-widget": isWide }) });
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
 			...blockProps,
-			children: !id && !idBase ? /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Empty, { ...props }) : /* @__PURE__ */ (0, react_jsx_runtime.jsx)(NotEmpty, { ...props })
+			children: !id && !idBase ? /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Empty, { ...props }) : /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(NotEmpty, { ...props })
 		});
 	}
 	function Empty({ attributes: { id, idBase }, setAttributes }) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Placeholder, {
-			icon: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.BlockIcon, { icon: brush_default }),
-			label: (0, _wordpress_i18n.__)("Legacy Widget"),
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Flex, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.FlexBlock, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(WidgetTypeSelector, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Placeholder, {
+			icon: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.BlockIcon, { icon: brush_default }),
+			label: (0, import__wp_global_wp$9.__)("Legacy Widget"),
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Flex, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.FlexBlock, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(WidgetTypeSelector, {
 				selectedId: id ?? idBase,
 				onSelect: ({ selectedId, isMulti }) => {
 					if (!selectedId) setAttributes({
@@ -13280,31 +12400,31 @@ react_dom = __toESM(react_dom, 1);
 		});
 	}
 	function NotEmpty({ attributes: { id, idBase, instance }, setAttributes, clientId, isSelected, isWide = false }) {
-		const [hasPreview, setHasPreview] = (0, _wordpress_element.useState)(null);
-		const { record: widgetType, hasResolved: hasResolvedWidgetType } = (0, _wordpress_core_data.useEntityRecord)("root", "widgetType", id ?? idBase);
-		const setInstance = (0, _wordpress_element.useCallback)((nextInstance) => {
+		const [hasPreview, setHasPreview] = (0, import__wp_global_wp$10.useState)(null);
+		const { record: widgetType, hasResolved: hasResolvedWidgetType } = (0, import__wp_global_wp$6.useEntityRecord)("root", "widgetType", id ?? idBase);
+		const setInstance = (0, import__wp_global_wp$10.useCallback)((nextInstance) => {
 			setAttributes({ instance: nextInstance });
 		}, []);
-		if (!widgetType && hasResolvedWidgetType) return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Placeholder, {
-			icon: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.BlockIcon, { icon: brush_default }),
-			label: (0, _wordpress_i18n.__)("Legacy Widget"),
-			children: (0, _wordpress_i18n.__)("Widget is missing.")
+		if (!widgetType && hasResolvedWidgetType) return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Placeholder, {
+			icon: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.BlockIcon, { icon: brush_default }),
+			label: (0, import__wp_global_wp$9.__)("Legacy Widget"),
+			children: (0, import__wp_global_wp$9.__)("Widget is missing.")
 		});
-		if (!hasResolvedWidgetType) return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Placeholder, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Spinner, {}) });
+		if (!hasResolvedWidgetType) return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Placeholder, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Spinner, {}) });
 		const mode = idBase && !isSelected ? "preview" : "edit";
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [
-			idBase === "text" && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.BlockControls, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [
+			idBase === "text" && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.BlockControls, {
 				group: "other",
-				children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(ConvertToBlocksButton, {
+				children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(ConvertToBlocksButton, {
 					clientId,
 					rawInstance: instance.raw
 				})
 			}),
-			/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.InspectorControls, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(InspectorCard, {
+			/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.InspectorControls, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(InspectorCard, {
 				name: widgetType.name,
 				description: widgetType.description
 			}) }),
-			/* @__PURE__ */ (0, react_jsx_runtime.jsx)(Form, {
+			/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Form, {
 				title: widgetType.name,
 				isVisible: mode === "edit",
 				id,
@@ -13314,14 +12434,18 @@ react_dom = __toESM(react_dom, 1);
 				onChangeInstance: setInstance,
 				onChangeHasPreview: setHasPreview
 			}),
-			idBase && /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [
-				hasPreview === null && mode === "preview" && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Placeholder, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Spinner, {}) }),
-				hasPreview === true && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(Preview, {
+			idBase && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [
+				hasPreview === null && mode === "preview" && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Placeholder, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(Stack, {
+					align: "center",
+					gap: "sm",
+					children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Spinner$3, {}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Text, { children: (0, import__wp_global_wp$9.__)("Loading preview…") })]
+				}) }),
+				hasPreview === true && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(Preview, {
 					idBase,
 					instance,
 					isVisible: mode === "preview"
 				}),
-				hasPreview === false && mode === "preview" && /* @__PURE__ */ (0, react_jsx_runtime.jsx)(NoPreview, { name: widgetType.name })
+				hasPreview === false && mode === "preview" && /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(NoPreview, { name: widgetType.name })
 			] })
 		] });
 	}
@@ -13339,7 +12463,7 @@ react_dom = __toESM(react_dom, 1);
 		{
 			block: "core/html",
 			widget: "custom_html",
-			transformBlock: ({ content }) => (0, _wordpress_blocks.createBlock)("core/html", {}, [], [content])
+			transformBlock: ({ content }) => (0, import__wp_global_wp.createBlock)("core/html", {}, [], [content])
 		},
 		{
 			block: "core/archives",
@@ -13468,9 +12592,9 @@ react_dom = __toESM(react_dom, 1);
 		},
 		transform: (attributes) => {
 			const { instance } = attributes;
-			const transformedBlock = transformBlock ? transformBlock(instance.raw) : (0, _wordpress_blocks.createBlock)(block, transform ? transform(instance.raw) : void 0);
+			const transformedBlock = transformBlock ? transformBlock(instance.raw) : (0, import__wp_global_wp.createBlock)(block, transform ? transform(instance.raw) : void 0);
 			if (!instance.raw?.title) return transformedBlock;
-			return [(0, _wordpress_blocks.createBlock)("core/heading", { content: instance.raw.title }), transformedBlock];
+			return [(0, import__wp_global_wp.createBlock)("core/heading", { content: instance.raw.title }), transformedBlock];
 		}
 	})) };
 
@@ -13508,41 +12632,41 @@ react_dom = __toESM(react_dom, 1);
 // packages/widgets/build-module/blocks/widget-group/edit.mjs
 	function Edit(props) {
 		const { clientId } = props;
-		const hasInnerBlocks = (0, _wordpress_data.useSelect)((select) => select(_wordpress_block_editor.store).getBlockCount(clientId) > 0, [clientId]);
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
-			...(0, _wordpress_block_editor.useBlockProps)({ className: "widget" }),
-			children: !hasInnerBlocks ? /* @__PURE__ */ (0, react_jsx_runtime.jsx)(PlaceholderContent, { ...props }) : /* @__PURE__ */ (0, react_jsx_runtime.jsx)(PreviewContent, { ...props })
+		const hasInnerBlocks = (0, import__wp_global_wp$5.useSelect)((select) => select(import__wp_global_wp$7.store).getBlockCount(clientId) > 0, [clientId]);
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
+			...(0, import__wp_global_wp$7.useBlockProps)({ className: "widget" }),
+			children: !hasInnerBlocks ? /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(PlaceholderContent, { ...props }) : /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(PreviewContent, { ...props })
 		});
 	}
 	function PlaceholderContent({ clientId }) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.Placeholder, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.Placeholder, {
 			className: "wp-block-widget-group__placeholder",
-			icon: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.BlockIcon, { icon: group_default }),
-			label: (0, _wordpress_i18n.__)("Widget Group"),
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.ButtonBlockAppender, { rootClientId: clientId })
-		}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.InnerBlocks, { renderAppender: false })] });
+			icon: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.BlockIcon, { icon: group_default }),
+			label: (0, import__wp_global_wp$9.__)("Widget Group"),
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.ButtonBlockAppender, { rootClientId: clientId })
+		}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.InnerBlocks, { renderAppender: false })] });
 	}
 	function PreviewContent({ attributes, setAttributes }) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.RichText, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.RichText, {
 			tagName: "h2",
 			identifier: "title",
 			className: "widget-title",
 			allowedFormats: [],
-			placeholder: (0, _wordpress_i18n.__)("Title"),
+			placeholder: (0, import__wp_global_wp$9.__)("Title"),
 			value: attributes.title ?? "",
 			onChange: (title) => setAttributes({ title })
-		}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.InnerBlocks, {})] });
+		}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.InnerBlocks, {})] });
 	}
 
 // packages/widgets/build-module/blocks/widget-group/save.mjs
 	function save({ attributes }) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.RichText.Content, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.RichText.Content, {
 			tagName: "h2",
 			className: "widget-title",
 			value: attributes.title
-		}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
+		}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)("div", {
 			className: "wp-widget-group__inner-blocks",
-			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.InnerBlocks.Content, {})
+			children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.InnerBlocks.Content, {})
 		})] });
 	}
 
@@ -13556,11 +12680,11 @@ react_dom = __toESM(react_dom, 1);
 			reusable: false
 		},
 		save({ attributes }) {
-			return /* @__PURE__ */ (0, react_jsx_runtime.jsxs)(react_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.RichText.Content, {
+			return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsxs)(import__wp_global_ReactJSXRuntime.Fragment, { children: [/* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.RichText.Content, {
 				tagName: "h2",
 				className: "widget-title",
 				value: attributes.title
-			}), /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_block_editor.InnerBlocks.Content, {})] });
+			}), /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$7.InnerBlocks.Content, {})] });
 		}
 	}];
 
@@ -13572,10 +12696,10 @@ react_dom = __toESM(react_dom, 1);
 	}, 1);
 	const { name } = block_default;
 	const settings = {
-		title: (0, _wordpress_i18n.__)("Widget Group"),
-		description: (0, _wordpress_i18n.__)("Create a classic widget layout with a title that’s styled by your theme for your widget areas."),
+		title: (0, import__wp_global_wp$9.__)("Widget Group"),
+		description: (0, import__wp_global_wp$9.__)("Create a classic widget layout with a title that’s styled by your theme for your widget areas."),
 		icon: group_default,
-		__experimentalLabel: ({ name: label }) => label,
+		label: ({ name: label }) => label,
 		edit: Edit,
 		save,
 		transforms: { from: [{
@@ -13586,10 +12710,10 @@ react_dom = __toESM(react_dom, 1);
 				return !blocks.some((block) => block.name === "core/widget-group");
 			},
 			__experimentalConvert(blocks) {
-				let innerBlocks = blocks.map((block) => (0, _wordpress_blocks.cloneSanitizedBlock)(block));
+				let innerBlocks = blocks.map((block) => (0, import__wp_global_wp.cloneSanitizedBlock)(block));
 				const firstHeadingBlock = innerBlocks[0].name === "core/heading" ? innerBlocks[0] : null;
 				innerBlocks = innerBlocks.filter((block) => block !== firstHeadingBlock);
-				return (0, _wordpress_blocks.createBlock)("core/widget-group", { ...firstHeadingBlock && { title: firstHeadingBlock.attributes.content } }, innerBlocks);
+				return (0, import__wp_global_wp.createBlock)("core/widget-group", { ...firstHeadingBlock && { title: firstHeadingBlock.attributes.content } }, innerBlocks);
 			}
 		}] },
 		deprecated: deprecated_default
@@ -13597,12 +12721,12 @@ react_dom = __toESM(react_dom, 1);
 
 // packages/widgets/build-module/register-legacy-widget-variations.mjs
 	function registerLegacyWidgetVariations(settings) {
-		const unsubscribe = (0, _wordpress_data.subscribe)(() => {
+		const unsubscribe = (0, import__wp_global_wp$5.subscribe)(() => {
 			const hiddenIds = settings?.widgetTypesToHideFromLegacyWidgetBlock ?? [];
-			const widgetTypes = (0, _wordpress_data.select)(_wordpress_core_data.store).getWidgetTypes({ per_page: -1 })?.filter((widgetType) => !hiddenIds.includes(widgetType.id));
+			const widgetTypes = (0, import__wp_global_wp$5.select)(import__wp_global_wp$6.store).getWidgetTypes({ per_page: -1 })?.filter((widgetType) => !hiddenIds.includes(widgetType.id));
 			if (widgetTypes) {
 				unsubscribe();
-				(0, _wordpress_data.dispatch)(_wordpress_blocks.store).addBlockVariations("core/legacy-widget", widgetTypes.map((widgetType) => ({
+				(0, import__wp_global_wp$5.dispatch)(import__wp_global_wp.store).addBlockVariations("core/legacy-widget", widgetTypes.map((widgetType) => ({
 					name: widgetType.id,
 					title: widgetType.name,
 					description: widgetType.description,
@@ -13617,13 +12741,13 @@ react_dom = __toESM(react_dom, 1);
 
 // packages/widgets/build-module/components/move-to-widget-area/index.mjs
 	function MoveToWidgetArea({ currentWidgetAreaId, widgetAreas, onSelect }) {
-		return /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.ToolbarGroup, { children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.ToolbarItem, { children: (toggleProps) => /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.DropdownMenu, {
+		return /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.ToolbarGroup, { children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.ToolbarItem, { children: (toggleProps) => /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.DropdownMenu, {
 			icon: move_to_default,
-			label: (0, _wordpress_i18n.__)("Move to widget area"),
+			label: (0, import__wp_global_wp$9.__)("Move to widget area"),
 			toggleProps,
-			children: ({ onClose }) => /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.MenuGroup, {
-				label: (0, _wordpress_i18n.__)("Move to"),
-				children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)(_wordpress_components.MenuItemsChoice, {
+			children: ({ onClose }) => /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.MenuGroup, {
+				label: (0, import__wp_global_wp$9.__)("Move to"),
+				children: /* @__PURE__ */ (0, import__wp_global_ReactJSXRuntime.jsx)(import__wp_global_wp$4.MenuItemsChoice, {
 					choices: widgetAreas.map((widgetArea) => ({
 						value: widgetArea.id,
 						label: widgetArea.name,
@@ -13678,7 +12802,7 @@ react_dom = __toESM(react_dom, 1);
 	*/
 	function registerLegacyWidgetBlock(supports = {}) {
 		const { metadata, settings, name } = legacy_widget_exports;
-		(0, _wordpress_blocks.registerBlockType)({
+		(0, import__wp_global_wp.registerBlockType)({
 			...metadata,
 			name
 		}, {
@@ -13696,7 +12820,7 @@ react_dom = __toESM(react_dom, 1);
 	*/
 	function registerWidgetGroupBlock(supports = {}) {
 		const { metadata, settings, name } = widget_group_exports;
-		(0, _wordpress_blocks.registerBlockType)({
+		(0, import__wp_global_wp.registerBlockType)({
 			...metadata,
 			name
 		}, {
@@ -13717,5 +12841,5 @@ exports.registerWidgetGroupBlock = registerWidgetGroupBlock;
 Object.defineProperty(exports, '__esModule', { value: true });
 (window.wp ||= {}).widgets = exports;
 return exports;
-})({}, window.wp.blocks, window.wp.primitives, window.ReactJSXRuntime, window.wp.blockEditor, window.wp.components, window.wp.i18n, window.wp.element, window.wp.coreData, window.React, window.wp.warning, window.wp.data, window.wp.notices, window.wp.compose, window.wp.apiFetch, window.ReactDOM);
+})({});
 //# sourceMappingURL=index.js.map

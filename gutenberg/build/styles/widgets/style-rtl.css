@@ -132,7 +132,7 @@ body.admin-color-fresh {
 }
 .wp-block-legacy-widget__edit-form {
   background: #fff;
-  border-radius: 2px;
+  border-radius: var(--wpds-border-radius-sm, 2px);
   border: 1px solid #1e1e1e;
   padding: 11px;
   max-height: calc(100vh - 1px - 1px);
@@ -140,7 +140,7 @@ body.admin-color-fresh {
 }
 .wp-block-legacy-widget__edit-form .wp-block-legacy-widget__edit-form-title {
   color: #000;
-  font-family: -apple-system, system-ui, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family: var(--wpds-typography-font-family-body, -apple-system, system-ui, "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif);
   font-size: 14px;
   font-weight: var(--wpds-typography-font-weight-emphasis, 600);
   margin: 0 0 12px 0;
@@ -216,7 +216,7 @@ body.admin-color-fresh {
 }
 .wp-block-legacy-widget__edit-preview:hover::after,
 .wp-block-legacy-widget__edit-no-preview:hover::after {
-  border-radius: 2px;
+  border-radius: var(--wpds-border-radius-sm, 2px);
   border: 1px solid #949494;
   bottom: 0;
   content: "";
@@ -239,7 +239,7 @@ body.admin-color-fresh {
 }
 
 .wp-block-legacy-widget__edit-no-preview.wp-block-legacy-widget__edit-no-preview.wp-block-legacy-widget__edit-no-preview, .wp-block-legacy-widget__edit-no-preview.wp-block-legacy-widget__edit-no-preview.wp-block-legacy-widget__edit-no-preview h3, .wp-block-legacy-widget__edit-no-preview.wp-block-legacy-widget__edit-no-preview.wp-block-legacy-widget__edit-no-preview p {
-  font-family: -apple-system, system-ui, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family: var(--wpds-typography-font-family-body, -apple-system, system-ui, "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif);
   font-size: var(--wpds-typography-font-size-md, 13px);
 }
 .wp-block-legacy-widget__edit-no-preview.wp-block-legacy-widget__edit-no-preview.wp-block-legacy-widget__edit-no-preview {
@@ -274,7 +274,7 @@ body.admin-color-fresh {
 }
 
 .wp-block-widget-group .widget-title {
-  font-family: -apple-system, system-ui, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family: var(--wpds-typography-font-family-body, -apple-system, system-ui, "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif);
   font-size: 18px;
   font-weight: var(--wpds-typography-font-weight-emphasis, 600);
 }

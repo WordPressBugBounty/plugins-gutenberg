@@ -436,34 +436,29 @@ body.is-fullscreen-mode .interface-interface-skeleton {
   }
 }
 .interface-interface-skeleton__sidebar {
-  border-top: 1px solid var(--wpds-color-stroke-surface-neutral, #dbdbdb);
   overflow: hidden;
 }
 
 @media (min-width: 782px) {
   .interface-interface-skeleton__sidebar {
-    box-shadow: 1px 0 0 0 var(--wpds-color-stroke-surface-neutral, #dbdbdb);
-    outline: 1px solid transparent;
+    border-right: 1px solid var(--wpds-color-stroke-surface-neutral, #dbdbdb);
   }
 }
 .interface-interface-skeleton__secondary-sidebar {
-  border-top: 1px solid var(--wpds-color-stroke-surface-neutral, #dbdbdb);
   left: 0;
 }
 
 @media (min-width: 782px) {
   .interface-interface-skeleton__secondary-sidebar {
-    box-shadow: -1px 0 0 0 var(--wpds-color-stroke-surface-neutral, #dbdbdb);
-    outline: 1px solid transparent;
+    border-left: 1px solid var(--wpds-color-stroke-surface-neutral, #dbdbdb);
   }
 }
 .interface-interface-skeleton__header {
   flex-shrink: 0;
   height: auto;
-  box-shadow: 0 1px 0 0 var(--wpds-color-stroke-surface-neutral, #dbdbdb);
+  border-bottom: 1px solid var(--wpds-color-stroke-surface-neutral, #dbdbdb);
   z-index: 30;
   color: var(--wpds-color-foreground-content-neutral, #1e1e1e);
-  outline: 1px solid transparent;
 }
 
 .interface-interface-skeleton__footer {
@@ -554,7 +549,7 @@ body.is-fullscreen-mode .interface-interface-skeleton {
   margin-left: auto;
 }
 .wp-block[data-type="core/widget-area"] .components-panel__body > .components-panel__body-title {
-  font-family: -apple-system, system-ui, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family: var(--wpds-typography-font-family-body, -apple-system, system-ui, "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif);
   margin: 0;
   height: 48px;
   position: relative;
@@ -646,21 +641,15 @@ body.is-dragging-components-draggable .wp-block[data-type="core/widget-area"] .c
 .edit-widgets-header .selected-block-tools-wrapper .block-editor-block-toolbar .components-button:not(.block-editor-block-mover-button) {
   height: 32px;
 }
-.edit-widgets-header .selected-block-tools-wrapper .components-toolbar-group,
-.edit-widgets-header .selected-block-tools-wrapper .components-toolbar {
-  border-left: none;
-}
-.edit-widgets-header .selected-block-tools-wrapper .components-toolbar-group::after,
-.edit-widgets-header .selected-block-tools-wrapper .components-toolbar::after {
+.edit-widgets-header .selected-block-tools-wrapper .block-editor-block-toolbar .components-toolbar-group::after,
+.edit-widgets-header .selected-block-tools-wrapper .block-editor-block-toolbar .components-toolbar::after {
   content: "";
-  width: 1px;
-  height: 24px;
-  background-color: var(--wpds-color-stroke-surface-neutral, #dbdbdb);
-  margin-top: 4px;
-  margin-right: 8px;
+  position: static;
+  inset: auto;
+  margin: 4px 8px 0 0;
 }
-.edit-widgets-header .selected-block-tools-wrapper .components-toolbar-group .components-toolbar-group.components-toolbar-group::after,
-.edit-widgets-header .selected-block-tools-wrapper .components-toolbar .components-toolbar-group.components-toolbar-group::after {
+.edit-widgets-header .selected-block-tools-wrapper .block-editor-block-toolbar .components-toolbar-group .components-toolbar-group.components-toolbar-group::after,
+.edit-widgets-header .selected-block-tools-wrapper .block-editor-block-toolbar .components-toolbar .components-toolbar-group.components-toolbar-group::after {
   display: none;
 }
 .edit-widgets-header .selected-block-tools-wrapper .block-editor-block-mover.is-horizontal .block-editor-block-mover-button {
@@ -891,8 +880,9 @@ body.is-dragging-components-draggable .wp-block[data-type="core/widget-area"] .c
   display: none;
 }
 
-.components-popover.more-menu-dropdown__content {
-  z-index: 99998;
+.edit-widgets-more-menu__popup {
+  max-height: var(--available-height);
+  width: var(--wpds-dimension-surface-width-sm, 320px);
 }
 
 .edit-widgets-welcome-guide {
@@ -908,7 +898,7 @@ body.is-dragging-components-draggable .wp-block[data-type="core/widget-area"] .c
   object-fit: cover;
 }
 .edit-widgets-welcome-guide__heading {
-  font-family: -apple-system, system-ui, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family: var(--wpds-typography-font-family-body, -apple-system, system-ui, "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif);
   font-size: 24px;
   line-height: 1.4;
   margin: 16px 0 16px 0;
@@ -930,7 +920,7 @@ body.is-dragging-components-draggable .wp-block[data-type="core/widget-area"] .c
 
 .edit-widgets-block-editor {
   position: relative;
-  font-family: -apple-system, system-ui, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family: var(--wpds-typography-font-family-body, -apple-system, system-ui, "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif);
   display: flex;
   flex-direction: column;
   flex-grow: 1;
@@ -945,7 +935,7 @@ body.is-dragging-components-draggable .wp-block[data-type="core/widget-area"] .c
   height: 100%;
 }
 .edit-widgets-block-editor .components-button {
-  font-family: -apple-system, system-ui, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family: var(--wpds-typography-font-family-body, -apple-system, system-ui, "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif);
   font-size: var(--wpds-typography-font-size-md, 13px);
 }
 .edit-widgets-block-editor .components-button.is-tertiary, .edit-widgets-block-editor .components-button.has-icon {

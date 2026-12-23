@@ -27,18 +27,18 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 	enumerable: true
 }) : target, mod));
 
-// \0wp-global:@wordpress/data
-var require_data = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+// \0wp-global:wp.data
+var require__wp_global_wp$4 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = window.wp.data;
 }));
 
-// \0wp-global:@wordpress/core-data
-var require_core_data = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+// \0wp-global:wp.coreData
+var require__wp_global_wp$3 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = window.wp.coreData;
 }));
 
-// \0wp-global:@wordpress/i18n
-var require_i18n = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+// \0wp-global:wp.i18n
+var require__wp_global_wp$2 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = window.wp.i18n;
 }));
 
@@ -1770,8 +1770,8 @@ var require_lib$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
 	exports.possibleStandardNames = possibleStandardNames;
 }));
 
-// \0wp-global:react
-var require__wp_global_react = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+// \0wp-global:React
+var require__wp_global_React = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = window.React;
 }));
 
@@ -2078,7 +2078,7 @@ var require_cjs = /* @__PURE__ */ __commonJSMin(((exports, module, this$4) => {
 	module.exports = StyleToJS;
 }));
 
-// node_modules/.store/html-react-parser@5.2.11-8Ma2aKKhlE1mznzJC1qE_Q/node_modules/html-react-parser/lib/utilities.js
+// node_modules/.store/html-react-parser@5.2.11-Ta6ccYQPziX3kBv86Hmewg/node_modules/html-react-parser/lib/utilities.js
 var require_utilities = /* @__PURE__ */ __commonJSMin(((exports, module, this$3) => {
 	var __importDefault = this$3 && this$3.__importDefault || function(mod) {
 		return mod && mod.__esModule ? mod : { "default": mod };
@@ -2087,7 +2087,7 @@ var require_utilities = /* @__PURE__ */ __commonJSMin(((exports, module, this$3)
 	exports.returnFirstArg = exports.canTextBeChildOfNode = exports.ELEMENTS_WITH_NO_TEXT_CHILDREN = exports.PRESERVE_CUSTOM_ATTRIBUTES = void 0;
 	exports.isCustomComponent = isCustomComponent;
 	exports.setStyleProp = setStyleProp;
-	var react_1 = require__wp_global_react();
+	var react_1 = require__wp_global_React();
 	var style_to_js_1 = __importDefault(require_cjs());
 	var RESERVED_SVG_MATHML_ELEMENTS = /* @__PURE__ */ new Set([
 		"annotation-xml",
@@ -2172,7 +2172,7 @@ var require_utilities = /* @__PURE__ */ __commonJSMin(((exports, module, this$3)
 	exports.returnFirstArg = returnFirstArg;
 }));
 
-// node_modules/.store/html-react-parser@5.2.11-8Ma2aKKhlE1mznzJC1qE_Q/node_modules/html-react-parser/lib/attributes-to-props.js
+// node_modules/.store/html-react-parser@5.2.11-Ta6ccYQPziX3kBv86Hmewg/node_modules/html-react-parser/lib/attributes-to-props.js
 var require_attributes_to_props = /* @__PURE__ */ __commonJSMin(((exports) => {
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.default = attributesToProps;
@@ -2235,14 +2235,14 @@ var require_attributes_to_props = /* @__PURE__ */ __commonJSMin(((exports) => {
 	}
 }));
 
-// node_modules/.store/html-react-parser@5.2.11-8Ma2aKKhlE1mznzJC1qE_Q/node_modules/html-react-parser/lib/dom-to-react.js
+// node_modules/.store/html-react-parser@5.2.11-Ta6ccYQPziX3kBv86Hmewg/node_modules/html-react-parser/lib/dom-to-react.js
 var require_dom_to_react = /* @__PURE__ */ __commonJSMin(((exports, module, this$2) => {
 	var __importDefault = this$2 && this$2.__importDefault || function(mod) {
 		return mod && mod.__esModule ? mod : { "default": mod };
 	};
 	Object.defineProperty(exports, "__esModule", { value: true });
 	exports.default = domToReact;
-	var react_1 = require__wp_global_react();
+	var react_1 = require__wp_global_React();
 	var attributes_to_props_1 = __importDefault(require_attributes_to_props());
 	var utilities_1 = require_utilities();
 	var React = {
@@ -2316,7 +2316,7 @@ var require_dom_to_react = /* @__PURE__ */ __commonJSMin(((exports, module, this
 	}
 }));
 
-// node_modules/.store/html-react-parser@5.2.11-8Ma2aKKhlE1mznzJC1qE_Q/node_modules/html-react-parser/lib/index.js
+// node_modules/.store/html-react-parser@5.2.11-Ta6ccYQPziX3kBv86Hmewg/node_modules/html-react-parser/lib/index.js
 var require_lib = /* @__PURE__ */ __commonJSMin(((exports, module, this$1) => {
 	var __importDefault = this$1 && this$1.__importDefault || function(mod) {
 		return mod && mod.__esModule ? mod : { "default": mod };
@@ -2370,39 +2370,39 @@ var require_lib = /* @__PURE__ */ __commonJSMin(((exports, module, this$1) => {
 	}
 }));
 
-// node_modules/.store/html-react-parser@5.2.11-8Ma2aKKhlE1mznzJC1qE_Q/node_modules/html-react-parser/esm/index.mjs
-var import_data = require_data();
-var import_core_data = require_core_data();
-var import_i18n = require_i18n();
+// node_modules/.store/html-react-parser@5.2.11-Ta6ccYQPziX3kBv86Hmewg/node_modules/html-react-parser/esm/index.mjs
+var import__wp_global_wp$2 = require__wp_global_wp$4();
+var import__wp_global_wp$1 = require__wp_global_wp$3();
+var import__wp_global_wp = require__wp_global_wp$2();
 var import_lib = /* @__PURE__ */ __toESM(require_lib(), 1);
 var esm_default = import_lib.default.default || import_lib.default;
 
-// \0wp-global:@wordpress/dom
-var require_dom = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+// \0wp-global:wp.dom
+var require__wp_global_wp$1 = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = window.wp.dom;
 }));
 
-// \0wp-global:@wordpress/element
-var require_element = /* @__PURE__ */ __commonJSMin(((exports, module) => {
+// \0wp-global:wp.element
+var require__wp_global_wp = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = window.wp.element;
 }));
 
 // packages/dashboard-init/build-module/icons/index.mjs
-var import_dom = require_dom();
-var import_element = require_element();
+var import__wp_global_wp$3 = require__wp_global_wp$1();
+var import__wp_global_wp$4 = require__wp_global_wp();
 /**
 * Registers the dashboard's icon resolver: references resolve against
 * the `icon` entity, and the record's SVG content becomes the element.
 */
 function registerDashboardIconResolver() {
 	registerIconResolver(async (reference) => {
-		const record = await (0, import_data.resolveSelect)(import_core_data.store).getEntityRecord("root", "icon", reference);
+		const record = await (0, import__wp_global_wp$2.resolveSelect)(import__wp_global_wp$1.store).getEntityRecord("root", "icon", reference);
 		if (!record?.content) return null;
-		const parsed = esm_default((0, import_dom.safeHTML)(record.content.trim()));
-		const found = Array.isArray(parsed) ? parsed.find(import_element.isValidElement) : parsed;
-		if (!(0, import_element.isValidElement)(found)) return null;
+		const parsed = esm_default((0, import__wp_global_wp$3.safeHTML)(record.content.trim()));
+		const found = Array.isArray(parsed) ? parsed.find(import__wp_global_wp$4.isValidElement) : parsed;
+		if (!(0, import__wp_global_wp$4.isValidElement)(found)) return null;
 		const element = found;
-		return element.props.fill ? element : (0, import_element.cloneElement)(element, { fill: "currentColor" });
+		return element.props.fill ? element : (0, import__wp_global_wp$4.cloneElement)(element, { fill: "currentColor" });
 	});
 }
 
@@ -2415,15 +2415,15 @@ function registerDashboardIconResolver() {
 * This function is mandatory - all init modules must export 'init'.
 */
 async function init() {
-	if ((0, import_data.select)(import_core_data.store).getEntityConfig("root", "widgetModule")) return;
+	if ((0, import__wp_global_wp$2.select)(import__wp_global_wp$1.store).getEntityConfig("root", "widgetModule")) return;
 	registerDashboardIconResolver();
-	(0, import_data.dispatch)(import_core_data.store).addEntities([{
+	(0, import__wp_global_wp$2.dispatch)(import__wp_global_wp$1.store).addEntities([{
 		name: "widgetModule",
 		kind: "root",
 		key: "name",
 		baseURL: "/wp/v2/widget-modules",
 		plural: "widgetModules",
-		label: (0, import_i18n.__)("Widget modules"),
+		label: (0, import__wp_global_wp.__)("Widget modules"),
 		supportsPagination: false
 	}]);
 }

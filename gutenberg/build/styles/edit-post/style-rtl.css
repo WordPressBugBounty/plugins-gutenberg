@@ -128,7 +128,7 @@ body.admin-color-fresh {
 }
 
 .edit-post-meta-boxes-main {
-  filter: drop-shadow(0 -1px rgba(0, 0, 0, 0.133));
+  filter: drop-shadow(0 -1px var(--wpds-color-stroke-surface-neutral, #dbdbdb));
   outline: 1px solid transparent;
   background-color: #fff;
   display: flex;
@@ -197,7 +197,7 @@ body.admin-color-fresh {
   transform: translateX(50%);
   width: inherit;
   height: 4px;
-  border-radius: 2px;
+  border-radius: var(--wpds-border-radius-sm, 2px);
 }
 @media not (prefers-reduced-motion) {
   .edit-post-meta-boxes-main__presenter > button[role=separator]::before {
@@ -342,7 +342,7 @@ body.admin-color-fresh {
 }
 .edit-post-welcome-guide__heading,
 .edit-template-welcome-guide__heading {
-  font-family: -apple-system, system-ui, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  font-family: var(--wpds-typography-font-family-body, -apple-system, system-ui, "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif);
   font-size: 24px;
   line-height: 1.4;
   margin: 16px 0 16px 0;
